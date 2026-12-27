@@ -1,6 +1,7 @@
 ---
 name: ae-time-freeze-trail
-description: 在 After Effects 中用 Trapcode Particular「纹理多边形 + 当前时间-冻结（Current Time - Freeze）」配合 Element 3D 动态 OBJ 序列（或任意透明底 2D/3D 动画预合成），制作《明日方舟》六周年 PV 风格的「时间静止/定格残影拖尾」效果。适用于飞行物体、挥砍角色、文字或实拍抠像的姿态冻结分身拖尾。
+description: "【E3D/Particular · 时间静止/定格残影拖尾】 在 After Effects 中用 Trapcode Particular「纹理多边形 + 当前时间-冻结（Current Time - Freeze）」配合 Element 3D 动态 OBJ 序列（或任意透明底 2D/3D 动画预合成），制作《明日方舟》六周年 PV 风格的「时间静止/定格残影拖尾」效果。适用于飞行物体、挥砍角色、文字或实拍抠像的姿态冻结分身拖尾。"
+tags: ["after-effects", "ae-vfx", "时间静止/定格残影拖尾", "element-3d", "trapcode-particular", "3d"]
 ---
 
 # AE 时间静止/定格残影拖尾（Element 3D + Trapcode Particular）

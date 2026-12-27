@@ -1,6 +1,7 @@
 ---
 name: ae-spiral-film-shatter
-description: 在 Adobe After Effects 中用纯原生效果（零第三方插件）制作楼梯式 3D 螺旋胶卷与局部高粘度玻璃碎片撕裂效果：3000×500 长条胶卷基底 + 形状中继器双排齿孔 + Alpha 反转遮罩镂空 → 色调去色/阈值/CC RepeTile 无缝延长 → 主合成斜放 +23° 后挂调整层 CC Cylinder 卷曲成螺旋 → 合成 3 蒙版互补拆分 + 碎片（Shatter / Glass / 凸出深度 0.00 / 粘度 1.00）实现裂开却不散落的边缘撕裂造型。
+description: "【纯AE原生 · 螺旋胶卷破碎制作】 在 Adobe After Effects 中用纯原生效果（零第三方插件）制作楼梯式 3D 螺旋胶卷与局部高粘度玻璃碎片撕裂效果：3000×500 长条胶卷基底 + 形状中继器双排齿孔 + Alpha 反转遮罩镂空 → 色调去色/阈值/CC RepeTile 无缝延长 → 主合成斜放 +23° 后挂调整层 CC Cylinder 卷曲成螺旋 → 合成 3 蒙版互补拆分 + 碎片（Shatter / Glass / 凸出深度 0.00 / 粘度 1.00）实现裂开却不散落的边缘撕裂造型。"
+tags: ["after-effects", "ae-vfx", "螺旋胶卷破碎制作", "ae-native", "玻璃", "film-strip", "胶卷", "shatter"]
 ---
 
 # AE 螺旋胶卷破碎制作（纯原生方案）

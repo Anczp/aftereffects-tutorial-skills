@@ -1,6 +1,7 @@
 ---
 name: ae-oneclick-film-space
-description: After Effects 一键胶卷空间制作教程技能（源自 B 站 AE胡老师 `BV1zbCxzhEjD`）。使用 AE 原生 CC RepeTile 平铺超长透明胶卷贴图（5000×500），结合 Video Copilot Element 3D (E3D 2.2.3) 的高分段平面、Alpha 阈值镂空、群组环形粒子阵列、扭曲/弯曲/噪波变形、双层群组复制叠层及位置关键帧，快速生成可实时流动的 3D 胶卷环绕空间。触发关键词：一键胶卷空间、胶卷空间、3D胶卷、胶卷环绕、胶卷阵列、胶卷流动、AE胶卷特效、E3D胶卷、film space、3D film strip、film reel ring、Element 3D film strip、CC RepeTile film loop、After Effects film space。
+description: "【E3D · 一键胶卷空间制作 / 3D胶卷 / 胶卷环绕】 After Effects 一键胶卷空间制作教程技能（源自 B 站 AE胡老师 `BV1zbCxzhEjD`）。使用 AE 原生 CC RepeTile 平铺超长透明胶卷贴图（5000×500），结合 Video Copilot Element 3D (E3D 2.2.3) 的高分段平面、Alpha 阈值镂空、群组环形粒子阵列、扭曲/弯曲/噪波变形、双层群组复制叠层及位置关键帧，快速生成可实时流动的 3D 胶卷环绕空间。触发关键词：一键胶卷空间、胶卷空间、3D胶卷、胶卷环绕、胶卷阵列、胶卷流动、AE胶卷特效、E3D胶卷、film space、3D film strip、film reel ring、Element 3D film strip、CC RepeTile film loop、After Effects film space。"
+tags: ["after-effects", "ae-vfx", "一键胶卷空间制作", "element-3d", "film-strip", "胶卷"]
 ---
 
 # AE 一键胶卷空间制作

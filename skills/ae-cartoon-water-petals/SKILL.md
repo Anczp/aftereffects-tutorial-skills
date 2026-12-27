@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-water-petals
-description: 在 Adobe After Effects 中用 Video Copilot Element 3D v2.2.3（3D 花瓣模型 + UV 修正 + 光照自发光 23% + 绘制背面）搭配 AE 原生填充、湍流置换、形状圆环高斯模糊高度图与焦散（Caustics）折射效果，制作卡通水面花瓣、深灰扰动倒影与扩散涟漪效果。适用于「AE卡通水面花瓣」「花瓣涟漪」「Element 3D 花瓣倒影」「焦散水波折射」「cartoon water petals」等需求。
+description: "【E3D · 制作卡通水面花瓣 / AE卡通水面花瓣 / 花瓣涟漪】 在 Adobe After Effects 中用 Video Copilot Element 3D v2.2.3（3D 花瓣模型 + UV 修正 + 光照自发光 23% + 绘制背面）搭配 AE 原生填充、湍流置换、形状圆环高斯模糊高度图与焦散（Caustics）折射效果，制作卡通水面花瓣、深灰扰动倒影与扩散涟漪效果。适用于「AE卡通水面花瓣」「花瓣涟漪」「Element 3D 花瓣倒影」「焦散水波折射」「cartoon water petals」等需求。"
+tags: ["after-effects", "ae-vfx", "制作卡通水面花瓣", "element-3d", "water-fluid", "cartoon", "3d"]
 ---
 
 # AE 制作卡通水面花瓣（Element 3D + 焦散涟漪折射）

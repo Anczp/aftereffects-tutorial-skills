@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-pendulum-balls
-description: 在 Adobe After Effects 中使用 Video Copilot Element 3D（附纯原生 2D/3D 替代方案）制作卡通玻璃星空钟摆球 / 牛顿摆撞球动画（AE cartoon pendulum balls / Newton's cradle）：矢量遮罩挤压凹角立柱与带孔弧形三角挂钩，球体套「管」腰环赋予繁星漫反射 + 炫彩环境贴图的 Glass 材质，用旋转 Z=270° 的极细圆环模拟对称双吊线，通过辅助系统通道 1/2 配合上移至根部的锚点实现交替碰撞单摆。适用于“AE 钟摆球”“牛顿摆”“物理撞球”“玻璃星空球”“Element 3D 摆球”“Newton's cradle animation”。
+description: "【纯AE原生/E3D · 卡通玻璃星空钟摆球】 在 Adobe After Effects 中使用 Video Copilot Element 3D（附纯原生 2D/3D 替代方案）制作卡通玻璃星空钟摆球 / 牛顿摆撞球动画（AE cartoon pendulum balls / Newton's cradle）：矢量遮罩挤压凹角立柱与带孔弧形三角挂钩，球体套「管」腰环赋予繁星漫反射 + 炫彩环境贴图的 Glass 材质，用旋转 Z=270° 的极细圆环模拟对称双吊线，通过辅助系统通道 1/2 配合上移至根部的锚点实现交替碰撞单摆。适用于“AE 钟摆球”“牛顿摆”“物理撞球”“玻璃星空球”“Element 3D 摆球”“Newton's cradle animation”。"
+tags: ["after-effects", "ae-vfx", "卡通玻璃星空钟摆球", "ae-native", "element-3d", "玻璃", "cartoon", "卡通"]
 ---
 
 # AE 卡通玻璃星空钟摆球（Element 3D 牛顿摆）

@@ -1,6 +1,7 @@
 ---
 name: ae-maze-growth-anim
-description: 在 Adobe After Effects 中制作双层水波电路感迷宫生长动画（mazeFX 脚本生成圆滑迷宫 → AutoFill v1.1.5 突破 5 点限制改用图层 Alpha 多起点生长 → 外层毛边 Roughen Edges 柔光轮廓 → 简单阻塞 Simple Choker 内缩遮罩 + 分形杂色 Fractal Noise 湍流平滑 + 色调 Tint #7BF7F3 泛青流光）。含完整像素核验参数表、8 张高清标注图、纯原生零插件替代思路（JSX 随机迷宫形状路径 + Trim Paths 生长）及供应商中立 AE MCP 自动化边界。
+description: "【纯AE原生/AutoFill · 迷宫生长动画】 在 Adobe After Effects 中制作双层水波电路感迷宫生长动画（mazeFX 脚本生成圆滑迷宫 → AutoFill v1.1.5 突破 5 点限制改用图层 Alpha 多起点生长 → 外层毛边 Roughen Edges 柔光轮廓 → 简单阻塞 Simple Choker 内缩遮罩 + 分形杂色 Fractal Noise 湍流平滑 + 色调 Tint #7BF7F3 泛青流光）。含完整像素核验参数表、8 张高清标注图、纯原生零插件替代思路（JSX 随机迷宫形状路径 + Trim Paths 生长）及供应商中立 AE MCP 自动化边界。"
+tags: ["after-effects", "ae-vfx", "迷宫生长动画", "ae-native", "autofill", "mazefx", "水流", "growth"]
 ---
 
 # AE 迷宫生长动画（双层水波电路质感）

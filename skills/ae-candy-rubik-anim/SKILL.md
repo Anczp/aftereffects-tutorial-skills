@@ -1,6 +1,7 @@
 ---
 name: ae-candy-rubik-anim
-description: 在 Adobe After Effects 中用 Video Copilot Element 3D（实测 v2.2.3）制作糖果风（Candy / 卡通平涂白边）三层独立旋转魔方动画：1080×1080 中空白色描边预合成贴入外层盒模型「漫射纹理」配合 Alpha 阈值与双面光照形成立体白边壳，叠加高漫射糖果色内盒组成双层单块，再以 3×1×3 网格阵列导出单层 9 块 OBJ，回导新合成重挂贴图并用 Shift 多组激活 + 三组独立空对象（Null）驱动分层扭转。适用于“AE 魔方动画”“candy风魔方”“卡通白边 3D 方块”“Element 3D 魔方”“candy rubik cube animation”。
+description: "【E3D · Candy 风卡通白边魔方动画】 在 Adobe After Effects 中用 Video Copilot Element 3D（实测 v2.2.3）制作糖果风（Candy / 卡通平涂白边）三层独立旋转魔方动画：1080×1080 中空白色描边预合成贴入外层盒模型「漫射纹理」配合 Alpha 阈值与双面光照形成立体白边壳，叠加高漫射糖果色内盒组成双层单块，再以 3×1×3 网格阵列导出单层 9 块 OBJ，回导新合成重挂贴图并用 Shift 多组激活 + 三组独立空对象（Null）驱动分层扭转。适用于“AE 魔方动画”“candy风魔方”“卡通白边 3D 方块”“Element 3D 魔方”“candy rubik cube animation”。"
+tags: ["after-effects", "ae-vfx", "Candy 风卡通白边魔方动画", "element-3d", "卡通", "3d"]
 ---
 
 # AE Candy 风卡通白边魔方动画（E3D 双盒白边壳 + 单层导出拆 3 组旋转）

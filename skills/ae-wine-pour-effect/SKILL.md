@@ -1,6 +1,7 @@
 ---
 name: ae-wine-pour-effect
-description: 在 Adobe After Effects 中使用纯原生效果（填充 Fill、毛边 Roughen Edges 等）为静态图片或实拍素材制作自然流畅的酒鬼女神倒酒液体流动效果；触发词：倒酒效果、倒酒动画、液体流动、酒液倾倒、AE倒酒、wine pour effect、pouring liquid animation、AE fluid pour、Roughen Edges liquid。
+description: "【纯AE原生 · 制作酒鬼女神倒酒效果 / 倒酒动画 / 液体流动】 在 Adobe After Effects 中使用纯原生效果（填充 Fill、毛边 Roughen Edges 等）为静态图片或实拍素材制作自然流畅的酒鬼女神倒酒液体流动效果；触发词：倒酒效果、倒酒动画、液体流动、酒液倾倒、AE倒酒、wine pour effect、pouring liquid animation、AE fluid pour、Roughen Edges liquid。"
+tags: ["after-effects", "ae-vfx", "制作酒鬼女神倒酒效果", "ae-native", "流体"]
 ---
 
 # AE 制作酒鬼女神倒酒效果

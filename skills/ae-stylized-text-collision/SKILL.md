@@ -1,6 +1,7 @@
 ---
 name: ae-stylized-text-collision
-description: 在 Adobe After Effects（2026.3+ 高级 3D）中配合 Physic3D 扩展与 RE:Vision Video Gogh 制作风格化 3D 文字碰撞与方块堆积动效（AE stylized 3D text collision / rigid body physics typography）：形状图层绘制跷跷板横梁与三角支撑 → Physic3D 导入并设置静态/Sleeping/动态三态 → 内置文字生成器拆字母 AELAOHU + 阵列生成器散布 44 个随机小方块 → 烘焙 Rec 1 导出为 53 个单体 3D 模型层 → 「合成 2」隐藏天蓝纯色批量赋色 → 图层样式黑描边 + 浅蓝底 + Video Gogh Oily 油画风。适用于“文字碰撞”“3D 物理文字掉落”“Physic3D”“方块堆积”“油画卡通文字”。
+description: "【Physic3D/Video Gogh · 风格化 3D 文字碰撞效果】 在 Adobe After Effects（2026.3+ 高级 3D）中配合 Physic3D 扩展与 RE:Vision Video Gogh 制作风格化 3D 文字碰撞与方块堆积动效（AE stylized 3D text collision / rigid body physics typography）：形状图层绘制跷跷板横梁与三角支撑 → Physic3D 导入并设置静态/Sleeping/动态三态 → 内置文字生成器拆字母 AELAOHU + 阵列生成器散布 44 个随机小方块 → 烘焙 Rec 1 导出为 53 个单体 3D 模型层 → 「合成 2」隐藏天蓝纯色批量赋色 → 图层样式黑描边 + 浅蓝底 + Video Gogh Oily 油画风。适用于“文字碰撞”“3D 物理文字掉落”“Physic3D”“方块堆积”“油画卡通文字”。"
+tags: ["after-effects", "ae-vfx", "风格化 3D 文字碰撞效果", "physic3d", "video-gogh", "text-motion", "文字", "3d"]
 ---
 
 # AE 风格化 3D 文字碰撞效果（Physic3D 动力学 + 批量赋色 + 油画卡通风格化）

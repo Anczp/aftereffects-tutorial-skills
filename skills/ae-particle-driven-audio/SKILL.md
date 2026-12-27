@@ -1,6 +1,7 @@
 ---
 name: ae-particle-driven-audio
-description: 在 Adobe After Effects 中基于 Trapcode Form 的 Audio React 多参数联动与 Sound Keys 频段查看，制作由中心向外扩散的粒子驱动音频波浪动效，并附零插件原生替代方案（触发词：粒子驱动音频、音频可视化粒子、音频响应粒子、Form 音频驱动、AE 音频波浪、particle driven audio、audio reactive particles、Trapcode Form audio react、Sound Keys）。
+description: "【Form/Sound Keys · 制作粒子驱动音频 / 音频可视化粒子 / 音频响应粒子】 在 Adobe After Effects 中基于 Trapcode Form 的 Audio React 多参数联动与 Sound Keys 频段查看，制作由中心向外扩散的粒子驱动音频波浪动效，并附零插件原生替代方案（触发词：粒子驱动音频、音频可视化粒子、音频响应粒子、Form 音频驱动、AE 音频波浪、particle driven audio、audio reactive particles、Trapcode Form audio react、Sound Keys）。"
+tags: ["after-effects", "ae-vfx", "制作粒子驱动音频", "trapcode-form", "sound-keys", "particles", "粒子", "audio-reactive"]
 ---
 
 # AE 制作粒子驱动音频（Form 多路响应与多层错位波浪）

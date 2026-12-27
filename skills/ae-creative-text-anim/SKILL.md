@@ -1,6 +1,7 @@
 ---
 name: ae-creative-text-anim
-description: 在 Adobe After Effects 中制作「累」字拧发条生长弯曲并物理坍塌的创意文字动画（AE创意文字动画 / 弹簧折笔文字 / 拧发条文字 / Newton 4 文字掉落坍塌 / CC Bend It 弯曲生长 / Creative Text Animation / Spring Text Collapse）。先拆解底部「小」、顶部「田」、中部折笔「主体」与「底部」四层蒙版并做 3D 轴心旋转，再通过轨道遮罩逐节推出与 CC Bend It 弯曲颤动，最后冻结帧切片并用 Newton 4 解算多刚体碎块坍塌（含纯原生零插件替代方案）。
+description: "【纯AE原生/Newton 4 · 创意文字动画】 在 Adobe After Effects 中制作「累」字拧发条生长弯曲并物理坍塌的创意文字动画（AE创意文字动画 / 弹簧折笔文字 / 拧发条文字 / Newton 4 文字掉落坍塌 / CC Bend It 弯曲生长 / Creative Text Animation / Spring Text Collapse）。先拆解底部「小」、顶部「田」、中部折笔「主体」与「底部」四层蒙版并做 3D 轴心旋转，再通过轨道遮罩逐节推出与 CC Bend It 弯曲颤动，最后冻结帧切片并用 Newton 4 解算多刚体碎块坍塌（含纯原生零插件替代方案）。"
+tags: ["after-effects", "ae-vfx", "创意文字动画", "ae-native", "newton-4", "text-motion", "文字", "生长"]
 ---
 
 # AE 创意文字动画（「累」字拧发条生长弯曲 + 物理坍塌）

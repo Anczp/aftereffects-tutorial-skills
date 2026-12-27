@@ -1,6 +1,7 @@
 ---
 name: ae-ark-p3-classroom
-description: 在 After Effects 中使用 Element 3D、Deep Glow 2 与 Trapcode Particular 制作明日方舟 P3 风格教室三维场景、窗外逆光柔光与花瓣飘落动画（Arknights P3 Classroom / E3D Pro Shaders 2 / Raytraced Shadow / SSAO / Deep Glow 2 / Particular Sprite Petals）。
+description: "【E3D/Particular · 制作方舟 P3 教室场景与花瓣飘落】 在 After Effects 中使用 Element 3D、Deep Glow 2 与 Trapcode Particular 制作明日方舟 P3 风格教室三维场景、窗外逆光柔光与花瓣飘落动画（Arknights P3 Classroom / E3D Pro Shaders 2 / Raytraced Shadow / SSAO / Deep Glow 2 / Particular Sprite Petals）。"
+tags: ["after-effects", "ae-vfx", "制作方舟 P3 教室场景与花瓣飘落", "element-3d", "trapcode-particular", "deep-glow", "3d"]
 ---
 
 # AE 制作方舟 P3 教室场景与花瓣飘落

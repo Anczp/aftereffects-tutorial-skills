@@ -1,6 +1,7 @@
 ---
 name: ae-staircase-growth-anim
-description: 使用 After Effects 与 Element 3D（E3D v2.2.3）制作类似王者荣耀场景的碎石阶梯三维生长动画。包含透明 PNG 贴图挂载、Alpha 阈值与双面材质、双群组 3D 网格拼单节台阶、导出/复用 .e3d 模型、双层群组多物体归零以及动画引擎定向生长完整参数与避坑指南。触发词：王者荣耀阶梯生长、台阶生长动画、楼梯生长、Element 3D 动画引擎、E3D 阶梯阵列、staircase growth animation、step reveal、Element 3D animation engine。
+description: "【E3D · 制作王者荣耀阶梯生长动画 / 台阶生长动画 / 楼梯生长】 使用 After Effects 与 Element 3D（E3D v2.2.3）制作类似王者荣耀场景的碎石阶梯三维生长动画。包含透明 PNG 贴图挂载、Alpha 阈值与双面材质、双群组 3D 网格拼单节台阶、导出/复用 .e3d 模型、双层群组多物体归零以及动画引擎定向生长完整参数与避坑指南。触发词：王者荣耀阶梯生长、台阶生长动画、楼梯生长、Element 3D 动画引擎、E3D 阶梯阵列、staircase growth animation、step reveal、Element 3D animation engine。"
+tags: ["after-effects", "ae-vfx", "制作王者荣耀阶梯生长动画", "element-3d", "growth", "生长", "3d"]
 ---
 
 # AE 制作王者荣耀阶梯生长动画

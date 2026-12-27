@@ -1,6 +1,7 @@
 ---
 name: ae-stylized-scene-v1
-description: 在 Adobe After Effects 中用 Extract + 3D Stroke + Auto-trace + Element 3D (Layer Replicator) 制作暗红背景下黑白风格化 3D 书本按人物轮廓聚集、分散炸开与穿镜转场。适用于片头、PV、悬疑/文艺向风格化场景转场；含全部逐帧核验参数、中英双语对照与供应商中立 AE MCP 自动化边界。
+description: "【E3D/3D Stroke · 风格化黑白 3D 书本按人物轮廓炸开】 在 Adobe After Effects 中用 Extract + 3D Stroke + Auto-trace + Element 3D (Layer Replicator) 制作暗红背景下黑白风格化 3D 书本按人物轮廓聚集、分散炸开与穿镜转场。适用于片头、PV、悬疑/文艺向风格化场景转场；含全部逐帧核验参数、中英双语对照与供应商中立 AE MCP 自动化边界。"
+tags: ["after-effects", "ae-vfx", "风格化黑白 3D 书本按人物轮廓炸开", "element-3d", "trapcode-3d-stroke", "3d"]
 ---
 
 # 风格化黑白 3D 书本按人物轮廓炸开（Stylized Black & White 3D Book Scatter）

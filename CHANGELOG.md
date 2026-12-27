@@ -2,6 +2,16 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.4.1] - 2026-12-27
+
+Improved Agent discoverability and YAML compliance across all **111** `SKILL.md` files.
+
+### Changed
+- Added structured `tags` YAML arrays (After Effects, plugin/native tags, and CN/EN effect keywords) to all **111** Skills.
+- Front-loaded plugin names and key CN/EN trigger phrases to the start of every `description` (`【Plugin · Effect / Triggers】 ...`) so they remain visible when Agent hosts truncate skill summaries.
+- Double-quoted all `description` values and validated **111/111** files with `PyYAML` (`yaml.safe_load`, `0 errors`), fixing unquoted `: ` YAML syntax risks in `ae-armor-assemble-anim`, `ae-cartoon-tears`, `ae-coin-drop-op`, and `ae-palm-city-effect`.
+- Updated bilingual `README.md` and `README.en.md` with Agent discovery troubleshooting notes (40-item external skill list truncation & remote `store_search` vs local `read_file`).
+
 ## [v0.4.0] - 2026-12-24
 
 Added **40** new pixel-verified After Effects tutorial Skills (281 annotated images, all with exact Bilibili BV links), bringing the collection to **111 Skills / 782 annotated images**.

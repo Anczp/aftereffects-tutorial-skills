@@ -21,6 +21,7 @@
 
 ## Highlights
 
+- **v0.4.1 (2026-12-27)**: Optimized YAML frontmatter across all **111** `SKILL.md` files for better Agent discovery: added structured `tags` arrays, double-quoted all `description` values (fixing unquoted `: ` YAML risks in 4 skills), and front-loaded plugin names + key trigger keywords within the first 80–120 characters to survive list truncation.
 - **v0.4.0 (2026-12-24)**: Added **40** advanced E3D / RealFlow fluid / physics / particle / native Skills (281 annotated images, all with exact Bilibili BV links), covering `RealFlow 10`, `BR Projection`, `Cut By Mask`, and stylized Honkai / Arknights / Minecraft VFX pipelines. Total: **111 Skills / 782 images**.
 - **v0.3.0 (2026-12-24)**: Added **20** new Skills (137 annotated images, all with exact Bilibili BV links) focused on core native, stylized, 2D motion, and physics/CEP extension workflows (`PhysicDesk`, `Physic3D`, `Newton 4`, `Transformer`). Total: **71 Skills / 501 images**.
 - **v0.2.0 (2026-12-24)**: Added **44** new Skills (316 annotated images + 4 parameter sheets); added explicit **`[需插件 / Plugin]` / `[纯 AE 原生 / Native]`** badges across all **51** Skills; normalized **vendor-neutral AE MCP guidance** (no hardcoded MCP tool names; `ok-use → computer use → template/manual` three-tier GUI fallback).
@@ -175,6 +176,10 @@ git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 ```
 
 Copy any desired `skills/<name>/` folder (keeping `images/` and `references/` intact) into your agent's skills directory, or browse `SKILL.md` directly on GitHub.
+
+> **Troubleshooting Agent Discovery (v0.4.1)**
+> - **Frontmatter & `tags` optimized**: All **111** `SKILL.md` files now include a standard `tags` array, strictly quoted `description` strings (fixing unquoted `: ` YAML syntax risks), and front-loaded plugin + CN/EN trigger keywords so they stay visible even when hosts truncate descriptions.
+> - **Host list caps & remote store search**: Some hosts (such as ADE) label external directory skills as `(from the store)`, cap `skill_list` at the first **40** items alphabetically, and point `store_search` at a remote marketplace rather than local folders. Copy only the skills you need, or add a lightweight local index skill pointing your Agent to read `skills/<name>/SKILL.md` directly.
 
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: ae-anime-mirror-character
-description: 在 After Effects 中用 Element 3D 制作动漫雕花圆镜与镜中人物 3D 空间阵列：先对外部圆形花纹图执行提取与自动追踪生成矢量遮罩，再在 E3D Scene Setup 中挤出雕花外框、拼合高边数圆柱底座与内外圆环，叠加独立材质球照片面与冷白玻璃反光层，最后通过 Group 1 的 3D 网格阵列、Scatter 分散、随机种子、SSAO 环境光遮蔽及物理环境曝光/伽马调出暖金属立体空间。适用于动漫 OP/PV、角色展示、回忆镜头与镜中穿梭转场。
+description: "【E3D · 动漫镜中人物制作】 在 After Effects 中用 Element 3D 制作动漫雕花圆镜与镜中人物 3D 空间阵列：先对外部圆形花纹图执行提取与自动追踪生成矢量遮罩，再在 E3D Scene Setup 中挤出雕花外框、拼合高边数圆柱底座与内外圆环，叠加独立材质球照片面与冷白玻璃反光层，最后通过 Group 1 的 3D 网格阵列、Scatter 分散、随机种子、SSAO 环境光遮蔽及物理环境曝光/伽马调出暖金属立体空间。适用于动漫 OP/PV、角色展示、回忆镜头与镜中穿梭转场。"
+tags: ["after-effects", "ae-vfx", "动漫镜中人物制作", "element-3d", "anime", "动漫", "3d"]
 ---
 
 # 动漫镜中人物制作（E3D 雕花圆镜 + 玻璃反光 + 多图阵列）

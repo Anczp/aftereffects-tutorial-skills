@@ -1,6 +1,7 @@
 ---
 name: ae-tracked-armor-comp
-description: 在 After Effects 中使用 3D 摄像机跟踪器与 Element 3D 双群组深度遮挡（Proxy 代理白模 + 蒙版阴影 Matte Shadow），实现环绕/运动镜头中的三维铠甲贴合合成（AE tracked armor compositing, 3D Camera Tracker, Element 3D Matte Shadow, 100x coordinate normalization）。
+description: "【E3D · 镜头运动中铠甲合成】 在 After Effects 中使用 3D 摄像机跟踪器与 Element 3D 双群组深度遮挡（Proxy 代理白模 + 蒙版阴影 Matte Shadow），实现环绕/运动镜头中的三维铠甲贴合合成（AE tracked armor compositing, 3D Camera Tracker, Element 3D Matte Shadow, 100x coordinate normalization）。"
+tags: ["after-effects", "ae-vfx", "镜头运动中铠甲合成", "element-3d", "3d"]
 ---
 
 # 镜头运动中铠甲合成（AE + Element 3D）

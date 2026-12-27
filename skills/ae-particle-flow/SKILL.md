@@ -1,6 +1,7 @@
 ---
 name: ae-particle-flow
-description: 在 Adobe After Effects 中使用 GPU 加速第三方粒子插件 **Fluxion**（开发者 grape_design，经 aescripts / Plugin Play 发布，AE 菜单 `Simulation / 模拟 → Fluxion`，**强烈推荐 v1.1 防崩溃**）通过多条开放 Mask 路径生成矢量场（Vector Field），驱动全屏流场或贴轨粒子流动，并将粒子形状设为「曲线」或「弯曲箭头」实现顺滑弯折贴合。含原帧逐像素核验的插件真名纠偏（非 Flow / Flowing）、全部可见默认值与终值、三色渐变 Hex 采样、直线 vs 曲线 200% 特写对比、Mask 发射压平 Z 轴厚度的两步法、GPU 帧耗时警示、无插件替代思路（Trapcode Particular Motion Path / BAO Boa / AE 原生 Trim Paths + 表达式）与供应商中立 AE MCP 自动化边界。适用于梵高星空流场、路径粒子流、遮罩驱动矢量场、logo 轮廓粒子流、Mask-Driven Flow、Fluxion particle flow VFX。
+description: "【Particular/Deep Glow · 遮罩驱动粒子流动】 在 Adobe After Effects 中使用 GPU 加速第三方粒子插件 **Fluxion**（开发者 grape_design，经 aescripts / Plugin Play 发布，AE 菜单 `Simulation / 模拟 → Fluxion`，**强烈推荐 v1.1 防崩溃**）通过多条开放 Mask 路径生成矢量场（Vector Field），驱动全屏流场或贴轨粒子流动，并将粒子形状设为「曲线」或「弯曲箭头」实现顺滑弯折贴合。含原帧逐像素核验的插件真名纠偏（非 Flow / Flowing）、全部可见默认值与终值、三色渐变 Hex 采样、直线 vs 曲线 200% 特写对比、Mask 发射压平 Z 轴厚度的两步法、GPU 帧耗时警示、无插件替代思路（Trapcode Particular Motion Path / BAO Boa / AE 原生 Trim Paths + 表达式）与供应商中立 AE MCP 自动化边界。适用于梵高星空流场、路径粒子流、遮罩驱动矢量场、logo 轮廓粒子流、Mask-Driven Flow、Fluxion particle flow VFX。"
+tags: ["after-effects", "ae-vfx", "遮罩驱动粒子流动", "trapcode-particular", "deep-glow", "bao-boa", "fluxion", "particles"]
 ---
 
 # AE 遮罩驱动粒子流动（Fluxion 矢量场工作流）

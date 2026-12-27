@@ -1,6 +1,7 @@
 ---
 name: ae-pingpong-effect
-description: 在 After Effects 中为高速乒乓球对打视频制作火焰光晕与粒子拖尾特效：通过 AI 逐帧识别（或手动插值）生成空对象追踪点，绑定灯光 Emitter 驱动 Optical Flares 镜头光晕与 Trapcode Particular 烟火粒子尾迹，并附纯 AE 原生替代方案。触发关键词：AE乒乓球特效、球类运动追踪、高速小球追踪、火焰球拖尾、粒子尾迹、光晕追踪灯光、After Effects ping pong effect、ball tracking trail、Optical Flares track lights、Trapcode Particular emitter light。
+description: "【纯AE原生/Particular · 制作乒乓球火焰光晕与粒子拖尾特效 / AE乒乓球特效 / 球类运动追踪】 在 After Effects 中为高速乒乓球对打视频制作火焰光晕与粒子拖尾特效：通过 AI 逐帧识别（或手动插值）生成空对象追踪点，绑定灯光 Emitter 驱动 Optical Flares 镜头光晕与 Trapcode Particular 烟火粒子尾迹，并附纯 AE 原生替代方案。触发关键词：AE乒乓球特效、球类运动追踪、高速小球追踪、火焰球拖尾、粒子尾迹、光晕追踪灯光、After Effects ping pong effect、ball tracking trail、Optical Flares track lights、Trapcode Particular emitter light。"
+tags: ["after-effects", "ae-vfx", "制作乒乓球火焰光晕与粒子拖尾特效", "ae-native", "trapcode-particular", "optical-flares", "粒子", "火焰"]
 ---
 
 # AE 制作乒乓球火焰光晕与粒子拖尾特效

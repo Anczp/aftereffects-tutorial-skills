@@ -1,6 +1,7 @@
 ---
 name: ae-ground-growth-anim
-description: 在 After Effects 中使用 Element 3D 与 Deep Glow 2 制作三维地面方格生长动画与发光过渡效果（含暗色磨砂金属群组、电光蓝边缘菲涅尔自发光群组、Animation Engine 定向插值、独立照明通道输出与叠加辉光）。触发词：地面生长动画、方格地面生长、地砖起伏生长、科技地面动画、E3D 生长动画、Element 3D 地面阵列、Animation Engine 过渡、AE ground growth animation、3D grid tile growth、Element 3D Animation Engine、ground emissive wave。
+description: "【E3D/Deep Glow · 制作地面生长动画 / 方格地面生长 / 地砖起伏生长】 在 After Effects 中使用 Element 3D 与 Deep Glow 2 制作三维地面方格生长动画与发光过渡效果（含暗色磨砂金属群组、电光蓝边缘菲涅尔自发光群组、Animation Engine 定向插值、独立照明通道输出与叠加辉光）。触发词：地面生长动画、方格地面生长、地砖起伏生长、科技地面动画、E3D 生长动画、Element 3D 地面阵列、Animation Engine 过渡、AE ground growth animation、3D grid tile growth、Element 3D Animation Engine、ground emissive wave。"
+tags: ["after-effects", "ae-vfx", "制作地面生长动画", "element-3d", "deep-glow", "growth", "生长", "3d"]
 ---
 
 # AE 制作地面生长动画

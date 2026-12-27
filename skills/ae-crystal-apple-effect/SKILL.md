@@ -1,6 +1,7 @@
 ---
 name: ae-crystal-apple-effect
-description: After Effects 崩坏水晶苹果（玻璃折射苹果 + 内部裂纹细线 + 贯穿发光丝线阵列）制作流程与参数核实指南。触发词：崩坏水晶苹果、水晶苹果、玻璃苹果、苹果折射、Element 3D 苹果、E3D 水晶效果、贯穿丝线、AE胡老师、crystal apple、glass apple、fractured crystal apple、E3D refraction、wireframe crystal apple、fresnel glow lines。
+description: "【E3D · 制作崩坏水晶苹果 / 玻璃苹果 / 苹果折射】 After Effects 崩坏水晶苹果（玻璃折射苹果 + 内部裂纹细线 + 贯穿发光丝线阵列）制作流程与参数核实指南。触发词：崩坏水晶苹果、水晶苹果、玻璃苹果、苹果折射、Element 3D 苹果、E3D 水晶效果、贯穿丝线、AE胡老师、crystal apple、glass apple、fractured crystal apple、E3D refraction、wireframe crystal apple、fresnel glow lines。"
+tags: ["after-effects", "ae-vfx", "制作崩坏水晶苹果", "element-3d", "水流", "玻璃", "3d"]
 ---
 
 # AE 制作崩坏水晶苹果

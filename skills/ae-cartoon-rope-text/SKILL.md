@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-rope-text
-description: 在 Adobe After Effects 中使用第三方 2D 物理模拟扩展 PhysicDesk（窗口 → 扩展 → PhysicDesk 中文版，实测 v2.4.440）制作卡通绳索悬挂文字弹跳动画（Cartoon Rope Text / Hanging Bouncy Text），涵盖逐字导入、Huge Brick 1 静态锚条固定、Rope 绳索绑定与可拉伸弹性参数（刚度 0.3 / 恢复速度 0.2）、129 帧物理录制与导出回 AE 标准形状层/文字层，并提供原生表达式与 Newton 等替代方案。适用于「卡通绳索文字」「绳子吊字」「2D物理文字弹跳」「PhysicDesk教程」「AE绳索悬挂动画」。
+description: "【纯AE原生/PhysicDesk · 制作卡通绳索文字 / 绳子吊字 / 2D物理文字弹跳】 在 Adobe After Effects 中使用第三方 2D 物理模拟扩展 PhysicDesk（窗口 → 扩展 → PhysicDesk 中文版，实测 v2.4.440）制作卡通绳索悬挂文字弹跳动画（Cartoon Rope Text / Hanging Bouncy Text），涵盖逐字导入、Huge Brick 1 静态锚条固定、Rope 绳索绑定与可拉伸弹性参数（刚度 0.3 / 恢复速度 0.2）、129 帧物理录制与导出回 AE 标准形状层/文字层，并提供原生表达式与 Newton 等替代方案。适用于「卡通绳索文字」「绳子吊字」「2D物理文字弹跳」「PhysicDesk教程」「AE绳索悬挂动画」。"
+tags: ["after-effects", "ae-vfx", "制作卡通绳索文字", "ae-native", "physicdesk", "text-motion", "文字", "cartoon"]
 ---
 
 # AE 制作卡通绳索文字（PhysicDesk 2D 物理悬挂）

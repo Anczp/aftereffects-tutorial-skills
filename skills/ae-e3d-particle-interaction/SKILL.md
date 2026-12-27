@@ -1,6 +1,7 @@
 ---
 name: ae-e3d-particle-interaction
-description: 在 Adobe After Effects 中用 Element 3D 的反相 Z 深度通道（Z-Buffer）驱动 Trapcode Particular 的「可见性 → Z 缓存」，实现 3D 人物模型与彩色螺旋丝带粒子的真实前后遮挡与穿插环绕；附 MMD Bridge 导出 OBJ 贴图发灰修复流程（100环境 + SSAO + 原生色相/饱和度 + 曲线）。适用于「E3D 粒子穿插」「粒子环绕人物遮挡」「Particular Z-Buffer 交互」「E3D 导出 Z 通道」「MMD 模型 E3D 发灰修复」等需求。
+description: "【E3D/Particular · E3D × Particular 真实前后穿插 / E3D 粒子穿插 / 粒子环绕人物遮挡】 在 Adobe After Effects 中用 Element 3D 的反相 Z 深度通道（Z-Buffer）驱动 Trapcode Particular 的「可见性 → Z 缓存」，实现 3D 人物模型与彩色螺旋丝带粒子的真实前后遮挡与穿插环绕；附 MMD Bridge 导出 OBJ 贴图发灰修复流程（100环境 + SSAO + 原生色相/饱和度 + 曲线）。适用于「E3D 粒子穿插」「粒子环绕人物遮挡」「Particular Z-Buffer 交互」「E3D 导出 Z 通道」「MMD 模型 E3D 发灰修复」等需求。"
+tags: ["after-effects", "ae-vfx", "element-3d", "trapcode-particular", "particles", "粒子", "3d"]
 ---
 
 # AE E3D × Particular 真实前后穿插（Z-Buffer 交互）

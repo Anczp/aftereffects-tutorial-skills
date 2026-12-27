@@ -1,6 +1,7 @@
 ---
 name: ae-mc-cartoon-map
-description: 在 Adobe After Effects 中用 Trapcode Mir 3 将一张彩色地图和一张同构图黑白高差图合成为 Minecraft（MC）方块风卡通立体地图：双预合成预处理（马赛克 + 色调分离 5 级 + 黑白色调去杂色）→ 主合成挂 Mir 3 → 平坦着色、关闭混合、开启深度缓冲、提高环境光遮蔽强度、分形频率归零并仅用 Z 轴振幅层位移 → 拉高顶点分段数形成体素台阶。适用于「MC 立体地图」「方块地形图」「像素非洲地图」「卡通高差地图」「Trapcode Mir 位移地形」。
+description: "【Mir 3 · 制作 MC 方块风卡通立体地图 / MC 立体地图 / 方块地形图】 在 Adobe After Effects 中用 Trapcode Mir 3 将一张彩色地图和一张同构图黑白高差图合成为 Minecraft（MC）方块风卡通立体地图：双预合成预处理（马赛克 + 色调分离 5 级 + 黑白色调去杂色）→ 主合成挂 Mir 3 → 平坦着色、关闭混合、开启深度缓冲、提高环境光遮蔽强度、分形频率归零并仅用 Z 轴振幅层位移 → 拉高顶点分段数形成体素台阶。适用于「MC 立体地图」「方块地形图」「像素非洲地图」「卡通高差地图」「Trapcode Mir 位移地形」。"
+tags: ["after-effects", "ae-vfx", "制作 MC 方块风卡通立体地图", "trapcode-mir", "cartoon", "卡通", "minecraft"]
 ---
 
 # AE 制作 MC 方块风卡通立体地图（Trapcode Mir 3）

@@ -1,6 +1,7 @@
 ---
 name: ae-armor-assemble-anim
-description: 在 After Effects 中制作实拍环绕镜头下的 3D 铠甲汇聚组合与前后穿插遮挡动画（Element 3D OBJ 序列 + 3D 摄像机反求 + Matte Shadow 蒙版阴影）。Triggers: 铠甲组合动画, 铠甲汇聚, 机甲组装, armor assemble animation, armor assembly, Element 3D OBJ sequence, 实拍穿插遮挡, Matte Shadow.
+description: "【E3D · 制作铠甲组合动画 / 铠甲汇聚 / 机甲组装】 在 After Effects 中制作实拍环绕镜头下的 3D 铠甲汇聚组合与前后穿插遮挡动画（Element 3D OBJ 序列 + 3D 摄像机反求 + Matte Shadow 蒙版阴影）。Triggers: 铠甲组合动画, 铠甲汇聚, 机甲组装, armor assemble animation, armor assembly, Element 3D OBJ sequence, 实拍穿插遮挡, Matte Shadow."
+tags: ["after-effects", "ae-vfx", "制作铠甲组合动画", "element-3d", "3d"]
 ---
 
 # AE 制作铠甲组合动画（实拍环绕 + Element 3D OBJ 序列穿插）

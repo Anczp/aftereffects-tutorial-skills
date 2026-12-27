@@ -207,6 +207,10 @@ git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 - 按需单拷：例如只复制 `skills/ae-glass-slice-effect/` 或 `skills/ae-e3d-particle-interaction/`；
 - 批量引用：直接让智能体读取 `skills/<name>/SKILL.md` 即可。
 
+> **Agent 搜不到或只显示前 40 条技能怎么办？（v0.4.1 已优化）**
+> - **Frontmatter 已修复并补齐 `tags`**：全部 **111 份** `SKILL.md` 均已补上标准 `tags` 字段、使用严格双引号转义修复 YAML `: ` 语法风险，并将**核心插件名与中文/英文触发词前置到 `description` 开头**，防止宿主在列表截断（如前 160 字）时丢失检索词。
+> - **ADE / 部分宿主的商店列表截断**：若宿主把外部目录技能标记为 `(from the store)`，默认 `skill_list` 可能按字母序**只显示前 40 条**，且 `store_search` 搜的是**远程官方商店**而不是本地文件夹。推荐按需只拷常用技能，或在你的 Agent 里建一份本地总索引技能（列出 `<skill-name>` 与本地路径），提示 Agent 先查索引再直接用 `read_file` 读取 `SKILL.md`。
+
 ### 2. 给人类学习者直接浏览
 
 直接在 GitHub 网页点开表格中的 `SKILL.md`（以及超长教程附带的 `parameter-sheet.md`），图文对照每一步的参数终值、混合模式、节点连线拓扑和排错提醒。

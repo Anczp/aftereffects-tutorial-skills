@@ -1,6 +1,7 @@
 ---
 name: ae-2027-import-model-anim
-description: 在 Adobe After Effects（AE 25/26/27 高级 3D / Advanced 3D）中导入并激活 3D 模型动画（FBX 烘焙动画 / GLB / glTF）。完整覆盖 3ds Max 导出 FBX 勾选「烘焙动画（Bake Animation）」、解决 AE 导入后默认静止的关键操作——展开图层「动画选项（Animation Options）→ 名称（Name）」手动选择 Take 001，附双案例（墙体破碎动画 + 路径约束动画）像素核验对照、AE 版本差异、排错表与供应商中立自动化边界。触发词：AE 2027 导入模型动画、FBX 动画不播放、GLB 动画导入、Bake Animation、烘焙动画、动画选项、Animation Options、Take 001、Advanced 3D、高级 3D、3ds Max 导出 FBX 到 AE、模型设置、破碎动画导入、路径约束动画导入。
+description: "【纯AE原生/RealFlow · 导入 3D 模型动画完全指南 / AE 2027 导入模型动画 / FBX 动画不播放】 在 Adobe After Effects（AE 25/26/27 高级 3D / Advanced 3D）中导入并激活 3D 模型动画（FBX 烘焙动画 / GLB / glTF）。完整覆盖 3ds Max 导出 FBX 勾选「烘焙动画（Bake Animation）」、解决 AE 导入后默认静止的关键操作——展开图层「动画选项（Animation Options）→ 名称（Name）」手动选择 Take 001，附双案例（墙体破碎动画 + 路径约束动画）像素核验对照、AE 版本差异、排错表与供应商中立自动化边界。触发词：AE 2027 导入模型动画、FBX 动画不播放、GLB 动画导入、Bake Animation、烘焙动画、动画选项、Animation Options、Take 001、Advanced 3D、高级 3D、3ds Max 导出 FBX 到 AE、模型设置、破碎动画导入、路径约束动画导入。"
+tags: ["after-effects", "ae-vfx", "导入 3D 模型动画完全指南", "ae-native", "realflow", "3d"]
 ---
 
 # AE 导入 3D 模型动画完全指南（FBX 烘焙 + 动画选项手动载入）

@@ -1,6 +1,7 @@
 ---
 name: ae-stylized-cup-op
-description: 在 After Effects 中制作《酒鬼女神》OP 风格的红白黑高对比 3D 卡通玻璃酒杯效果。使用 Element 3D 原语（管+圆柱）建杯、锥化变形塑形、环形粒子复制、Glass/Paint Red 材质与高对比环境贴图，并叠加原生 CC Threshold RGB 完成硬边风格化。触发词：酒鬼女神、OP风格化杯子、卡通酒杯、E3D玻璃杯、CC Threshold RGB、stylized cup、anime OP cup、cel-shaded glass、Element 3D cup、threshold RGB stylize。
+description: "【纯AE原生/E3D · 酒鬼女神 OP 风格化杯子 / OP风格化杯子 / 卡通酒杯】 在 After Effects 中制作《酒鬼女神》OP 风格的红白黑高对比 3D 卡通玻璃酒杯效果。使用 Element 3D 原语（管+圆柱）建杯、锥化变形塑形、环形粒子复制、Glass/Paint Red 材质与高对比环境贴图，并叠加原生 CC Threshold RGB 完成硬边风格化。触发词：酒鬼女神、OP风格化杯子、卡通酒杯、E3D玻璃杯、CC Threshold RGB、stylized cup、anime OP cup、cel-shaded glass、Element 3D cup、threshold RGB stylize。"
+tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "ae-native", "element-3d", "粒子", "glass", "玻璃"]
 ---
 
 # 酒鬼女神 OP 风格化杯子（Element 3D + CC Threshold RGB）

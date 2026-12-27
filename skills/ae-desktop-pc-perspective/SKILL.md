@@ -1,6 +1,7 @@
 ---
 name: ae-desktop-pc-perspective
-description: 在 After Effects 中将实拍或 AI 生成的桌面笔记本电脑运镜画面合成为“屏幕内嵌伪 3D 纵深空间”的透视效果（基于 3D 摄像机跟踪、Element 3D 盒模型翻转法线、群组空对象归零对齐、RotoBezier 屏幕开窗遮罩与辅助照明阴影贴图）。触发词：桌面电脑透视、笔记本屏幕3D空间、裸眼3D电脑屏、屏幕里装房间、伪3D透视合成、desktop PC perspective、laptop screen 3D room、screen portal VFX、Element 3D inverted box。
+description: "【E3D · 制作桌面电脑透视效果 / 笔记本屏幕3D空间 / 裸眼3D电脑屏】 在 After Effects 中将实拍或 AI 生成的桌面笔记本电脑运镜画面合成为“屏幕内嵌伪 3D 纵深空间”的透视效果（基于 3D 摄像机跟踪、Element 3D 盒模型翻转法线、群组空对象归零对齐、RotoBezier 屏幕开窗遮罩与辅助照明阴影贴图）。触发词：桌面电脑透视、笔记本屏幕3D空间、裸眼3D电脑屏、屏幕里装房间、伪3D透视合成、desktop PC perspective、laptop screen 3D room、screen portal VFX、Element 3D inverted box。"
+tags: ["after-effects", "ae-vfx", "制作桌面电脑透视效果", "element-3d", "3d"]
 ---
 
 # AE 制作桌面电脑透视效果

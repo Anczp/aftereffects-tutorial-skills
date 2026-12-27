@@ -1,6 +1,7 @@
 ---
 name: ae-film-strip-orbit
-description: 在 Adobe After Effects 中纯原生制作胶卷环绕/照片胶片 3D 圆柱环绕遮挡效果（Film Strip Orbit / CC Cylinder Photo Wrap）。触发词：胶卷环绕、胶片缠绕、照片环绕、圆柱环绕、CC Cylinder、前后交错环绕、Alpha 轨道遮罩填充、Outside Inside 分层、film strip orbit、photo carousel cylinder、film wrap around subject、After Effects orbit animation。
+description: "【纯AE原生 · 制作胶卷环绕 / 胶片缠绕 / 照片环绕】 在 Adobe After Effects 中纯原生制作胶卷环绕/照片胶片 3D 圆柱环绕遮挡效果（Film Strip Orbit / CC Cylinder Photo Wrap）。触发词：胶卷环绕、胶片缠绕、照片环绕、圆柱环绕、CC Cylinder、前后交错环绕、Alpha 轨道遮罩填充、Outside Inside 分层、film strip orbit、photo carousel cylinder、film wrap around subject、After Effects orbit animation。"
+tags: ["after-effects", "ae-vfx", "制作胶卷环绕", "ae-native", "film-strip", "胶片", "胶卷", "3d"]
 ---
 
 # AE 制作胶卷环绕（Film Strip Orbit）

@@ -1,6 +1,7 @@
 ---
 name: ae-watercolor-ink-flow
-description: 在 Adobe After Effects 中使用新版 Trapcode Particular 多系统（主系统引导 + 系统 2 从父系统发射 + 300×300 垂直细条切片精灵）制作炫彩水彩墨条流动与油画拖尾生长特效（AE watercolor ink flow / paint stroke particle trail / brush ribbon growth）。覆盖白底黑墨提取白化、5 秒横向扫描剖面遮罩、湍流继承隔离纠偏、精灵「在产生时开始-播放一次」时间取样与「颜色随机 + 继承父级颜色 + 上色 100%」三段染色链路。
+description: "【纯AE原生/Particular · 水彩墨条流动】 在 Adobe After Effects 中使用新版 Trapcode Particular 多系统（主系统引导 + 系统 2 从父系统发射 + 300×300 垂直细条切片精灵）制作炫彩水彩墨条流动与油画拖尾生长特效（AE watercolor ink flow / paint stroke particle trail / brush ribbon growth）。覆盖白底黑墨提取白化、5 秒横向扫描剖面遮罩、湍流继承隔离纠偏、精灵「在产生时开始-播放一次」时间取样与「颜色随机 + 继承父级颜色 + 上色 100%」三段染色链路。"
+tags: ["after-effects", "ae-vfx", "水彩墨条流动", "ae-native", "trapcode-particular", "trapcode-form", "water-fluid", "水流"]
 ---
 
 # AE 水彩墨条流动（油画风粒子拖尾生长）

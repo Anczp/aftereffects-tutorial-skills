@@ -1,6 +1,7 @@
 ---
 name: ae-glowing-speed-lines
-description: 在 After Effects 中用双套 Trapcode Particular 制作 3D 穿梭流光速度线与等距冲击波圆环隧道：1080×1080 描边圆环图层发射器（关塌陷变换小太阳、Layer RGB 改「无」）驱动 Aux 辅助系统与拱形 Size Over Life 曲线形成两头尖中间粗的锥形镭射光束，叠加 Deep Glow 2 辉光；再用第二套 Particular 定向发射（X 旋转 180°、传播 0、速度 1440、低数量 2→1）绑定双蒙版相减羽化的翠青色「冲击波」纹理多边形，叠出空间传送隧道效果。适用于「流光速度线」「穿梭隧道」「冲击波圆环」「传送特效」「动漫速度线」等场景。
+description: "【Particular/Deep Glow · 流光速度线与冲击波隧道制作 / 穿梭隧道 / 冲击波圆环】 在 After Effects 中用双套 Trapcode Particular 制作 3D 穿梭流光速度线与等距冲击波圆环隧道：1080×1080 描边圆环图层发射器（关塌陷变换小太阳、Layer RGB 改「无」）驱动 Aux 辅助系统与拱形 Size Over Life 曲线形成两头尖中间粗的锥形镭射光束，叠加 Deep Glow 2 辉光；再用第二套 Particular 定向发射（X 旋转 180°、传播 0、速度 1440、低数量 2→1）绑定双蒙版相减羽化的翠青色「冲击波」纹理多边形，叠出空间传送隧道效果。适用于「流光速度线」「穿梭隧道」「冲击波圆环」「传送特效」「动漫速度线」等场景。"
+tags: ["after-effects", "ae-vfx", "流光速度线与冲击波隧道制作", "trapcode-particular", "deep-glow", "3d"]
 ---
 
 # AE 流光速度线与冲击波隧道制作

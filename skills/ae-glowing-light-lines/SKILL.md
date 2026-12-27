@@ -1,6 +1,7 @@
 ---
 name: ae-glowing-light-lines
-description: 在 Adobe After Effects 中制作金色流光线条、萦绕星点与翻飞书页（Glowing Light Lines & Flying Pages）三合一视觉特效。采用「3D 点光源 S 形路径 + 800×800 八点剖面母体 → Trapcode Particular 1（三项清零 + 暗金 #804200 + 相加防过曝）→ Particular 2 萦绕星点（+可选 Deep Glow）→ Element 3D 高细分 Plane 弯曲/噪波/自转预渲染 Alpha MOV → Particular 3 通过 Motion Path 1 绑定复制灯光沿轨迹翻飞」完整管线。适用于国风/仙侠/歌词 PV 主视觉、颁奖包装、纪念回顾开场与书页飞舞流光镜头。含逐帧核验参数表、原生近似替代方案、排错清单及供应商中立自动化三级降级边界。
+description: "【纯AE原生/E3D · 金色流光线条与翻飞书页】 在 Adobe After Effects 中制作金色流光线条、萦绕星点与翻飞书页（Glowing Light Lines & Flying Pages）三合一视觉特效。采用「3D 点光源 S 形路径 + 800×800 八点剖面母体 → Trapcode Particular 1（三项清零 + 暗金 #804200 + 相加防过曝）→ Particular 2 萦绕星点（+可选 Deep Glow）→ Element 3D 高细分 Plane 弯曲/噪波/自转预渲染 Alpha MOV → Particular 3 通过 Motion Path 1 绑定复制灯光沿轨迹翻飞」完整管线。适用于国风/仙侠/歌词 PV 主视觉、颁奖包装、纪念回顾开场与书页飞舞流光镜头。含逐帧核验参数表、原生近似替代方案、排错清单及供应商中立自动化三级降级边界。"
+tags: ["after-effects", "ae-vfx", "金色流光线条与翻飞书页", "ae-native", "element-3d", "trapcode-particular", "deep-glow", "3d"]
 ---
 
 # 金色流光线条与翻飞书页（AE Glowing Light Lines）

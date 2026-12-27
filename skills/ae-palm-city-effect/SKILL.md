@@ -1,6 +1,7 @@
 ---
 name: ae-palm-city-effect
-description: 在 Adobe After Effects 中制作炫酷「掌中城市 / 3D 微缩城市漂浮手掌」实拍合成特效（3D 摄像机跟踪 + Element 3D 城市建模与材质变体 + Group Null 绑定 + Roto 笔刷手部前景遮挡）。Trigger keywords: 掌中城市, 手掌城市, 掌心微缩城市, AE 3D跟踪合成, palm city effect, miniature city in hand, AE Element 3D tracking composite.
+description: "【E3D · 制作炫酷掌中城市特效 / 手掌城市 / 掌心微缩城市】 在 Adobe After Effects 中制作炫酷「掌中城市 / 3D 微缩城市漂浮手掌」实拍合成特效（3D 摄像机跟踪 + Element 3D 城市建模与材质变体 + Group Null 绑定 + Roto 笔刷手部前景遮挡）。Trigger keywords: 掌中城市, 手掌城市, 掌心微缩城市, AE 3D跟踪合成, palm city effect, miniature city in hand, AE Element 3D tracking composite."
+tags: ["after-effects", "ae-vfx", "制作炫酷掌中城市特效", "element-3d", "3d"]
 ---
 
 # AE 制作炫酷掌中城市特效

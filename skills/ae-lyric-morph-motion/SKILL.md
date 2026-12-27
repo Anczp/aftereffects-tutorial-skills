@@ -1,6 +1,7 @@
 ---
 name: ae-lyric-morph-motion
-description: 在 Adobe After Effects 中制作英文/中文歌词文字的错落排版变形与曲线拖尾动效（TextExploder 拆单字 → 复制竖版变体文字 → Super_Morphings 1.0.2 Shift 交替配对变形 → Trails Count=1 单条拖尾连线及左上角偏移 Bug 修复），并提供零脚本纯原生 ExtendScript/形状路径替代方案与 AE MCP 三级自动化边界。适用于歌词 PV、MV 动态排版、字效转场。
+description: "【TextExploder/Super Morphings · 文字歌词动效变形】 在 Adobe After Effects 中制作英文/中文歌词文字的错落排版变形与曲线拖尾动效（TextExploder 拆单字 → 复制竖版变体文字 → Super_Morphings 1.0.2 Shift 交替配对变形 → Trails Count=1 单条拖尾连线及左上角偏移 Bug 修复），并提供零脚本纯原生 ExtendScript/形状路径替代方案与 AE MCP 三级自动化边界。适用于歌词 PV、MV 动态排版、字效转场。"
+tags: ["after-effects", "ae-vfx", "文字歌词动效变形", "textexploder", "super-morphings", "text-motion", "文字"]
 ---
 
 # AE 文字歌词动效变形（AE Lyric Morph Motion）

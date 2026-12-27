@@ -1,6 +1,7 @@
 ---
 name: ae-hanging-film-effect
-description: 在 Adobe After Effects 中制作「崩坏悬挂胶片」3D 动态视觉效果（基于 Video Copilot Element 3D 挤压胶片、外部夹子模型、红漆挂杆、粒子复制阵列与随机旋转噪波），并提供无第三方插件时的纯 AE 原生 3D 图层替代方案。适用触发词：崩坏悬挂胶片、悬挂胶片、3D 胶片阵、照片墙悬挂、胶片晃动、Element 3D 胶片、hanging film effect、film strip hanging、damaged film wall、E3D photo holder。
+description: "【纯AE原生/E3D · 制作崩坏悬挂胶片效果 / 3D 胶片阵 / 照片墙悬挂】 在 Adobe After Effects 中制作「崩坏悬挂胶片」3D 动态视觉效果（基于 Video Copilot Element 3D 挤压胶片、外部夹子模型、红漆挂杆、粒子复制阵列与随机旋转噪波），并提供无第三方插件时的纯 AE 原生 3D 图层替代方案。适用触发词：崩坏悬挂胶片、悬挂胶片、3D 胶片阵、照片墙悬挂、胶片晃动、Element 3D 胶片、hanging film effect、film strip hanging、damaged film wall、E3D photo holder。"
+tags: ["after-effects", "ae-vfx", "制作崩坏悬挂胶片效果", "ae-native", "element-3d", "粒子", "film-strip", "胶片"]
 ---
 
 # AE 制作崩坏悬挂胶片效果

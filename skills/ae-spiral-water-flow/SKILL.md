@@ -1,6 +1,7 @@
 ---
 name: ae-spiral-water-flow
-description: 使用 RealFlow 10 生成螺旋导流流体网格序列，并结合 After Effects 与 Video Copilot Element 3D 2.2.3 制作清透螺旋水流盘绕主体（如西洋剑）及双层景深背景虚化合成。触发词：螺旋水流、水龙卷、流体环绕、RealFlow、Element 3D、E3D、玻璃水流、spiral water flow、water vortex、fluid swirl、OBJ sequence。
+description: "【E3D/RealFlow · 螺旋水流环绕效果 / 水龙卷 / 流体环绕】 使用 RealFlow 10 生成螺旋导流流体网格序列，并结合 After Effects 与 Video Copilot Element 3D 2.2.3 制作清透螺旋水流盘绕主体（如西洋剑）及双层景深背景虚化合成。触发词：螺旋水流、水龙卷、流体环绕、RealFlow、Element 3D、E3D、玻璃水流、spiral water flow、water vortex、fluid swirl、OBJ sequence。"
+tags: ["after-effects", "ae-vfx", "螺旋水流环绕效果", "element-3d", "realflow", "water-fluid", "水流", "3d"]
 ---
 
 # AE 螺旋水流环绕效果（RealFlow 10 + Element 3D）

@@ -1,6 +1,7 @@
 ---
 name: ae-anime-op-light-rays
-description: 在 Adobe After Effects 中复刻《刀剑神域 Alicization》风格三大动漫 OP 粒子光线镜头：镜头一「穿梭冲屏光流线」（Trapcode Particular 定向 X=180° + 速度 500 + Aux 连续拖尾刀刃曲线 + #2589B3 Add）、镜头二「高密度 AI 大脑/星云粒子球」（Trapcode Form 单层球壳 1000×200 + 分形场 Displace 200 + #77DDFF + 原生发光 AB 色 + 反向 Alpha 圆遮罩）、镜头三「三层方形数字光柱」（3 层 Trapcode Particular 差异种子/尺寸/速度 + Inherit Main Velocity 控距 + 顶层调整图层原生发光染琥珀金 #C58427 至暗赤红 #9B1A17）。含全参数核验速查表、10 张原帧高清标注图、中英对照、口播与面板纠偏、插件替代思路、排错表与自动化三级链。适用于动漫 OP 光线、穿梭隧道、粒子星云球、数字方点光柱、Alicization 风格特效。
+description: "【Particular/Form · 动漫 OP 光线三镜头】 在 Adobe After Effects 中复刻《刀剑神域 Alicization》风格三大动漫 OP 粒子光线镜头：镜头一「穿梭冲屏光流线」（Trapcode Particular 定向 X=180° + 速度 500 + Aux 连续拖尾刀刃曲线 + #2589B3 Add）、镜头二「高密度 AI 大脑/星云粒子球」（Trapcode Form 单层球壳 1000×200 + 分形场 Displace 200 + #77DDFF + 原生发光 AB 色 + 反向 Alpha 圆遮罩）、镜头三「三层方形数字光柱」（3 层 Trapcode Particular 差异种子/尺寸/速度 + Inherit Main Velocity 控距 + 顶层调整图层原生发光染琥珀金 #C58427 至暗赤红 #9B1A17）。含全参数核验速查表、10 张原帧高清标注图、中英对照、口播与面板纠偏、插件替代思路、排错表与自动化三级链。适用于动漫 OP 光线、穿梭隧道、粒子星云球、数字方点光柱、Alicization 风格特效。"
+tags: ["after-effects", "ae-vfx", "动漫 OP 光线三镜头", "trapcode-particular", "trapcode-form", "trapcode-starglow", "粒子", "anime"]
 ---
 
 # AE 动漫 OP 光线三镜头（《刀剑神域 Alicization》风）

@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-film-strip
-description: 在 Adobe After Effects 中使用 BAO Boa（非 Stardust）将 5000×500 超长条四色渐变卡通胶卷预合成沿开放 S 形 Mask 弯曲成 3D 流动胶卷，并叠加纯白硬边投影。适用于「AE卡通胶卷」「3D胶卷流动」「BAO Boa 路径扭曲」「Cartoon Film Strip」「Film Ribbon Path Bend」等需求。
+description: "【Stardust/BAO Boa · 制作卡通 3D 流动胶卷效果 / AE卡通胶卷 / 3D胶卷流动】 在 Adobe After Effects 中使用 BAO Boa（非 Stardust）将 5000×500 超长条四色渐变卡通胶卷预合成沿开放 S 形 Mask 弯曲成 3D 流动胶卷，并叠加纯白硬边投影。适用于「AE卡通胶卷」「3D胶卷流动」「BAO Boa 路径扭曲」「Cartoon Film Strip」「Film Ribbon Path Bend」等需求。"
+tags: ["after-effects", "ae-vfx", "制作卡通 3D 流动胶卷效果", "stardust", "bao-boa", "cartoon", "卡通", "film-strip"]
 ---
 
 # AE 制作卡通 3D 流动胶卷效果

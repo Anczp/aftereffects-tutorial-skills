@@ -1,6 +1,7 @@
 ---
 name: ae-weapon-particle-glow
-description: 在 Adobe After Effects 中使用 Red Giant Trapcode Particular 双层粒子与自定义长条纹理预合成（500×100），为静态或动态武器素材制作暖金色粒子流光与拖尾效果（附纯原生替代方案）；触发词：武器粒子流光、武器发光、武器特效、粒子拖尾、长条流光、AE粒子、weapon particle glow、weapon trail、Trapcode Particular weapon、energy blade glow。
+description: "【Particular/Deep Glow · 制作武器粒子流光 / 武器发光 / 武器特效】 在 Adobe After Effects 中使用 Red Giant Trapcode Particular 双层粒子与自定义长条纹理预合成（500×100），为静态或动态武器素材制作暖金色粒子流光与拖尾效果（附纯原生替代方案）；触发词：武器粒子流光、武器发光、武器特效、粒子拖尾、长条流光、AE粒子、weapon particle glow、weapon trail、Trapcode Particular weapon、energy blade glow。"
+tags: ["after-effects", "ae-vfx", "制作武器粒子流光", "trapcode-particular", "deep-glow", "particles", "粒子"]
 ---
 
 # AE 制作武器粒子流光

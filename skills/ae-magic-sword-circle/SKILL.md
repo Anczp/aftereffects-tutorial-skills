@@ -1,6 +1,7 @@
 ---
 name: ae-magic-sword-circle
-description: 在 Adobe After Effects 中使用 Element 3D 制作 3D 剑阵环绕人物效果（Magic Sword Circle / 3D Weapon Ring Wrap）。涵盖 OBJ 剑模型导入与金属材质反光、粒子复制环形阵列、Roto 笔刷前景分离、以及摄像机截止（Camera Clipping）前后双层截断穿插。触发词：剑阵环绕、飞剑环绕、万剑归宗、3D 武器环绕、Element 3D 环形阵列、摄像机截止分层、Roto 笔刷遮挡、magic sword circle、flying swords orbit、Element 3D ring replicator、camera clipping front back split、After Effects sword array。
+description: "【纯AE原生/E3D · 制作 3D 剑阵环绕 / 飞剑环绕 / 万剑归宗】 在 Adobe After Effects 中使用 Element 3D 制作 3D 剑阵环绕人物效果（Magic Sword Circle / 3D Weapon Ring Wrap）。涵盖 OBJ 剑模型导入与金属材质反光、粒子复制环形阵列、Roto 笔刷前景分离、以及摄像机截止（Camera Clipping）前后双层截断穿插。触发词：剑阵环绕、飞剑环绕、万剑归宗、3D 武器环绕、Element 3D 环形阵列、摄像机截止分层、Roto 笔刷遮挡、magic sword circle、flying swords orbit、Element 3D ring replicator、camera clipping front back split、After Effects sword array。"
+tags: ["after-effects", "ae-vfx", "制作 3D 剑阵环绕", "ae-native", "element-3d", "粒子", "3d"]
 ---
 
 # AE 制作 3D 剑阵环绕（Magic Sword Circle）

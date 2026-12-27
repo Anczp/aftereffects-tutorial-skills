@@ -1,6 +1,7 @@
 ---
 name: ae-text-flip-anim
-description: 在 Adobe After Effects 中 100% 纯原生零第三方插件制作「文字卡片翻转 + RGB 三色描边错帧拖尾」动画（Text Card Flip / Glitch Outline Trail）。通过双渐变文字预合成、高对比分形杂色黑白贴图驱动「卡片擦除（Card Wipe）」随机碎块翻转与 XYZ 位置抖动，再叠加纯黑填充 + 图层样式红绿蓝描边错帧残影。适用于文字翻转转场、Logo 翻牌变形、片头标题切换、卡片碎裂过渡、RGB 故障描边拖尾等需求。
+description: "【纯AE原生/E3D · 文字卡片翻转与 RGB 描边拖尾动画】 在 Adobe After Effects 中 100% 纯原生零第三方插件制作「文字卡片翻转 + RGB 三色描边错帧拖尾」动画（Text Card Flip / Glitch Outline Trail）。通过双渐变文字预合成、高对比分形杂色黑白贴图驱动「卡片擦除（Card Wipe）」随机碎块翻转与 XYZ 位置抖动，再叠加纯黑填充 + 图层样式红绿蓝描边错帧残影。适用于文字翻转转场、Logo 翻牌变形、片头标题切换、卡片碎裂过渡、RGB 故障描边拖尾等需求。"
+tags: ["after-effects", "ae-vfx", "文字卡片翻转与 RGB 描边拖尾动画", "ae-native", "element-3d", "text-motion", "文字"]
 ---
 
 # AE 文字卡片翻转与 RGB 描边拖尾动画

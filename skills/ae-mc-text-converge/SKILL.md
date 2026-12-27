@@ -1,6 +1,7 @@
 ---
 name: ae-mc-text-converge
-description: 在 After Effects 中用 Trapcode Form 制作 Minecraft（MC）风格的发光像素方块文字汇聚动画：单层方形粒子网格读取文字预合成，再由独立的黑白「线性擦除」过渡合成作为 Disperse 图层贴图，实现带斜向羽化方向感的散开→汇聚成形效果，并叠加 Deep Glow 2 发光（含原生 Glow 替代方案）。适用于 MC 混剪、歌词 PV、片头像素字入场/消散。
+description: "【Form/Deep Glow · 制作 MC 风格像素文字汇聚】 在 After Effects 中用 Trapcode Form 制作 Minecraft（MC）风格的发光像素方块文字汇聚动画：单层方形粒子网格读取文字预合成，再由独立的黑白「线性擦除」过渡合成作为 Disperse 图层贴图，实现带斜向羽化方向感的散开→汇聚成形效果，并叠加 Deep Glow 2 发光（含原生 Glow 替代方案）。适用于 MC 混剪、歌词 PV、片头像素字入场/消散。"
+tags: ["after-effects", "ae-vfx", "制作 MC 风格像素文字汇聚", "trapcode-form", "deep-glow", "text-motion", "文字", "粒子"]
 ---
 
 # AE 制作 MC 风格像素文字汇聚（Trapcode Form）

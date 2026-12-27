@@ -1,6 +1,7 @@
 ---
 name: ae-block-image-transition
-description: 在 Adobe After Effects 中使用原生「网格 (Grid) + 自动追踪 (Auto-trace)」生成独立方块 Mask，配合 Video Copilot Element 3D（E3D 挤出 + Photo Holder 原始贴图 + 使用图层 UV + 3D 网格 Z 轴 8 层阵列 + 多物体位移拉开与大小封缝）制作「方块图像转场 / 画面切割穿梭隧道」效果。适用于「AE方块图像转场」「画面切片穿梭」「3D方块隧道转场」「block image transition」「E3D grid extrusion transition」「auto-trace grid mask」。
+description: "【纯AE原生/E3D · 方块图像转场 / AE方块图像转场 / 画面切片穿梭】 在 Adobe After Effects 中使用原生「网格 (Grid) + 自动追踪 (Auto-trace)」生成独立方块 Mask，配合 Video Copilot Element 3D（E3D 挤出 + Photo Holder 原始贴图 + 使用图层 UV + 3D 网格 Z 轴 8 层阵列 + 多物体位移拉开与大小封缝）制作「方块图像转场 / 画面切割穿梭隧道」效果。适用于「AE方块图像转场」「画面切片穿梭」「3D方块隧道转场」「block image transition」「E3D grid extrusion transition」「auto-trace grid mask」。"
+tags: ["after-effects", "ae-vfx", "方块图像转场", "ae-native", "element-3d", "transition", "3d"]
 ---
 
 # AE 方块图像转场（Grid + Auto-trace + Element 3D 阵列穿梭）

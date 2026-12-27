@@ -1,6 +1,7 @@
 ---
 name: ae-wine-glass-splash
-description: 使用 RealFlow 10 流体解算导出 OBJ 序列并结合 Adobe After Effects 与 Element 3D (E3D) 制作逼真的高脚杯晃动洒水与飞溅红酒效果；触发词：酒杯洒水、酒鬼女神、高脚杯洒水、液体飞溅、流体模拟、AE流体、RealFlow酒杯、Element 3D流体、OBJ序列导入、wine glass splash、liquid splash AE、RealFlow OBJ sequence、E3D glass liquid。
+description: "【E3D/RealFlow · 制作酒鬼女神酒杯洒水 / 高脚杯洒水 / 液体飞溅】 使用 RealFlow 10 流体解算导出 OBJ 序列并结合 Adobe After Effects 与 Element 3D (E3D) 制作逼真的高脚杯晃动洒水与飞溅红酒效果；触发词：酒杯洒水、酒鬼女神、高脚杯洒水、液体飞溅、流体模拟、AE流体、RealFlow酒杯、Element 3D流体、OBJ序列导入、wine glass splash、liquid splash AE、RealFlow OBJ sequence、E3D glass liquid。"
+tags: ["after-effects", "ae-vfx", "制作酒鬼女神酒杯洒水", "element-3d", "realflow", "deep-glow", "水流", "流体"]
 ---
 
 # AE 制作酒鬼女神酒杯洒水（RealFlow 10 + Element 3D）

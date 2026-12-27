@@ -1,6 +1,7 @@
 ---
 name: ae-coin-drop-op
-description: 复刻「酒鬼女神OP」双面硬币掉落与刚体堆砌片头效果（After Effects）。基于 Physic3D 扩展进行 3D 刚体粒子发射、碰撞堆砌与棚拍灯光录制，导出至 AE 原生高级 3D（Advanced 3D）合成，并通过「素材分配 → 添加覆盖」批量挂载正反双面硬币贴图。Triggers: 硬币掉落, 金币掉落, 硬币堆砌, 刚体掉落, 酒鬼女神OP, coin drop, coin pile, rigid body coin drop, Physic3D, AE double-sided coin, Advanced 3D material override.
+description: "【E3D/Physic3D · 酒鬼女神OP 双面硬币掉落与刚体堆砌 / 金币掉落 / 硬币堆砌】 复刻「酒鬼女神OP」双面硬币掉落与刚体堆砌片头效果（After Effects）。基于 Physic3D 扩展进行 3D 刚体粒子发射、碰撞堆砌与棚拍灯光录制，导出至 AE 原生高级 3D（Advanced 3D）合成，并通过「素材分配 → 添加覆盖」批量挂载正反双面硬币贴图。Triggers: 硬币掉落, 金币掉落, 硬币堆砌, 刚体掉落, 酒鬼女神OP, coin drop, coin pile, rigid body coin drop, Physic3D, AE double-sided coin, Advanced 3D material override."
+tags: ["after-effects", "ae-vfx", "酒鬼女神OP 双面硬币掉落与刚体堆砌", "element-3d", "physic3d", "粒子", "3d"]
 ---
 
 # 酒鬼女神OP 双面硬币掉落与刚体堆砌

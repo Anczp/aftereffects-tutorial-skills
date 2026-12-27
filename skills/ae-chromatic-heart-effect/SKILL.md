@@ -1,6 +1,7 @@
 ---
 name: ae-chromatic-heart-effect
-description: 在 Adobe After Effects 中制作崩坏炫彩 3D 玻璃心脏效果（反射贴图黑白化预处理、Element 3D 导入 heart.obj 折射玻璃材质与自定义环境贴图、35mm 摄像机、SSAO 环境光吸收、Holographic Foil 全息虹彩条纹、Deform 锥化心跳挤压形变、Group 2 环形金属线条）。触发词：崩坏炫彩心脏、炫彩心脏、全息玻璃心脏、3D 心脏特效、折射心脏、Holographic Foil、Element 3D 心脏、chromatic heart、iridescent heart、glitched rainbow heart、3D glass heart AE。
+description: "【E3D · 制作崩坏炫彩心脏 / 全息玻璃心脏 / 3D 心脏特效】 在 Adobe After Effects 中制作崩坏炫彩 3D 玻璃心脏效果（反射贴图黑白化预处理、Element 3D 导入 heart.obj 折射玻璃材质与自定义环境贴图、35mm 摄像机、SSAO 环境光吸收、Holographic Foil 全息虹彩条纹、Deform 锥化心跳挤压形变、Group 2 环形金属线条）。触发词：崩坏炫彩心脏、炫彩心脏、全息玻璃心脏、3D 心脏特效、折射心脏、Holographic Foil、Element 3D 心脏、chromatic heart、iridescent heart、glitched rainbow heart、3D glass heart AE。"
+tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "玻璃", "3d"]
 ---
 
 # AE 制作崩坏炫彩心脏

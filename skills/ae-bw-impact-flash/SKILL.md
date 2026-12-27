@@ -1,6 +1,7 @@
 ---
 name: ae-bw-impact-flash
-description: 在 Adobe After Effects 中 100% 原生零第三方插件制作「黑白闪冲击帧 / 横向笔触拉丝」风格效果：底层用「色调 (Tint) + CC Threshold (Blend w. Original 38%)」保留灰阶层次，上层用「普通阈值 (Threshold) + 提取 (Extract)」抠白留黑并用蒙版圈定局部拉丝区域，再引用隐藏的「分形杂色 (Fractal Noise) 条纹预合成」作为「置换图 (Displacement Map)」驱动纯横轴笔触撕裂。适用于动漫剪辑、PvP Montage、卡点爆发、Impact Frame 风格化转场。
+description: "【纯AE原生 · 原生黑白闪冲击帧与横向拉丝笔触】 在 Adobe After Effects 中 100% 原生零第三方插件制作「黑白闪冲击帧 / 横向笔触拉丝」风格效果：底层用「色调 (Tint) + CC Threshold (Blend w. Original 38%)」保留灰阶层次，上层用「普通阈值 (Threshold) + 提取 (Extract)」抠白留黑并用蒙版圈定局部拉丝区域，再引用隐藏的「分形杂色 (Fractal Noise) 条纹预合成」作为「置换图 (Displacement Map)」驱动纯横轴笔触撕裂。适用于动漫剪辑、PvP Montage、卡点爆发、Impact Frame 风格化转场。"
+tags: ["after-effects", "ae-vfx", "原生黑白闪冲击帧与横向拉丝笔触", "ae-native"]
 ---
 
 # AE 原生黑白闪冲击帧与横向拉丝笔触（ae-bw-impact-flash）

@@ -1,6 +1,7 @@
 ---
 name: ae-compass-underwater-bubbles
-description: 在 Adobe After Effects 中复刻崩坏罗盘沉入水底与 3D 环绕气泡效果（Element 3D 2.2.3 + Trapcode Particular Rising Bubbles 预设 + 双层夹心深度遮挡）。触发关键词：崩坏罗盘、水下气泡、沉入水底、Element 3D 玻璃材质、Trapcode Particular 3D模型发射器、前后夹心遮挡、SSAO、Form in Particular、Rising Bubbles、compass underwater bubbles、underwater sinking object、depth interleaving bubbles。
+description: "【E3D/Particular · 崩坏罗盘水下气泡效果 / 沉入水底 / Element 3D 玻璃材质】 在 Adobe After Effects 中复刻崩坏罗盘沉入水底与 3D 环绕气泡效果（Element 3D 2.2.3 + Trapcode Particular Rising Bubbles 预设 + 双层夹心深度遮挡）。触发关键词：崩坏罗盘、水下气泡、沉入水底、Element 3D 玻璃材质、Trapcode Particular 3D模型发射器、前后夹心遮挡、SSAO、Form in Particular、Rising Bubbles、compass underwater bubbles、underwater sinking object、depth interleaving bubbles。"
+tags: ["after-effects", "ae-vfx", "崩坏罗盘水下气泡效果", "element-3d", "trapcode-particular", "trapcode-form", "water-fluid", "水流"]
 ---
 
 # 崩坏罗盘水下气泡效果

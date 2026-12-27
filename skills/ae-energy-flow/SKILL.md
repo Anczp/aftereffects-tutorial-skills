@@ -1,6 +1,7 @@
 ---
 name: ae-energy-flow
-description: 在 Adobe After Effects 中用 Stardust（Model 平面 + Material 自发光贴图 + Deform 灯光路径与 Twist 扭曲）结合 AE 自带「烟雾升腾 (Rising Smoke)」长条流动贴图与顶层 Deep Glow 2/3 单双色指数辉光，制作环绕角色、带 3D 空间透视与独立多路径的丝状能量流动特效。适用于「能量流动」「丝状流光」「角色气场」「Stardust 路径丝带」「红橙色魔气/灵气」等场景。含 A/B 双支线完整节点拓扑、全参数实测值、原生/第三方替代路线与供应商中立 AE MCP 自动化三级执行链。
+description: "【Stardust/Deep Glow · 能量流动特效 / 丝状流光 / 角色气场】 在 Adobe After Effects 中用 Stardust（Model 平面 + Material 自发光贴图 + Deform 灯光路径与 Twist 扭曲）结合 AE 自带「烟雾升腾 (Rising Smoke)」长条流动贴图与顶层 Deep Glow 2/3 单双色指数辉光，制作环绕角色、带 3D 空间透视与独立多路径的丝状能量流动特效。适用于「能量流动」「丝状流光」「角色气场」「Stardust 路径丝带」「红橙色魔气/灵气」等场景。含 A/B 双支线完整节点拓扑、全参数实测值、原生/第三方替代路线与供应商中立 AE MCP 自动化三级执行链。"
+tags: ["after-effects", "ae-vfx", "能量流动特效", "stardust", "deep-glow"]
 ---
 
 # AE 能量流动特效（Stardust 路径变形 + 烟雾升腾长条贴图）

@@ -1,6 +1,7 @@
 ---
 name: ae-fingerprint-transition
-description: 在 Adobe After Effects 中复刻「指纹转场 → 3D 档案箱群与浮现红指纹地面」的完整流程。结合 Element 3D（搭建双材质球档案箱变体 A/B 并导出 OBJ）、Superluminal Stardust（精确 12 节点拓扑：Emitter 沿指纹 Mask 边缘发射、双 Model 随机排布、法线朝向、X/Z 双单轴向 Turbulence 纠偏、独立地面分支）以及 AE 原生合成（提取/填充/毛边转场指纹、合成 4 查找边缘+相乘+分形杂色亮度遮罩、合成 5 CC RepeTile 平铺、平行光投影与周围光补亮）。适用于「指纹转场」「指纹变箱子/建筑/道具群」「Stardust 沿路径排 3D 模型」「档案袋地面浮现指纹」等镜头需求。
+description: "【E3D/Stardust · 指纹转场 → 3D 档案箱群与浮现红指纹地面 / 指纹变箱子/建筑/道具群 / Stardust 沿路径排 3D 模型】 在 Adobe After Effects 中复刻「指纹转场 → 3D 档案箱群与浮现红指纹地面」的完整流程。结合 Element 3D（搭建双材质球档案箱变体 A/B 并导出 OBJ）、Superluminal Stardust（精确 12 节点拓扑：Emitter 沿指纹 Mask 边缘发射、双 Model 随机排布、法线朝向、X/Z 双单轴向 Turbulence 纠偏、独立地面分支）以及 AE 原生合成（提取/填充/毛边转场指纹、合成 4 查找边缘+相乘+分形杂色亮度遮罩、合成 5 CC RepeTile 平铺、平行光投影与周围光补亮）。适用于「指纹转场」「指纹变箱子/建筑/道具群」「Stardust 沿路径排 3D 模型」「档案袋地面浮现指纹」等镜头需求。"
+tags: ["after-effects", "ae-vfx", "element-3d", "stardust", "transition", "转场", "3d"]
 ---
 
 # AE 指纹转场 → 3D 档案箱群与浮现红指纹地面

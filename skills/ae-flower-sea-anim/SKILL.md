@@ -1,6 +1,7 @@
 ---
 name: ae-flower-sea-anim
-description: 在 Adobe After Effects 中用 Trapcode Form 制作随风不同步摇曳、带点光源明暗层次的 3D 花海动画（Flower Sea Animation）。核心流程：小尺寸花合成（禁 1920×1080）→ Keylight 抠像与曲线提亮 → 锚点移至花茎根部做首尾闭合循环摇曳 → 主合成配 24mm 双节点广角相机 + 单层 Box-Grid (Z=1, X=-90°) → Textured Polygon 绑定并保持「随机-循环 / Random - Loop」→ 分散与大小随机打散方阵 → 点光源 + 开启 Shading 明暗立体层次。适用于片头氛围、歌词 MV 背景、游戏宣发（如《灵魂潮汐》风格）摇曳花海。
+description: "【Particular/Form · 花海动画】 在 Adobe After Effects 中用 Trapcode Form 制作随风不同步摇曳、带点光源明暗层次的 3D 花海动画（Flower Sea Animation）。核心流程：小尺寸花合成（禁 1920×1080）→ Keylight 抠像与曲线提亮 → 锚点移至花茎根部做首尾闭合循环摇曳 → 主合成配 24mm 双节点广角相机 + 单层 Box-Grid (Z=1, X=-90°) → Textured Polygon 绑定并保持「随机-循环 / Random - Loop」→ 分散与大小随机打散方阵 → 点光源 + 开启 Shading 明暗立体层次。适用于片头氛围、歌词 MV 背景、游戏宣发（如《灵魂潮汐》风格）摇曳花海。"
+tags: ["after-effects", "ae-vfx", "花海动画", "trapcode-particular", "trapcode-form", "3d"]
 ---
 
 # AE 花海动画（Trapcode Form · 逐帧像素核验版）

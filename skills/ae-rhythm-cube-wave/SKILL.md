@@ -1,6 +1,7 @@
 ---
 name: ae-rhythm-cube-wave
-description: 在 Adobe After Effects 中使用 Video Copilot Element 3D（实测 v2.2.3）制作音游风金属方块起伏阵列背景（AE rhythm game cube wave / Phigros style 3D metallic grid）：无需外部建模与 C4D 联动，直接在 Scene Setup 创建拉高并倒角的盒模型 + Chrome 磨砂金属材质（光泽度 84.0%），回到主合成开启 3D 网格复制（48×1×6）与位置噪波（仅 Y=936.3、缩放 0.05），最后打开 SSAO 环境光吸收并旋转物理环境贴图强化金属边光。适用于“音游方块起伏”“Phigros 风格 3D 背景”“E3D 网格波浪”“金属立方柱涟漪”“rhythm cube wave”。
+description: "【E3D/Form · 音游金属方块起伏】 在 Adobe After Effects 中使用 Video Copilot Element 3D（实测 v2.2.3）制作音游风金属方块起伏阵列背景（AE rhythm game cube wave / Phigros style 3D metallic grid）：无需外部建模与 C4D 联动，直接在 Scene Setup 创建拉高并倒角的盒模型 + Chrome 磨砂金属材质（光泽度 84.0%），回到主合成开启 3D 网格复制（48×1×6）与位置噪波（仅 Y=936.3、缩放 0.05），最后打开 SSAO 环境光吸收并旋转物理环境贴图强化金属边光。适用于“音游方块起伏”“Phigros 风格 3D 背景”“E3D 网格波浪”“金属立方柱涟漪”“rhythm cube wave”。"
+tags: ["after-effects", "ae-vfx", "音游金属方块起伏", "element-3d", "trapcode-form", "3d"]
 ---
 
 # AE 音游金属方块起伏（Element 3D 阵列网格 + 位置噪波涟漪）

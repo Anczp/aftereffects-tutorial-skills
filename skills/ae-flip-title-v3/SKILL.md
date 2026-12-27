@@ -1,6 +1,7 @@
 ---
 name: ae-flip-title-v3
-description: 复刻「流浪地球3」风格双面分块 3D 翻转标题动画 3.0 版本（After Effects）。支持将正反两张海报/文字预合成按 7×4 网格切片为独立 3D 预合成、背面 Z 轴偏移防共面闪烁、正反对应块父子级挂钩，实现任意顺序与节奏的逐块自定义翻转。触发词：流浪地球翻转、翻转标题、分块翻转、卡片翻转、3D 翻牌、双面翻转、逐块翻转、Cut By Mask、flip title、tile flip、split card flip、wandering earth flip、grid flip animation、3D card reveal。
+description: "【纯AE原生/E3D · 流浪地球3 翻转动画 3.0 / 流浪地球翻转 / 翻转标题】 复刻「流浪地球3」风格双面分块 3D 翻转标题动画 3.0 版本（After Effects）。支持将正反两张海报/文字预合成按 7×4 网格切片为独立 3D 预合成、背面 Z 轴偏移防共面闪烁、正反对应块父子级挂钩，实现任意顺序与节奏的逐块自定义翻转。触发词：流浪地球翻转、翻转标题、分块翻转、卡片翻转、3D 翻牌、双面翻转、逐块翻转、Cut By Mask、flip title、tile flip、split card flip、wandering earth flip、grid flip animation、3D card reveal。"
+tags: ["after-effects", "ae-vfx", "流浪地球3 翻转动画 3.0", "ae-native", "element-3d", "cut-by-mask", "文字", "3d"]
 ---
 
 # 流浪地球3 翻转动画 3.0（AE 双面分块自定义翻转）

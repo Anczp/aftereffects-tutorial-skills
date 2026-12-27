@@ -1,6 +1,7 @@
 ---
 name: ae-infinite-fireworks
-description: 在 Adobe After Effects 中用单实例 Red Giant Trapcode Particular（V2027.0.0 多系统母子级联）纯程序化制作「无限烟花 / 级联拖尾爆开烟花」。含 4 套 System（S1 主发射 → S2 死后爆开正圆 → S3 二级画线/发射拖尾 + S1 → S4 升空尾焰）实测终值、颜色继承链、混合模式终值纠偏、全双语菜单参数对照与供应商中立的 AE MCP 自动化边界。适用于烟花特效、粒子无限爆开、连级拖尾、母子粒子系统、多级发射烟花、Trapcode Particular 2027、fireworks VFX、multi-system particle cascade、emit from parent、draw line trail。
+description: "【Particular/Deep Glow · 单实例 4 系统无限烟花】 在 Adobe After Effects 中用单实例 Red Giant Trapcode Particular（V2027.0.0 多系统母子级联）纯程序化制作「无限烟花 / 级联拖尾爆开烟花」。含 4 套 System（S1 主发射 → S2 死后爆开正圆 → S3 二级画线/发射拖尾 + S1 → S4 升空尾焰）实测终值、颜色继承链、混合模式终值纠偏、全双语菜单参数对照与供应商中立的 AE MCP 自动化边界。适用于烟花特效、粒子无限爆开、连级拖尾、母子粒子系统、多级发射烟花、Trapcode Particular 2027、fireworks VFX、multi-system particle cascade、emit from parent、draw line trail。"
+tags: ["after-effects", "ae-vfx", "单实例 4 系统无限烟花", "trapcode-particular", "deep-glow", "fire"]
 ---
 
 # AE 单实例 4 系统无限烟花（Trapcode Particular V2027）

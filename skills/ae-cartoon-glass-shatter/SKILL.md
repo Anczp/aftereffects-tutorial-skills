@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-glass-shatter
-description: 在 Adobe After Effects 中用 Video Copilot Element 3D（实测 Element 2.2.3）配合 Motion Design 碎玻璃预设模型、Glass 物理材质三通道贴图与双群组径向动画引擎制作卡通/二次元风格玻璃破碎效果。适用于「AE卡通玻璃破碎」「玻璃碎裂转场」「E3D玻璃破碎」「径向碎块炸裂」「Element 3D shattered glass」「anime glass shatter transition」。
+description: "【E3D · 制作卡通玻璃破碎 / AE卡通玻璃破碎 / 玻璃碎裂转场】 在 Adobe After Effects 中用 Video Copilot Element 3D（实测 Element 2.2.3）配合 Motion Design 碎玻璃预设模型、Glass 物理材质三通道贴图与双群组径向动画引擎制作卡通/二次元风格玻璃破碎效果。适用于「AE卡通玻璃破碎」「玻璃碎裂转场」「E3D玻璃破碎」「径向碎块炸裂」「Element 3D shattered glass」「anime glass shatter transition」。"
+tags: ["after-effects", "ae-vfx", "制作卡通玻璃破碎", "element-3d", "glass", "玻璃", "cartoon", "shatter"]
 ---
 
 # AE 制作卡通玻璃破碎（Element 3D 双群组径向爆裂）

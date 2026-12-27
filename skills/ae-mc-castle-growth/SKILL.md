@@ -1,6 +1,7 @@
 ---
 name: ae-mc-castle-growth
-description: 在 After Effects 中使用 Element 3D 2.2.3 制作 Minecraft 城堡体素方块径向生长动画（MC Castle Growth / E3D Animation Engine Radial / Voxel Building Assemble / SSAO）。
+description: "【E3D · 制作 MC 城堡生长动画】 在 After Effects 中使用 Element 3D 2.2.3 制作 Minecraft 城堡体素方块径向生长动画（MC Castle Growth / E3D Animation Engine Radial / Voxel Building Assemble / SSAO）。"
+tags: ["after-effects", "ae-vfx", "制作 MC 城堡生长动画", "element-3d", "growth", "生长", "minecraft", "3d"]
 ---
 
 # AE 制作 MC 城堡生长动画

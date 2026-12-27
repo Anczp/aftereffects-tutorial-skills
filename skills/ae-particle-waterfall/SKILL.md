@@ -1,6 +1,7 @@
 ---
 name: ae-particle-waterfall
-description: 在 Adobe After Effects 中用双组 Red Giant Trapcode Particular（顶层平面扩散 + 圆形 3D 台面轨道遮罩 + 相减圆环图层发射接力）纯程序化制作「粒子意境瀑布 / 边缘垂落丝状瀑布」。含渐变蓝双色 Hex 像素核验、两组 Particular 全部关键终值、关闭「发射边界」塌陷变换（小太阳）读 Mask 核心坑点、4s11f 错位入点、中英双语参数对照与供应商中立 AE MCP 自动化边界。适用于粒子瀑布、意境粒子水盘、边缘瀑布、图层发射器读 Mask、Trapcode Particular Layer Emitter、particle waterfall VFX、montage split particle system。
+description: "【Particular/Deep Glow · 粒子意境瀑布】 在 Adobe After Effects 中用双组 Red Giant Trapcode Particular（顶层平面扩散 + 圆形 3D 台面轨道遮罩 + 相减圆环图层发射接力）纯程序化制作「粒子意境瀑布 / 边缘垂落丝状瀑布」。含渐变蓝双色 Hex 像素核验、两组 Particular 全部关键终值、关闭「发射边界」塌陷变换（小太阳）读 Mask 核心坑点、4s11f 错位入点、中英双语参数对照与供应商中立 AE MCP 自动化边界。适用于粒子瀑布、意境粒子水盘、边缘瀑布、图层发射器读 Mask、Trapcode Particular Layer Emitter、particle waterfall VFX、montage split particle system。"
+tags: ["after-effects", "ae-vfx", "粒子意境瀑布", "trapcode-particular", "deep-glow", "particles", "粒子", "water-fluid"]
 ---
 
 # AE 粒子意境瀑布（双组 Trapcode Particular 蒙太奇拆分）

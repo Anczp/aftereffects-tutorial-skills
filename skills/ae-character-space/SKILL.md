@@ -1,6 +1,7 @@
 ---
 name: ae-character-space
-description: 在 Adobe After Effects 中用 Trapcode Particular（纹理多边形 + 负重力上升 + Aux 连续拖尾）制作 3D 多字体垂直「字符空间 / 代码雨」背景动效。涵盖 200×200 字符预合成（Character Offset 0→25）、26 帧工作区修剪防重复、关闭塌陷变换小太阳防全黑、Aux 生命期不透明度渐隐曲线、多层改种子混搭多字体，以及原生 3D 文字层无插件替代方案与供应商中立 AE MCP 自动化边界。适用于「字符空间」「代码雨」「字母流」「数字矩阵背景」「科技感文字粒子」。
+description: "【Particular/Deep Glow · 制作字符空间 / 代码雨 / 字母流】 在 Adobe After Effects 中用 Trapcode Particular（纹理多边形 + 负重力上升 + Aux 连续拖尾）制作 3D 多字体垂直「字符空间 / 代码雨」背景动效。涵盖 200×200 字符预合成（Character Offset 0→25）、26 帧工作区修剪防重复、关闭塌陷变换小太阳防全黑、Aux 生命期不透明度渐隐曲线、多层改种子混搭多字体，以及原生 3D 文字层无插件替代方案与供应商中立 AE MCP 自动化边界。适用于「字符空间」「代码雨」「字母流」「数字矩阵背景」「科技感文字粒子」。"
+tags: ["after-effects", "ae-vfx", "制作字符空间", "trapcode-particular", "deep-glow", "3d"]
 ---
 
 # AE 制作字符空间（多字体 3D 垂直字流）

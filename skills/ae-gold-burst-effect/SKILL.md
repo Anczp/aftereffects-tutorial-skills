@@ -1,6 +1,7 @@
 ---
 name: ae-gold-burst-effect
-description: After Effects 炸金硬币掉落特效工作流（AE Gold Coin Burst / Stack Drop Effect）。涵盖 Element 3D 圆柱硬币建模与阵列堆叠、Physic3D 刚体动力学解算、AE 原生高级 3D 渲染器与环境灯金属质感搭建、#FFE979 黄铜金币与 #620000 暗红地面材质配置及整体底座装配。触发词：炸金特效、金币掉落、硬币堆叠、Element 3D 硬币、Physic3D 刚体、gold burst effect、coin drop AE。
+description: "【E3D/Stardust · 炸金硬币掉落特效 / 炸金特效 / 金币掉落】 After Effects 炸金硬币掉落特效工作流（AE Gold Coin Burst / Stack Drop Effect）。涵盖 Element 3D 圆柱硬币建模与阵列堆叠、Physic3D 刚体动力学解算、AE 原生高级 3D 渲染器与环境灯金属质感搭建、#FFE979 黄铜金币与 #620000 暗红地面材质配置及整体底座装配。触发词：炸金特效、金币掉落、硬币堆叠、Element 3D 硬币、Physic3D 刚体、gold burst effect、coin drop AE。"
+tags: ["after-effects", "ae-vfx", "炸金硬币掉落特效", "element-3d", "stardust", "physic3d", "3d"]
 ---
 
 # AE 炸金硬币掉落特效（Gold Burst Effect）

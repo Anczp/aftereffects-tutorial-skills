@@ -1,6 +1,7 @@
 ---
 name: ae-rhythm-cube-spiral
-description: 使用 Adobe After Effects 与 Video Copilot Element 3D 制作黑白灰单色科技风「音游方块螺旋空间」三维通道动画的实操工作流，适用于 cube spiral、rhythm cube tunnel、E3D 环形粒子复制、Multi-Object 多物体控制、音游方块阵列、三维空间背景等制作与排错场景。
+description: "【E3D · 制作音游方块螺旋空间】 使用 Adobe After Effects 与 Video Copilot Element 3D 制作黑白灰单色科技风「音游方块螺旋空间」三维通道动画的实操工作流，适用于 cube spiral、rhythm cube tunnel、E3D 环形粒子复制、Multi-Object 多物体控制、音游方块阵列、三维空间背景等制作与排错场景。"
+tags: ["after-effects", "ae-vfx", "制作音游方块螺旋空间", "element-3d", "3d"]
 ---
 
 # AE 制作音游方块螺旋空间

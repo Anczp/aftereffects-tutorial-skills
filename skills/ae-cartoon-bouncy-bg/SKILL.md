@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-bouncy-bg
-description: 在 Adobe After Effects 中制作卡通元素按网格逐个（横向或随机）Q 弹冒出的循环阵列背景。核心做法为「单元预合成（0.56s 缩放+旋转入场 + 万能惯性弹跳表达式 amp=.1/freq=2.0/decay=2.0）」+「Trapcode Particular 盒状网格发射器（速率=0、在网格上 10×10×1、精灵 Sprite、时间取样=在产生时开始-播放一次）」，并附 100% 纯原生无插件 ExtendScript 网格复制 + valueAtTime 错峰替代方案、完整可复制表达式与供应商中立 AE MCP 自动化边界。适用于二次元/手游/vlog 片头、活泼海报、贴纸弹跳背景。
+description: "【Particular · 制作卡通 Q 弹网格背景】 在 Adobe After Effects 中制作卡通元素按网格逐个（横向或随机）Q 弹冒出的循环阵列背景。核心做法为「单元预合成（0.56s 缩放+旋转入场 + 万能惯性弹跳表达式 amp=.1/freq=2.0/decay=2.0）」+「Trapcode Particular 盒状网格发射器（速率=0、在网格上 10×10×1、精灵 Sprite、时间取样=在产生时开始-播放一次）」，并附 100% 纯原生无插件 ExtendScript 网格复制 + valueAtTime 错峰替代方案、完整可复制表达式与供应商中立 AE MCP 自动化边界。适用于二次元/手游/vlog 片头、活泼海报、贴纸弹跳背景。"
+tags: ["after-effects", "ae-vfx", "制作卡通 Q 弹网格背景", "trapcode-particular", "cartoon", "卡通"]
 ---
 
 # AE 制作卡通 Q 弹网格背景（`ae-cartoon-bouncy-bg`）

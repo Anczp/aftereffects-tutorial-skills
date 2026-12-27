@@ -1,6 +1,7 @@
 ---
 name: ae-glowing-xmas-tree-particles
-description: 使用 After Effects 制作 3D 螺旋发光金色圣诞树粒子动画（含主体流光条纹 Streaklet、大小金色光斑、抠像雪花精灵粒子与顶部追踪灯光星芒光晕）。触发关键词：圣诞树粒子、发光圣诞树、螺旋粒子圣诞树、金色粒子树、雪花精灵粒子、圣诞开场、AE 圣诞特效、glowing christmas tree particles、spiral particle tree、Trapcode Particular christmas tree、Optical Flares track lights、AE holiday VFX。
+description: "【Particular/Optical Flares · 绚丽圣诞树粒子 / 发光圣诞树 / 螺旋粒子圣诞树】 使用 After Effects 制作 3D 螺旋发光金色圣诞树粒子动画（含主体流光条纹 Streaklet、大小金色光斑、抠像雪花精灵粒子与顶部追踪灯光星芒光晕）。触发关键词：圣诞树粒子、发光圣诞树、螺旋粒子圣诞树、金色粒子树、雪花精灵粒子、圣诞开场、AE 圣诞特效、glowing christmas tree particles、spiral particle tree、Trapcode Particular christmas tree、Optical Flares track lights、AE holiday VFX。"
+tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular", "optical-flares", "particles", "粒子", "christmas"]
 ---
 
 # AE 绚丽圣诞树粒子

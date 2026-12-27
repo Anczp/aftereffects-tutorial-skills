@@ -1,6 +1,7 @@
 ---
 name: ae-watercolor-line-bg
-description: 在 Adobe After Effects 中 100% 原生零第三方插件纯程序化制作手绘水彩流动线条背景（Watercolor / Cartoon Flowing Line Background）。通过「分形杂色」竖向极端拉伸 → 「提取」抠除暗部硬切 Alpha 区域 → 「色光」灰度映射彩虹色环 → 「色相/饱和度」降饱和提亮并批量派生配色 → 「毛边」(伸缩宽度或高度 -100) 生成竖向毛刺 → 「散布」纸面颗粒 → 「画笔描边」水彩笔触，并通过多层「正常」混合叠合与「偏移 (湍流)」Y 轴位移实现上下流动。适用于「AE水彩线条」「流动卡通背景」「手绘竖条纹背景」「二次元竖线底纹」「watercolor line background」「flowing cartoon stripe bg」。
+description: "【纯AE原生 · 制作流动水彩线条背景 / AE水彩线条 / 流动卡通背景】 在 Adobe After Effects 中 100% 原生零第三方插件纯程序化制作手绘水彩流动线条背景（Watercolor / Cartoon Flowing Line Background）。通过「分形杂色」竖向极端拉伸 → 「提取」抠除暗部硬切 Alpha 区域 → 「色光」灰度映射彩虹色环 → 「色相/饱和度」降饱和提亮并批量派生配色 → 「毛边」(伸缩宽度或高度 -100) 生成竖向毛刺 → 「散布」纸面颗粒 → 「画笔描边」水彩笔触，并通过多层「正常」混合叠合与「偏移 (湍流)」Y 轴位移实现上下流动。适用于「AE水彩线条」「流动卡通背景」「手绘竖条纹背景」「二次元竖线底纹」「watercolor line background」「flowing cartoon stripe bg」。"
+tags: ["after-effects", "ae-vfx", "制作流动水彩线条背景", "ae-native", "water-fluid", "水流", "cartoon"]
 ---
 
 # AE 制作流动水彩线条背景

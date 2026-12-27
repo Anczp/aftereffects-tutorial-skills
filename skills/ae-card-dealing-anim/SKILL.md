@@ -1,6 +1,7 @@
 ---
 name: ae-card-dealing-anim
-description: 在 Adobe After Effects 中用 Video Copilot Element 3D（实测 Element 2.2.3）的双群组（Group 1 叠牌堆 → Group 2 4×6 牌阵）配合 Animation Engine「形状顺序 / Shape Order」制作逐张发牌散牌 3D 动画；包含多材质球独立防覆盖、Shift 跨组绑定、降低平滑度与 Group 1 上移修正遮挡关系的完整实测参数，并附无插件原生 3D 卡牌图层 + 错帧表达式替代方案及 AE MCP 自动化边界。适用于桌游/卡牌 PV、抽奖展示、阵容排布与开场转场。
+description: "【E3D · 3D 逐张发牌动画】 在 Adobe After Effects 中用 Video Copilot Element 3D（实测 Element 2.2.3）的双群组（Group 1 叠牌堆 → Group 2 4×6 牌阵）配合 Animation Engine「形状顺序 / Shape Order」制作逐张发牌散牌 3D 动画；包含多材质球独立防覆盖、Shift 跨组绑定、降低平滑度与 Group 1 上移修正遮挡关系的完整实测参数，并附无插件原生 3D 卡牌图层 + 错帧表达式替代方案及 AE MCP 自动化边界。适用于桌游/卡牌 PV、抽奖展示、阵容排布与开场转场。"
+tags: ["after-effects", "ae-vfx", "3D 逐张发牌动画", "element-3d", "3d"]
 ---
 
 # AE 3D 逐张发牌动画（Element 3D Animation Engine）

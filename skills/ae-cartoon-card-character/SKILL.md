@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-card-character
-description: 在 Adobe After Effects 中用 100% 原生效果零第三方插件制作「卡通卡片人物 / 抽帧抖动白边剪影背板」。核心链路：复制立绘底层 → 简单阻塞工具 (Simple Choker，负向扩展 -41.30 + 视图切换为「遮罩 / Matte」) → 抠像·提取 (Extract，明亮度通道黑场100/白场255抽掉黑色得纯白剪影) → 预合成隔离（「将所有属性移动到新合成」）→ 风格化·毛边 (Roughen Edges，边缘类型=剪切/边界62.00/边缘锐度10.00/比例171.0/复杂度2) → 对「演化选项→随机植入」写表达式 `time` / `time*3` / `time*5`（附 `Math.floor(time*N)` 精确节奏控制）。适合二次元 PV、鬼畜/音MAD、综艺贴纸与动态拼贴卡片。
+description: "【纯AE原生 · 制作卡通卡片人物白边抽帧背板】 在 Adobe After Effects 中用 100% 原生效果零第三方插件制作「卡通卡片人物 / 抽帧抖动白边剪影背板」。核心链路：复制立绘底层 → 简单阻塞工具 (Simple Choker，负向扩展 -41.30 + 视图切换为「遮罩 / Matte」) → 抠像·提取 (Extract，明亮度通道黑场100/白场255抽掉黑色得纯白剪影) → 预合成隔离（「将所有属性移动到新合成」）→ 风格化·毛边 (Roughen Edges，边缘类型=剪切/边界62.00/边缘锐度10.00/比例171.0/复杂度2) → 对「演化选项→随机植入」写表达式 `time` / `time*3` / `time*5`（附 `Math.floor(time*N)` 精确节奏控制）。适合二次元 PV、鬼畜/音MAD、综艺贴纸与动态拼贴卡片。"
+tags: ["after-effects", "ae-vfx", "制作卡通卡片人物白边抽帧背板", "ae-native", "cartoon", "卡通"]
 ---
 
 # AE 制作卡通卡片人物白边抽帧背板（`ae-cartoon-card-character`）

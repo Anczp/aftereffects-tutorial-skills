@@ -1,6 +1,7 @@
 ---
 name: ae-text-string-connect
-description: 在 After Effects 中用 Rowbyte Plexus 的 Beams Renderer 制作「木偶吊线 / 文字牵线」3D 动画：为文字关键锚点建立两组前缀分别为 a/b 的 3D 空对象，a 组绑定文字随动，b 组解绑充当上方固定悬点，分别归入 Group 1/Group 2 并按群组连线。适用于文字悬吊、笔画提拉、节点牵引与弹性落字动效。
+description: "【Plexus · 文字牵线制作指南】 在 After Effects 中用 Rowbyte Plexus 的 Beams Renderer 制作「木偶吊线 / 文字牵线」3D 动画：为文字关键锚点建立两组前缀分别为 a/b 的 3D 空对象，a 组绑定文字随动，b 组解绑充当上方固定悬点，分别归入 Group 1/Group 2 并按群组连线。适用于文字悬吊、笔画提拉、节点牵引与弹性落字动效。"
+tags: ["after-effects", "ae-vfx", "文字牵线制作指南", "plexus", "text-motion", "文字", "3d"]
 ---
 
 # AE 文字牵线（木偶吊线）制作指南

@@ -1,6 +1,7 @@
 ---
 name: ae-anime-petal-rain
-description: 在 After Effects 中制作轻柔通透的动漫花瓣雨：先用 Element 3D 导入单瓣 OBJ 模型开启双面材质并预渲染为带 Alpha 的无缝 Y 旋转 QuickTime MOV，再在主合成用 Trapcode Particular 精灵粒子 + Fluid 流体力驱动自然漂浮，最后仅用 Deep Glow 2 一个后期插件同时完成柔光与边缘红蓝色差。适用于动漫/AMV/OP/氛围转场镜头中的白色花瓣雨与微风浮尘。
+description: "【E3D/Particular · 动漫花瓣雨】 在 After Effects 中制作轻柔通透的动漫花瓣雨：先用 Element 3D 导入单瓣 OBJ 模型开启双面材质并预渲染为带 Alpha 的无缝 Y 旋转 QuickTime MOV，再在主合成用 Trapcode Particular 精灵粒子 + Fluid 流体力驱动自然漂浮，最后仅用 Deep Glow 2 一个后期插件同时完成柔光与边缘红蓝色差。适用于动漫/AMV/OP/氛围转场镜头中的白色花瓣雨与微风浮尘。"
+tags: ["after-effects", "ae-vfx", "动漫花瓣雨", "element-3d", "trapcode-particular", "deep-glow", "anime", "动漫"]
 ---
 
 # 动漫花瓣雨（E3D 单瓣预渲染 + Particular 流体 + Deep Glow 2 色差）

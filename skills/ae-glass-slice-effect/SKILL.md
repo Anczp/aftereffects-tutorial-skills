@@ -1,6 +1,7 @@
 ---
 name: ae-glass-slice-effect
-description: 在 Adobe After Effects 中用 100% 原生自带效果（梯度渐变 + CC RepeTile + CC Blobbylize + 卡片擦除）制作长虹玻璃/竖条玻璃切片折射与随机错位抖动墙效果。零第三方插件，支持图片/视频一键替换与 ExtendScript/JSX 全自动构建。适用于「玻璃切片」「长虹玻璃折射」「条纹玻璃墙」「竖条错位转场」「CC Blobbylize 玻璃」等视觉需求。
+description: "【纯AE原生 · 玻璃切片效果 / 长虹玻璃折射 / 条纹玻璃墙】 在 Adobe After Effects 中用 100% 原生自带效果（梯度渐变 + CC RepeTile + CC Blobbylize + 卡片擦除）制作长虹玻璃/竖条玻璃切片折射与随机错位抖动墙效果。零第三方插件，支持图片/视频一键替换与 ExtendScript/JSX 全自动构建。适用于「玻璃切片」「长虹玻璃折射」「条纹玻璃墙」「竖条错位转场」「CC Blobbylize 玻璃」等视觉需求。"
+tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "玻璃"]
 ---
 
 # AE 玻璃切片效果（长虹玻璃折射 + 动态错位抖动墙）

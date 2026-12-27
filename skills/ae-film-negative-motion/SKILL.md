@@ -1,6 +1,7 @@
 ---
 name: ae-film-negative-motion
-description: 在 Adobe After Effects 中使用 Superluminal Stardust 节点式三维粒子插件与点光路径变形制作「崩坏底片运动」效果（Film Negative Motion / Disrupted Film Strip / Stardust Path Deform Film）。支持中英文触发：崩坏底片、胶卷运动、胶片路径变形、底片显影、Stardust 路径变形、film negative motion、film strip deform、light path film animation。
+description: "【Stardust · 制作崩坏底片运动】 在 Adobe After Effects 中使用 Superluminal Stardust 节点式三维粒子插件与点光路径变形制作「崩坏底片运动」效果（Film Negative Motion / Disrupted Film Strip / Stardust Path Deform Film）。支持中英文触发：崩坏底片、胶卷运动、胶片路径变形、底片显影、Stardust 路径变形、film negative motion、film strip deform、light path film animation。"
+tags: ["after-effects", "ae-vfx", "制作崩坏底片运动", "stardust", "粒子", "film-strip"]
 ---
 
 # AE 制作崩坏底片运动（Film Negative Motion）

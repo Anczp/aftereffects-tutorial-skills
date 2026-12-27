@@ -1,6 +1,7 @@
 ---
 name: ae-desk-xmas-tree-converge
-description: 在 Adobe After Effects 中复刻「实拍桌面圣诞树粒子汇聚」特效（含 3D 摄像机跟踪、Element 3D 导出 OBJ 与立体五角星、Trapcode Form 精灵纹理与分散汇聚动画、Starglow 圣诞节星星芒辉光）。触发词：桌面圣诞树、圣诞树汇聚、粒子汇聚、AE 圣诞树、Trapcode Form 3D 模型、Element 3D 导出 OBJ、desk christmas tree、particle converge、Trapcode Form OBJ、AE Starglow。
+description: "【E3D/Form · 制作桌面圣诞树汇聚 / 粒子汇聚 / AE 圣诞树】 在 Adobe After Effects 中复刻「实拍桌面圣诞树粒子汇聚」特效（含 3D 摄像机跟踪、Element 3D 导出 OBJ 与立体五角星、Trapcode Form 精灵纹理与分散汇聚动画、Starglow 圣诞节星星芒辉光）。触发词：桌面圣诞树、圣诞树汇聚、粒子汇聚、AE 圣诞树、Trapcode Form 3D 模型、Element 3D 导出 OBJ、desk christmas tree、particle converge、Trapcode Form OBJ、AE Starglow。"
+tags: ["after-effects", "ae-vfx", "制作桌面圣诞树汇聚", "element-3d", "trapcode-form", "trapcode-starglow", "粒子", "christmas"]
 ---
 
 # AE 制作桌面圣诞树汇聚

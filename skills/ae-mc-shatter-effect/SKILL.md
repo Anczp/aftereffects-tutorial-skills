@@ -1,6 +1,7 @@
 ---
 name: ae-mc-shatter-effect
-description: 在 After Effects 中制作 Minecraft（MC）方块角色石材质化与三维物理破碎效果。涵盖方块人偶搭建、Granite 花岗岩材质预设、Even Pieces 均匀破碎参数、GLB 碎片序列导出、PD3D Orbit 轨道摄像机与聚光灯/周围光布光，以及无插件纯 AE 原生 Shatter（碎片）替代方案。触发关键词：MC风格破碎、我的世界破碎、史蒂夫变石头碎掉、方块破碎、均匀破碎、三维物理破碎、Physic3D、Minecraft shatter effect、block fracture、even pieces、GLB debris、Shatter fallback。
+description: "【纯AE原生/Physic3D · MC 风格三维破碎效果 / MC风格破碎 / 我的世界破碎】 在 After Effects 中制作 Minecraft（MC）方块角色石材质化与三维物理破碎效果。涵盖方块人偶搭建、Granite 花岗岩材质预设、Even Pieces 均匀破碎参数、GLB 碎片序列导出、PD3D Orbit 轨道摄像机与聚光灯/周围光布光，以及无插件纯 AE 原生 Shatter（碎片）替代方案。触发关键词：MC风格破碎、我的世界破碎、史蒂夫变石头碎掉、方块破碎、均匀破碎、三维物理破碎、Physic3D、Minecraft shatter effect、block fracture、even pieces、GLB debris、Shatter fallback。"
+tags: ["after-effects", "ae-vfx", "MC 风格三维破碎效果", "ae-native", "physic3d", "shatter", "破碎", "minecraft"]
 ---
 
 # AE MC 风格三维破碎效果（Minecraft Block Shatter）

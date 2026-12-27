@@ -1,6 +1,7 @@
 ---
 name: ae-coiled-text-flow
-description: 在 Adobe After Effects 中用 Superluminal Stardust（Model 基本体平面 + 双面材质 + Deform 灯光路径与变换级联）制作真 3D 盘绕文字流动与双环交错丝带动画（Coiled 3D Text Ribbon Flow / Kinetic Typography Ring）。适用于「盘绕文字流动」「3D 文字丝带」「交错圆环文字」「Stardust 路径变形文字」等动效需求。
+description: "【E3D/Mir 3 · 真 3D 盘绕文字流动 / 3D 文字丝带 / 交错圆环文字】 在 Adobe After Effects 中用 Superluminal Stardust（Model 基本体平面 + 双面材质 + Deform 灯光路径与变换级联）制作真 3D 盘绕文字流动与双环交错丝带动画（Coiled 3D Text Ribbon Flow / Kinetic Typography Ring）。适用于「盘绕文字流动」「3D 文字丝带」「交错圆环文字」「Stardust 路径变形文字」等动效需求。"
+tags: ["after-effects", "ae-vfx", "真 3D 盘绕文字流动", "element-3d", "trapcode-mir", "stardust", "text-motion", "文字"]
 ---
 
 # AE 真 3D 盘绕文字流动（Stardust 路径变形双环丝带）

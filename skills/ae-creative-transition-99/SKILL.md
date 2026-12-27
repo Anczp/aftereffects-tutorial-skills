@@ -1,6 +1,7 @@
 ---
 name: ae-creative-transition-99
-description: 在 Adobe After Effects 中使用 CEP 扩展 Transformer（Extended 分类下的 Real 3D Transform 折纸鸽子预设）将画面一键拆解为可全 3D 环绕观看的折纸飞鸟转场，并附纯 AE 原生经典 3D 折叠替代方案。适用于「9块9创意转场」「折纸鸽子转场」「画面折叠飞走」「Transformer 转场」「AE 3D origami bird transition」「paper fold transition」等任务。
+description: "【纯AE原生/Transformer · 9块9创意转场 / 折纸鸽子转场 / 画面折叠飞走】 在 Adobe After Effects 中使用 CEP 扩展 Transformer（Extended 分类下的 Real 3D Transform 折纸鸽子预设）将画面一键拆解为可全 3D 环绕观看的折纸飞鸟转场，并附纯 AE 原生经典 3D 折叠替代方案。适用于「9块9创意转场」「折纸鸽子转场」「画面折叠飞走」「Transformer 转场」「AE 3D origami bird transition」「paper fold transition」等任务。"
+tags: ["after-effects", "ae-vfx", "9块9创意转场", "ae-native", "transformer-cep", "transition", "转场", "3d"]
 ---
 
 # AE 9块9创意转场（折纸鸽子 3D 折叠飞走）

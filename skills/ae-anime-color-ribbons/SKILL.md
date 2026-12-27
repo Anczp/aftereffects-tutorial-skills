@@ -1,6 +1,7 @@
 ---
 name: ae-anime-color-ribbons
-description: 在 Adobe After Effects 中用 Trapcode Particular（发射器类型「光 (线) Light(s)」+「精灵 Sprite」+ 关闭「表面相机 Face Camera」）制作动漫风立体红黄青绿紫五色彩带拖尾与 Y 轴扭转飘带效果。含逐帧核验的精确色值（Hex/RGB/HSB）、Emitter 灯光拼写纠偏、贝塞尔空间路径与旋转参数、替代方案及供应商中立 AE MCP 自动化边界。
+description: "【E3D/Particular · 动漫彩条运动与立体扭转飘带】 在 Adobe After Effects 中用 Trapcode Particular（发射器类型「光 (线) Light(s)」+「精灵 Sprite」+ 关闭「表面相机 Face Camera」）制作动漫风立体红黄青绿紫五色彩带拖尾与 Y 轴扭转飘带效果。含逐帧核验的精确色值（Hex/RGB/HSB）、Emitter 灯光拼写纠偏、贝塞尔空间路径与旋转参数、替代方案及供应商中立 AE MCP 自动化边界。"
+tags: ["after-effects", "ae-vfx", "动漫彩条运动与立体扭转飘带", "element-3d", "trapcode-particular", "anime", "动漫"]
 ---
 
 # AE 动漫彩条运动与立体扭转飘带（Anime Color Ribbons）

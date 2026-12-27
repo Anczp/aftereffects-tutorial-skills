@@ -1,6 +1,7 @@
 ---
 name: ae-line-maze
-description: 在 Adobe After Effects 中制作买量游戏风「等距箭头线条迷宫」解谜动画：先用 1000×1000 参考网格合成（Grid 宽度滑块锁定正方形）建立统一格子基准，绘制并按目标区域裁剪出标准透明箭头图块（`7`、`9`），再在 1920×1080 主合成复用同一网格以 Shift 绘制正交折线开放蒙版，通过 BAO Boa（或纯原生 Trim Paths + Auto-Orient / createPath 表达式）驱动箭头沿迷宫路径恒定长度滑行出局。适用于「线条迷宫」「箭头解谜」「买量游戏迷宫」「等距拐角动画」「BAO Boa 路径弯曲」。
+description: "【BAO Boa · 等距箭头线条迷宫 / 箭头解谜 / 买量游戏迷宫】 在 Adobe After Effects 中制作买量游戏风「等距箭头线条迷宫」解谜动画：先用 1000×1000 参考网格合成（Grid 宽度滑块锁定正方形）建立统一格子基准，绘制并按目标区域裁剪出标准透明箭头图块（`7`、`9`），再在 1920×1080 主合成复用同一网格以 Shift 绘制正交折线开放蒙版，通过 BAO Boa（或纯原生 Trim Paths + Auto-Orient / createPath 表达式）驱动箭头沿迷宫路径恒定长度滑行出局。适用于「线条迷宫」「箭头解谜」「买量游戏迷宫」「等距拐角动画」「BAO Boa 路径弯曲」。"
+tags: ["after-effects", "ae-vfx", "等距箭头线条迷宫", "bao-boa"]
 ---
 
 # 等距箭头线条迷宫（AE Line Maze / Orthogonal Arrow Puzzle）

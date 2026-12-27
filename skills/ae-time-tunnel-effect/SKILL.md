@@ -1,6 +1,7 @@
 ---
 name: ae-time-tunnel-effect
-description: 在 Adobe After Effects 中制作崩坏星穹铁道风格 3D 崩坏时间隧道（金属镂空方框 + 密集格栅 + 罗马数字刻度 + 15° 螺旋阵列 + SSAO 环境光吸收）。触发关键词：时间隧道、崩坏时间隧道、星穹铁道隧道、Element 3D 隧道、旋转方框隧道、罗马数字隧道、time tunnel effect、honkai time tunnel、Element 3D spiral tunnel、E3D particle replicator tunnel、3D corridor loop。
+description: "【E3D · 制作崩坏时间隧道 / 星穹铁道隧道 / Element 3D 隧道】 在 Adobe After Effects 中制作崩坏星穹铁道风格 3D 崩坏时间隧道（金属镂空方框 + 密集格栅 + 罗马数字刻度 + 15° 螺旋阵列 + SSAO 环境光吸收）。触发关键词：时间隧道、崩坏时间隧道、星穹铁道隧道、Element 3D 隧道、旋转方框隧道、罗马数字隧道、time tunnel effect、honkai time tunnel、Element 3D spiral tunnel、E3D particle replicator tunnel、3D corridor loop。"
+tags: ["after-effects", "ae-vfx", "制作崩坏时间隧道", "element-3d", "3d"]
 ---
 
 # AE 制作崩坏时间隧道（Element 3D 空间阵列法）

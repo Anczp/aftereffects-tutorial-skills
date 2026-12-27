@@ -1,6 +1,7 @@
 ---
 name: ae-text-space
-description: 在 Adobe After Effects 中用 Element 3D（实核 v2.2.3）制作「视觉错觉文字/海报/图片空间投射」（Anamorphic / Planar XY Projection）：先用 6 个「盒子 (Box)」拼出阶梯折面载体并从「实用工具 → 群组输出 → 导出 Obj → Generate」导出 .obj，再于新合成绑定自定义纹理、赋予 Photo Holder 材质、将 UV 贴图切换为「平面 XY (Planar XY)」并微调 UV 偏移，外部调整粒子 XYZ 比例与摄像机机位，实现「正看是完整 2D 排版，转开镜头立刻露出 3D 阶梯纵深」。含逐帧像素核验、多项口播纠偏（Box/OBJ/Planar XY/200mm 长焦）、供应商中立 AE MCP 自动化边界与三级操作链。
+description: "【E3D · 视觉错觉文字/图片空间投射】 在 Adobe After Effects 中用 Element 3D（实核 v2.2.3）制作「视觉错觉文字/海报/图片空间投射」（Anamorphic / Planar XY Projection）：先用 6 个「盒子 (Box)」拼出阶梯折面载体并从「实用工具 → 群组输出 → 导出 Obj → Generate」导出 .obj，再于新合成绑定自定义纹理、赋予 Photo Holder 材质、将 UV 贴图切换为「平面 XY (Planar XY)」并微调 UV 偏移，外部调整粒子 XYZ 比例与摄像机机位，实现「正看是完整 2D 排版，转开镜头立刻露出 3D 阶梯纵深」。含逐帧像素核验、多项口播纠偏（Box/OBJ/Planar XY/200mm 长焦）、供应商中立 AE MCP 自动化边界与三级操作链。"
+tags: ["after-effects", "ae-vfx", "视觉错觉文字/图片空间投射", "element-3d", "text-motion", "文字", "3d"]
 ---
 
 # AE 视觉错觉文字/图片空间投射（Anamorphic Projection · E3D）

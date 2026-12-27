@@ -1,6 +1,7 @@
 ---
 name: ae-stylized-audio-spectrum
-description: 在 Adobe After Effects 中用原生 Audio Spectrum（音频频谱）+ Tint（色调）+ Polar Coordinates（极坐标）+ Optics Compensation（光学补偿）+ 双圆 Mask 羽化环 + Grid（网格模板 Alpha）制作放射状立体黑白风格化环形音频频谱，并用 Trapcode 3D Stroke 或原生形状层 Taper + Trim Paths 叠加外轮廓渐细弧线。适用于片头音乐可视化、UI/HUD 科技圆环、游戏 PV（如 KURO GAMES 风格开场）与极简黑白音频频谱包装。含全参数逐帧像素核验、零插件纯原生替代方案、供应商中立 AE 自动化边界与常见排错表。
+description: "【纯AE原生/3D Stroke · 风格化环形音频频谱】 在 Adobe After Effects 中用原生 Audio Spectrum（音频频谱）+ Tint（色调）+ Polar Coordinates（极坐标）+ Optics Compensation（光学补偿）+ 双圆 Mask 羽化环 + Grid（网格模板 Alpha）制作放射状立体黑白风格化环形音频频谱，并用 Trapcode 3D Stroke 或原生形状层 Taper + Trim Paths 叠加外轮廓渐细弧线。适用于片头音乐可视化、UI/HUD 科技圆环、游戏 PV（如 KURO GAMES 风格开场）与极简黑白音频频谱包装。含全参数逐帧像素核验、零插件纯原生替代方案、供应商中立 AE 自动化边界与常见排错表。"
+tags: ["after-effects", "ae-vfx", "风格化环形音频频谱", "ae-native", "trapcode-3d-stroke", "audio-reactive", "音频"]
 ---
 
 # AE 风格化环形音频频谱（Stylized Radial Audio Spectrum）

@@ -1,6 +1,7 @@
 ---
 name: ae-split-animation
-description: 在 Adobe After Effects 中用 Superluminal Stardust 节点粒子系统制作「翅膀飞行 → 拖尾 → 途中分裂成多股带尾迹继续飞行」动画（13 节点拓扑：Emitter + 主粒子 + 主拖尾 A 分支 + 30%~31% 极短窗口产卵分裂 B 分支 + Ctrl+D 复制子拖尾 C 分支）。含逐帧像素核验参数终值、Over Life 曲线、Texture 只读 Alpha 开关、Color 02 色板、Trapcode Particular 替代思路，以及针对 Stardust 私有画布 UI 的供应商中立 AE MCP 自动化边界与三级退化链。
+description: "【Particular/Stardust · 分裂动画】 在 Adobe After Effects 中用 Superluminal Stardust 节点粒子系统制作「翅膀飞行 → 拖尾 → 途中分裂成多股带尾迹继续飞行」动画（13 节点拓扑：Emitter + 主粒子 + 主拖尾 A 分支 + 30%~31% 极短窗口产卵分裂 B 分支 + Ctrl+D 复制子拖尾 C 分支）。含逐帧像素核验参数终值、Over Life 曲线、Texture 只读 Alpha 开关、Color 02 色板、Trapcode Particular 替代思路，以及针对 Stardust 私有画布 UI 的供应商中立 AE MCP 自动化边界与三级退化链。"
+tags: ["after-effects", "ae-vfx", "分裂动画", "trapcode-particular", "stardust", "粒子"]
 ---
 
 # AE 分裂动画（Stardust 节点粒子）

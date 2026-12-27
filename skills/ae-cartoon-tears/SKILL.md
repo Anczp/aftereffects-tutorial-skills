@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-tears
-description: 在 Adobe After Effects 中制作卡通像素方块眼泪效果：阶段一纯 [AE原生] 将软渐变水滴素材用 CC Threshold（阈值）、提取（Extract）、填充（Fill）拆分为「外深内亮」的多层扁平贴图并叠加高光与白底；阶段二用 [需插件: Trapcode Form] 建立单层 Z=1 的方形粒子网格，通过「图层贴图 → 颜色和Alpha → XY 映射」读取隐藏贴图并实现改色联动。内置纯原生「马赛克 + 网格」及「CC Ball Action」零插件替代方案。适用于「卡通眼泪」「像素水滴」「方块点阵水滴」「Trapcode Form 贴图映射」「UI 纪念页点阵图标」。
+description: "【纯AE原生/Form · 制作卡通像素眼泪效果 / 卡通眼泪 / 像素水滴】 在 Adobe After Effects 中制作卡通像素方块眼泪效果：阶段一纯 [AE原生] 将软渐变水滴素材用 CC Threshold（阈值）、提取（Extract）、填充（Fill）拆分为「外深内亮」的多层扁平贴图并叠加高光与白底；阶段二用 [需插件: Trapcode Form] 建立单层 Z=1 的方形粒子网格，通过「图层贴图 → 颜色和Alpha → XY 映射」读取隐藏贴图并实现改色联动。内置纯原生「马赛克 + 网格」及「CC Ball Action」零插件替代方案。适用于「卡通眼泪」「像素水滴」「方块点阵水滴」「Trapcode Form 贴图映射」「UI 纪念页点阵图标」。"
+tags: ["after-effects", "ae-vfx", "ae-native", "trapcode-form", "水流", "cartoon", "卡通"]
 ---
 
 # AE 制作卡通像素眼泪效果 `[需插件: Trapcode Form]`

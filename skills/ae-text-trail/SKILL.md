@@ -1,6 +1,7 @@
 ---
 name: ae-text-trail
-description: 在 Adobe After Effects 中 100% 纯原生零插件制作 3D 广角文字拖尾效果（3D Perspective Text Trail）：1920×1080 / 25fps 合成 + 24mm 广角摄像机 + 纯白填充蓝色描边 3D 文字沿 Z 轴线性推进 + 嵌套预合成 + 时间 → 残影（ADBE Echo，从前至后组合 / Composite in Front、残影时间 -0.383s、数量 7）。适用于漫剪、文字 PV、片头大字、空间穿梭转场。
+description: "【纯AE原生 · 3D 文字拖尾 / 3D Perspective Text Trail】 在 Adobe After Effects 中 100% 纯原生零插件制作 3D 广角文字拖尾效果（3D Perspective Text Trail）：1920×1080 / 25fps 合成 + 24mm 广角摄像机 + 纯白填充蓝色描边 3D 文字沿 Z 轴线性推进 + 嵌套预合成 + 时间 → 残影（ADBE Echo，从前至后组合 / Composite in Front、残影时间 -0.383s、数量 7）。适用于漫剪、文字 PV、片头大字、空间穿梭转场。"
+tags: ["after-effects", "ae-vfx", "ae-native", "text-motion", "文字", "3d"]
 ---
 
 # AE 3D 文字拖尾（纯原生零插件） / 3D Perspective Text Trail

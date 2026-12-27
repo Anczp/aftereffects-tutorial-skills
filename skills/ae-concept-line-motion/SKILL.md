@@ -1,6 +1,7 @@
 ---
 name: ae-concept-line-motion
-description: 在 After Effects 中用 Element 3D（极细圆环 + 50 复制 + 动画引擎按形状顺序固定 50% + 关闭缓解类型）快速制作可控、立体感强的概念线条流体雕塑，并可通过世界坐标变换空对象与多层错位叠加扩展造型。适用于抽象 PV 背景、片头图形、概念动效。零外部素材，仅需 Element 3D。
+description: "【E3D/Deep Glow · 制作概念线条运动】 在 After Effects 中用 Element 3D（极细圆环 + 50 复制 + 动画引擎按形状顺序固定 50% + 关闭缓解类型）快速制作可控、立体感强的概念线条流体雕塑，并可通过世界坐标变换空对象与多层错位叠加扩展造型。适用于抽象 PV 背景、片头图形、概念动效。零外部素材，仅需 Element 3D。"
+tags: ["after-effects", "ae-vfx", "制作概念线条运动", "element-3d", "deep-glow", "3d"]
 ---
 
 # AE 制作概念线条运动（Element 3D 极细圆环 + 动画引擎插值法）

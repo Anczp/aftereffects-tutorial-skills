@@ -1,6 +1,7 @@
 ---
 name: ae-black-sphere-effect
-description: 在 Adobe After Effects 中用 Trapcode Particular（球形压平 + Fluid 涡流管 + 400×1200 红白条纹纹理多边形）搭配 CC Flo Motion 扭曲与双正交 1200×1200 3D 星盘，制作科幻黑洞/黑球吸积盘效果。适用于「AE黑球」「星际穿越黑洞」「红白条纹漩涡」「眼睛吸积环」等场景。基于 B 站 UP 主「AE胡老师」原视频逐帧像素核验制作。
+description: "【Particular · 黑球效果 / AE黑球 / 星际穿越黑洞】 在 Adobe After Effects 中用 Trapcode Particular（球形压平 + Fluid 涡流管 + 400×1200 红白条纹纹理多边形）搭配 CC Flo Motion 扭曲与双正交 1200×1200 3D 星盘，制作科幻黑洞/黑球吸积盘效果。适用于「AE黑球」「星际穿越黑洞」「红白条纹漩涡」「眼睛吸积环」等场景。基于 B 站 UP 主「AE胡老师」原视频逐帧像素核验制作。"
+tags: ["after-effects", "ae-vfx", "黑球效果", "trapcode-particular", "water-fluid", "3d"]
 ---
 
 # AE 黑球效果（星盘黑洞 / 红白条纹吸积环）

@@ -1,6 +1,7 @@
 ---
 name: ae-pv-tech-transition
-description: 在 After Effects 中制作漫剪 PV 科技感像素腐蚀消散转场：用同一套马赛克扫描遮罩同时驱动人物退去、Trapcode Form 0/1 跳动数字矩阵、查找边缘反转冰蓝线框、Trapcode Particular 图层发射器飘散粒子与 Deep Glow 辉光。适用于动漫人物/手部/Logo 的科幻数据化消散转场或「赛博腐蚀」「0/1 数字粒子」「方块边缘发光」需求。
+description: "【Particular/Form · 漫剪 PV 科技感腐蚀消散转场 / 赛博腐蚀 / 0/1 数字粒子】 在 After Effects 中制作漫剪 PV 科技感像素腐蚀消散转场：用同一套马赛克扫描遮罩同时驱动人物退去、Trapcode Form 0/1 跳动数字矩阵、查找边缘反转冰蓝线框、Trapcode Particular 图层发射器飘散粒子与 Deep Glow 辉光。适用于动漫人物/手部/Logo 的科幻数据化消散转场或「赛博腐蚀」「0/1 数字粒子」「方块边缘发光」需求。"
+tags: ["after-effects", "ae-vfx", "漫剪 PV 科技感腐蚀消散转场", "trapcode-particular", "trapcode-form", "deep-glow", "transition", "转场"]
 ---
 
 # AE 漫剪 PV 科技感腐蚀消散转场

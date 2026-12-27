@@ -1,6 +1,7 @@
 ---
 name: ae-radio-wave-expand
-description: 在 Adobe After Effects 中用「无线电波 + 湍流置换(水平置换) + 色光(Alpha 输入) + 色相/饱和度 + 分形杂色亮度遮罩」双层叠加制作带锯齿折痕与内暖外冷渐变层次的电波扩散特效（含 Deep Glow 辉光/色差及零插件原生发光替代方案）。适用于「AE电波扩散」「无线电波特效」「冲击波圆环」「水平置换折痕」「特摄变身扩散环」「radio wave expand」「energy shockwave ring」。
+description: "【Deep Glow · 电波扩散特效 / AE电波扩散 / 无线电波特效】 在 Adobe After Effects 中用「无线电波 + 湍流置换(水平置换) + 色光(Alpha 输入) + 色相/饱和度 + 分形杂色亮度遮罩」双层叠加制作带锯齿折痕与内暖外冷渐变层次的电波扩散特效（含 Deep Glow 辉光/色差及零插件原生发光替代方案）。适用于「AE电波扩散」「无线电波特效」「冲击波圆环」「水平置换折痕」「特摄变身扩散环」「radio wave expand」「energy shockwave ring」。"
+tags: ["after-effects", "ae-vfx", "电波扩散特效", "deep-glow", "水流"]
 ---
 
 # AE 电波扩散特效（无线电波 + 水平折痕 + Alpha 渐变层次）

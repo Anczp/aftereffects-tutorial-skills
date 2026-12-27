@@ -1,6 +1,7 @@
 ---
 name: ae-book-open-effect
-description: 在 Adobe After Effects 中使用 3D 图层、书脊锚点定位与错帧翻页关键帧制作立体图书打开动画（Book Open Effect / 3D Book Flip / Page Turn），适用于片头包装、画册展示、故事书开篇与图文翻阅动效。
+description: "【纯AE原生 · 制作图书打开效果】 在 Adobe After Effects 中使用 3D 图层、书脊锚点定位与错帧翻页关键帧制作立体图书打开动画（Book Open Effect / 3D Book Flip / Page Turn），适用于片头包装、画册展示、故事书开篇与图文翻阅动效。"
+tags: ["after-effects", "ae-vfx", "制作图书打开效果", "ae-native", "3d"]
 ---
 
 # AE 制作图书打开效果（Book Open Effect）

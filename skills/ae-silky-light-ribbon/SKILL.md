@@ -1,6 +1,7 @@
 ---
 name: ae-silky-light-ribbon
-description: 在 Adobe After Effects 中制作绚丽冰蓝色纵向丝光穿梭背景（Silky Light Ribbon）。采用「100×1080 细条预合成 (3D Stroke 锥度上滑 + Fractal Noise 极窄拉丝演变) → 主合成双层 Trapcode Particular 低密度盒子发射与 Sprite 精灵替代 (出生开始-播放一次 + 第二层粒子旋转 Z 180° 反向穿梭) → 顶层调整层 Starglow (蓝) + Deep Glow 2 单色着色」工作流。适用于科技感 PV 背景、舞台/发布会主视觉、字幕条光效与抽象氛围包装。含完整逐帧核验参数、无插件原生近似方案、排错表与供应商中立 AE MCP 自动化边界。
+description: "【Particular/3D Stroke · 绚丽丝光穿梭背景】 在 Adobe After Effects 中制作绚丽冰蓝色纵向丝光穿梭背景（Silky Light Ribbon）。采用「100×1080 细条预合成 (3D Stroke 锥度上滑 + Fractal Noise 极窄拉丝演变) → 主合成双层 Trapcode Particular 低密度盒子发射与 Sprite 精灵替代 (出生开始-播放一次 + 第二层粒子旋转 Z 180° 反向穿梭) → 顶层调整层 Starglow (蓝) + Deep Glow 2 单色着色」工作流。适用于科技感 PV 背景、舞台/发布会主视觉、字幕条光效与抽象氛围包装。含完整逐帧核验参数、无插件原生近似方案、排错表与供应商中立 AE MCP 自动化边界。"
+tags: ["after-effects", "ae-vfx", "绚丽丝光穿梭背景", "trapcode-particular", "trapcode-3d-stroke", "trapcode-starglow", "deep-glow", "3d"]
 ---
 
 # 绚丽丝光穿梭背景（AE Silky Light Ribbon）

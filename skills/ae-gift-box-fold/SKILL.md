@@ -1,6 +1,7 @@
 ---
 name: ae-gift-box-fold
-description: 在 Adobe After Effects 中制作「十字展开 6 面原生 3D 折叠成立方体，并在高速疾转 + 720° 运动模糊瞬间无缝叠化切换为真实 3D 礼盒模型（Element 3D / AE 2024+ 高级 3D）」的完整流程。含 500×500 卡通面配色与 12px 描边核验、6 面锚点折叠边与父子级树、逐面 ±90°/180° 关键帧、E3D liwuhe.obj 四材质调色、群组空对象对齐与供应商中立 AE MCP 自动化边界。适用于礼物开箱、电商促销、PV 彩蛋、卡通转写实 3D 道具转场。
+description: "【E3D · 礼盒折叠转真实 3D 礼盒动画】 在 Adobe After Effects 中制作「十字展开 6 面原生 3D 折叠成立方体，并在高速疾转 + 720° 运动模糊瞬间无缝叠化切换为真实 3D 礼盒模型（Element 3D / AE 2024+ 高级 3D）」的完整流程。含 500×500 卡通面配色与 12px 描边核验、6 面锚点折叠边与父子级树、逐面 ±90°/180° 关键帧、E3D liwuhe.obj 四材质调色、群组空对象对齐与供应商中立 AE MCP 自动化边界。适用于礼物开箱、电商促销、PV 彩蛋、卡通转写实 3D 道具转场。"
+tags: ["after-effects", "ae-vfx", "礼盒折叠转真实 3D 礼盒动画", "element-3d", "3d"]
 ---
 
 # AE 礼盒折叠转真实 3D 礼盒动画（Gift Box Fold → Real 3D Reveal）

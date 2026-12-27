@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-star-transition
-description: 在 Adobe After Effects 中用 Trapcode Particular（点发射器 + 定向 + 35mm 双节点摄像机 + 空气湍流 + 精灵「随机-静止帧」双星子合成 + 渐变随机取色 + 上色 100%）搭配纯原生图层样式「描边」与「画笔描边」制作手绘卡通星星飘过转场/背景效果（AE cartoon star transition / sprite star particles / hand-drawn brush stroke outline）。适用于“AE 卡通星星转场”“手绘星星背景”“糖果色星星飘过”“白描边星星粒子”“Trapcode Particular 精灵星星”。
+description: "【Particular · 卡通星星转场】 在 Adobe After Effects 中用 Trapcode Particular（点发射器 + 定向 + 35mm 双节点摄像机 + 空气湍流 + 精灵「随机-静止帧」双星子合成 + 渐变随机取色 + 上色 100%）搭配纯原生图层样式「描边」与「画笔描边」制作手绘卡通星星飘过转场/背景效果（AE cartoon star transition / sprite star particles / hand-drawn brush stroke outline）。适用于“AE 卡通星星转场”“手绘星星背景”“糖果色星星飘过”“白描边星星粒子”“Trapcode Particular 精灵星星”。"
+tags: ["after-effects", "ae-vfx", "卡通星星转场", "trapcode-particular", "transition", "cartoon"]
 ---
 
 # AE 卡通星星转场（Particular 双星精灵 + 渐变上色 + 手绘白描边）

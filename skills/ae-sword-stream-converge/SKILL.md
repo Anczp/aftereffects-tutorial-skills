@@ -1,6 +1,7 @@
 ---
 name: ae-sword-stream-converge
-description: 在 Adobe After Effects 中使用 Superluminal Stardust（Emitter + Particle + Motion 灯光路径 + Model OBJ + Material UV/HDR 反射 + Replica 复制）制作多重 3D 青铜剑流螺旋汇聚阵列。含完整 6 节点拓扑图、路径灯必须在环境灯上方的层序铁律、定向到路径「双开」（Motion + AE 图层自动定向）、仅 Z 轴随机旋转、双面材质防破面、E3D/免费 HDRI 金属反射与 Replica 复制 6 道 Y=108° 螺旋汇聚实测参数。适用于剑阵汇聚、万剑归宗、玄幻飞剑、3D 模型沿路径阵列、Stardust Replica sword stream VFX。
+description: "【E3D/Stardust · 剑流汇聚制作】 在 Adobe After Effects 中使用 Superluminal Stardust（Emitter + Particle + Motion 灯光路径 + Model OBJ + Material UV/HDR 反射 + Replica 复制）制作多重 3D 青铜剑流螺旋汇聚阵列。含完整 6 节点拓扑图、路径灯必须在环境灯上方的层序铁律、定向到路径「双开」（Motion + AE 图层自动定向）、仅 Z 轴随机旋转、双面材质防破面、E3D/免费 HDRI 金属反射与 Replica 复制 6 道 Y=108° 螺旋汇聚实测参数。适用于剑阵汇聚、万剑归宗、玄幻飞剑、3D 模型沿路径阵列、Stardust Replica sword stream VFX。"
+tags: ["after-effects", "ae-vfx", "剑流汇聚制作", "element-3d", "stardust", "particles"]
 ---
 
 # AE 剑流汇聚制作（Stardust 3D 飞剑阵列）

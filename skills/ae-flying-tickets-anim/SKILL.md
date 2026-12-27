@@ -1,6 +1,7 @@
 ---
 name: ae-flying-tickets-anim
-description: 在 After Effects 中使用粒子系统制作飞舞门票/票券/纸片沿空间轨迹飘散的三维动画，包含 Motion Path 1 灯光轨迹纠偏、精灵纹理替换、双节点摄像机景深、多层粒子大小分层及无第三方插件原生替代方案。触发词：飞舞的门票、飘飞票券、门票粒子动画、粒子纸片飞舞、Trapcode Particular 精灵贴图、flying tickets animation、flying cards particles、ticket particle trail、sprite emitter、motion path light。
+description: "【纯AE原生/Particular · 制作飞舞的门票动画 / 飘飞票券 / 门票粒子动画】 在 After Effects 中使用粒子系统制作飞舞门票/票券/纸片沿空间轨迹飘散的三维动画，包含 Motion Path 1 灯光轨迹纠偏、精灵纹理替换、双节点摄像机景深、多层粒子大小分层及无第三方插件原生替代方案。触发词：飞舞的门票、飘飞票券、门票粒子动画、粒子纸片飞舞、Trapcode Particular 精灵贴图、flying tickets animation、flying cards particles、ticket particle trail、sprite emitter、motion path light。"
+tags: ["after-effects", "ae-vfx", "制作飞舞的门票动画", "ae-native", "trapcode-particular", "粒子"]
 ---
 
 # AE 制作飞舞的门票动画

@@ -1,6 +1,7 @@
 ---
 name: ae-abstract-growth-transition
-description: 在 Adobe After Effects 中用 Red Giant Trapcode Mir 3 配合「锐化马赛克叠化预合成（变化的贴图）」纯程序化制作「抽象生长转场 / 像素柱阵立体拉升转场 / 黑白条形方块浮雕」。含马赛克实测块数（109×48、锐化颜色）、2 秒透明度叠化关键帧、Mir 3 全量核验数值（Size 1460×800、Vertices 652×923、Shader Smooth、Blend Off/Normal、Depth Buffer On、Frequency 0、Amplitude 0→-1151、独立振幅 X=0/Y=-360/Z=31）、原生「色调 (Tint)」纠偏、低配替代方案（Card Dance / 置换图 / Blender 位移）与供应商中立的 AE MCP 自动化边界。适用于抽象生长转场、建筑拉升、像素柱状转场、数据美学立体转场、Trapcode Mir 3、abstract growth transition、pixel extrusion 3D transition。
+description: "【Mir 3 · 抽象生长转场】 在 Adobe After Effects 中用 Red Giant Trapcode Mir 3 配合「锐化马赛克叠化预合成（变化的贴图）」纯程序化制作「抽象生长转场 / 像素柱阵立体拉升转场 / 黑白条形方块浮雕」。含马赛克实测块数（109×48、锐化颜色）、2 秒透明度叠化关键帧、Mir 3 全量核验数值（Size 1460×800、Vertices 652×923、Shader Smooth、Blend Off/Normal、Depth Buffer On、Frequency 0、Amplitude 0→-1151、独立振幅 X=0/Y=-360/Z=31）、原生「色调 (Tint)」纠偏、低配替代方案（Card Dance / 置换图 / Blender 位移）与供应商中立的 AE MCP 自动化边界。适用于抽象生长转场、建筑拉升、像素柱状转场、数据美学立体转场、Trapcode Mir 3、abstract growth transition、pixel extrusion 3D transition。"
+tags: ["after-effects", "ae-vfx", "抽象生长转场", "trapcode-mir", "transition", "转场", "growth", "生长"]
 ---
 
 # AE 抽象生长转场（Trapcode Mir 3 + 马赛克叠化贴图）

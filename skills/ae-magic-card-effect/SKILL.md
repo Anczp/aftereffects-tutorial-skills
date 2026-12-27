@@ -1,6 +1,7 @@
 ---
 name: ae-magic-card-effect
-description: 在 Adobe After Effects 中结合 Element 3D 与 Trapcode 3D Stroke（附原生替代方案）制作立体金属边框发光魔法卡牌及多卡无缝换图效果；触发词：魔法卡牌、3D卡牌、立体卡牌、卡牌发光、多卡换图、AE卡牌、magic card effect、3D glowing card、Element 3D card、Trapcode 3D Stroke card。
+description: "【纯AE原生/E3D · 制作魔法卡牌 / 3D卡牌 / 立体卡牌】 在 Adobe After Effects 中结合 Element 3D 与 Trapcode 3D Stroke（附原生替代方案）制作立体金属边框发光魔法卡牌及多卡无缝换图效果；触发词：魔法卡牌、3D卡牌、立体卡牌、卡牌发光、多卡换图、AE卡牌、magic card effect、3D glowing card、Element 3D card、Trapcode 3D Stroke card。"
+tags: ["after-effects", "ae-vfx", "制作魔法卡牌", "ae-native", "element-3d", "trapcode-3d-stroke", "3d"]
 ---
 
 # AE 制作魔法卡牌

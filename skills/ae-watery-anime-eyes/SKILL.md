@@ -1,6 +1,7 @@
 ---
 name: ae-watery-anime-eyes
-description: 在 Adobe After Effects 中用 Superluminal Stardust 的 3D Volume（Emitter→Particle[Model]→Force/Turbulence/Volume→Model→Material）生成实时液态双泪柱，再用 AE 原生「模拟→焦散 (Caustics)」「曝光度」「曲线」完成脸部折射扭曲与亮晶晶高光合成。含全部逐帧像素核验终值、清晰 Stardust 节点连线图、IOR 1.333 与 13.33 口误勘误、原生焦散层序、无插件替代方案与三级自动化执行链。适用于卡通眼泪汪汪、二次元爆哭瀑布泪、3D 液态水柱、Stardust Volume、AE Caustics 焦散折射、anime crying waterfall tears。
+description: "【E3D/Stardust · 卡通眼泪汪汪效果】 在 Adobe After Effects 中用 Superluminal Stardust 的 3D Volume（Emitter→Particle[Model]→Force/Turbulence/Volume→Model→Material）生成实时液态双泪柱，再用 AE 原生「模拟→焦散 (Caustics)」「曝光度」「曲线」完成脸部折射扭曲与亮晶晶高光合成。含全部逐帧像素核验终值、清晰 Stardust 节点连线图、IOR 1.333 与 13.33 口误勘误、原生焦散层序、无插件替代方案与三级自动化执行链。适用于卡通眼泪汪汪、二次元爆哭瀑布泪、3D 液态水柱、Stardust Volume、AE Caustics 焦散折射、anime crying waterfall tears。"
+tags: ["after-effects", "ae-vfx", "卡通眼泪汪汪效果", "element-3d", "stardust", "particles", "water-fluid", "anime"]
 ---
 
 # AE 卡通眼泪汪汪效果（Stardust 3D Volume 液态水柱 + AE 原生焦散）

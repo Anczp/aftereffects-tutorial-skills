@@ -1,6 +1,7 @@
 ---
 name: ae-face-morph-effect
-description: After Effects 火影变脸特效（面具剥离/多层翻页变脸）制作与复现规范。基于 AE胡老师 教程 `BV1A1C7zmEgg` 像素级核验，覆盖 50mm 摄像机、Element 3D 面具 OBJ 导入、自动法线、绘制背面、Outline Illumination 自发光材质、自定义纹理贴图与色阶校准、双群组 5 层原点复制、弯曲变形、动画引擎驱动，以及白色内衬材质与粒子顺序纠偏。触发词：火影变脸、面具变脸、人脸剥离、多层翻脸、Element 3D 变脸、E3D 双群组、动画引擎变脸、face morph effect、Naruto face morph、mask peel transition。
+description: "【E3D · 火影变脸特效 / 面具变脸 / 人脸剥离】 After Effects 火影变脸特效（面具剥离/多层翻页变脸）制作与复现规范。基于 AE胡老师 教程 `BV1A1C7zmEgg` 像素级核验，覆盖 50mm 摄像机、Element 3D 面具 OBJ 导入、自动法线、绘制背面、Outline Illumination 自发光材质、自定义纹理贴图与色阶校准、双群组 5 层原点复制、弯曲变形、动画引擎驱动，以及白色内衬材质与粒子顺序纠偏。触发词：火影变脸、面具变脸、人脸剥离、多层翻脸、Element 3D 变脸、E3D 双群组、动画引擎变脸、face morph effect、Naruto face morph、mask peel transition。"
+tags: ["after-effects", "ae-vfx", "火影变脸特效", "element-3d", "火焰", "3d"]
 ---
 
 # AE 火影变脸特效（Element 3D 双群组翻页剥离）

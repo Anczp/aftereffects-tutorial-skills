@@ -1,6 +1,7 @@
 ---
 name: ae-flying-film-strip
-description: 在 Adobe After Effects 中使用 Superluminal Stardust 制作 3D 空间胶卷飞舞与多条阵列相册效果（双侧透空胶卷长条合成 → 灯光穿镜 3D 曲线路径 → Stardust Model 平面高分段+双面材质+HDR 环境球与发光补亮 → Deform 路径变形与扭曲/偏移生长 → Emitter+Particle+Replica 快速复制 6 条空间花束 → AE 原生摄像机景深虚化）。适用于空间回忆墙、二次元/摄影相册转场、音乐 PV 胶片蔓延镜头。
+description: "【E3D/Stardust · 3D 空间胶卷飞舞】 在 Adobe After Effects 中使用 Superluminal Stardust 制作 3D 空间胶卷飞舞与多条阵列相册效果（双侧透空胶卷长条合成 → 灯光穿镜 3D 曲线路径 → Stardust Model 平面高分段+双面材质+HDR 环境球与发光补亮 → Deform 路径变形与扭曲/偏移生长 → Emitter+Particle+Replica 快速复制 6 条空间花束 → AE 原生摄像机景深虚化）。适用于空间回忆墙、二次元/摄影相册转场、音乐 PV 胶片蔓延镜头。"
+tags: ["after-effects", "ae-vfx", "3D 空间胶卷飞舞", "element-3d", "stardust", "film-strip", "胶卷", "3d"]
 ---
 
 # AE 3D 空间胶卷飞舞（Stardust 路径变形与 Replica 阵列）

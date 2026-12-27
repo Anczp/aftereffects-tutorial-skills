@@ -1,6 +1,7 @@
 ---
 name: ae-particle-xmas-tree
-description: 在 Adobe After Effects 中制作发光螺旋粒子圣诞树动效，支持 Trapcode Particular 灯光发射器流程与原生无插件替代方案（触发词：粒子圣诞树、圣诞树动效、螺旋粒子、AE圣诞、Particle Christmas Tree、Trapcode Particular tree、glowing spiral tree）。
+description: "【Particular · 粒子圣诞树制作 / 圣诞树动效 / 螺旋粒子】 在 Adobe After Effects 中制作发光螺旋粒子圣诞树动效，支持 Trapcode Particular 灯光发射器流程与原生无插件替代方案（触发词：粒子圣诞树、圣诞树动效、螺旋粒子、AE圣诞、Particle Christmas Tree、Trapcode Particular tree、glowing spiral tree）。"
+tags: ["after-effects", "ae-vfx", "粒子圣诞树制作", "trapcode-particular", "particles", "粒子", "christmas", "圣诞树"]
 ---
 
 # AE 粒子圣诞树制作（发光螺旋粒子与星光氛围）

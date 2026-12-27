@@ -1,6 +1,7 @@
 ---
 name: ae-anime-fire
-description: 在 Adobe After Effects 中纯程序化制作赛璐璐/动漫风格发光火焰特效（Anime / Cel-Shaded Fire VFX）。钢笔底形 → 毛边 + 方向性湍流置换 + 分形杂色阈值硬切镂空 → 复用流动分形杂色置换图预合成驱动暗青主体、错 4 帧灰色层次与降低阈值扩展出的亮黄外缘三层火焰 → 顶层 Deep Glow（含纯原生双层 Glow 替代）。适用于动漫/卡通/赛璐璐/二次元魔法火焰特效。
+description: "【纯AE原生/Deep Glow · 动漫火焰制作】 在 Adobe After Effects 中纯程序化制作赛璐璐/动漫风格发光火焰特效（Anime / Cel-Shaded Fire VFX）。钢笔底形 → 毛边 + 方向性湍流置换 + 分形杂色阈值硬切镂空 → 复用流动分形杂色置换图预合成驱动暗青主体、错 4 帧灰色层次与降低阈值扩展出的亮黄外缘三层火焰 → 顶层 Deep Glow（含纯原生双层 Glow 替代）。适用于动漫/卡通/赛璐璐/二次元魔法火焰特效。"
+tags: ["after-effects", "ae-vfx", "动漫火焰制作", "ae-native", "deep-glow", "fire", "火焰", "anime"]
 ---
 
 # AE 动漫火焰制作（纯程序化赛璐璐风格）

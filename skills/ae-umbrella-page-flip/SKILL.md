@@ -1,6 +1,7 @@
 ---
 name: ae-umbrella-page-flip
-description: 在 Adobe After Effects 中用 Element 3D（双组 3D 网格 + 动画引擎「形状顺序」+ 弯曲变形 + 强制不透明 99% + 群组 3 圆环圆柱伞柄）与 Trapcode Particular（盒子发射器 + 200x200 自定义 3 形态精灵）纯程序化制作竖屏 1080x1920「意境雨伞翻书」三维动效。适用于唯美翻书伞、透明叠层纸页、雨伞造型片头与歌词背景。含完整中英双语参数对照、原帧核对终值表与 AE MCP 自动化边界。
+description: "【E3D/Particular · 意境雨伞翻书】 在 Adobe After Effects 中用 Element 3D（双组 3D 网格 + 动画引擎「形状顺序」+ 弯曲变形 + 强制不透明 99% + 群组 3 圆环圆柱伞柄）与 Trapcode Particular（盒子发射器 + 200x200 自定义 3 形态精灵）纯程序化制作竖屏 1080x1920「意境雨伞翻书」三维动效。适用于唯美翻书伞、透明叠层纸页、雨伞造型片头与歌词背景。含完整中英双语参数对照、原帧核对终值表与 AE MCP 自动化边界。"
+tags: ["after-effects", "ae-vfx", "意境雨伞翻书", "element-3d", "trapcode-particular", "3d"]
 ---
 
 # AE 意境雨伞翻书（Element 3D + Particular）

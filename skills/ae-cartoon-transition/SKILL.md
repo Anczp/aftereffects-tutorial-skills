@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-transition
-description: 在 Adobe After Effects 中 100% 纯原生零插件制作「渐进式多条卡通转场」（从中心向两侧对称推开）：用「径向羽化正圆蒙版」预合成充当卡片擦除（Card Wipe）的渐变图层（Gradient Layer），配合 Y 轴翻转、关闭背面图层（Back Layer = 无）、2 列 × 5 行（可一键改成 15 / 20 行）、填充纯白（Fill）或阈值（Threshold）去除 3D 明暗灰阶，再于总合成横向拉宽约 223% 破开中心并复制 3 层错帧填色（纯白 #FFFFFF / 珊瑚粉 #FF7373 / 柔蓝 #6D90EE）形成递进层次。适用于动漫剪辑、MG 动画、PV 卡点转场、口播包装与遮罩退场。
+description: "【纯AE原生 · 卡通渐进式多条转场 / Cartoon Multi-Bar Wipe Transition】 在 Adobe After Effects 中 100% 纯原生零插件制作「渐进式多条卡通转场」（从中心向两侧对称推开）：用「径向羽化正圆蒙版」预合成充当卡片擦除（Card Wipe）的渐变图层（Gradient Layer），配合 Y 轴翻转、关闭背面图层（Back Layer = 无）、2 列 × 5 行（可一键改成 15 / 20 行）、填充纯白（Fill）或阈值（Threshold）去除 3D 明暗灰阶，再于总合成横向拉宽约 223% 破开中心并复制 3 层错帧填色（纯白 #FFFFFF / 珊瑚粉 #FF7373 / 柔蓝 #6D90EE）形成递进层次。适用于动漫剪辑、MG 动画、PV 卡点转场、口播包装与遮罩退场。"
+tags: ["after-effects", "ae-vfx", "ae-native", "transition", "转场", "cartoon", "卡通"]
 ---
 
 # AE 卡通渐进式多条转场 / Cartoon Multi-Bar Wipe Transition

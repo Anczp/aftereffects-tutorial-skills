@@ -1,6 +1,7 @@
 ---
 name: ae-ground-illusion-spiral
-description: 使用 Adobe After Effects 配合 BR Projection 1.01 x44 投射脚本与 Video Copilot Element 3D v2.2.2 制作实景「地面幻术螺旋」三维扭曲效果的完整实操工作流。适用于 ground illusion spiral、inception ground twist、地面幻术螺旋、实景道路透视投射、BR Projection 贴图捕获、Element 3D 高分段 Plane 平面、Twist 扭曲变形器、双面渲染防穿帮、以及无插件/Blender 替代等制作与排错场景。
+description: "【E3D/BR Projection · 制作地面幻术螺旋】 使用 Adobe After Effects 配合 BR Projection 1.01 x44 投射脚本与 Video Copilot Element 3D v2.2.2 制作实景「地面幻术螺旋」三维扭曲效果的完整实操工作流。适用于 ground illusion spiral、inception ground twist、地面幻术螺旋、实景道路透视投射、BR Projection 贴图捕获、Element 3D 高分段 Plane 平面、Twist 扭曲变形器、双面渲染防穿帮、以及无插件/Blender 替代等制作与排错场景。"
+tags: ["after-effects", "ae-vfx", "制作地面幻术螺旋", "element-3d", "br-projection", "3d"]
 ---
 
 # AE 制作地面幻术螺旋

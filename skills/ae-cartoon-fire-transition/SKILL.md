@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-fire-transition
-description: 在 Adobe After Effects 中制作卡通/PV 风格燃烧洞口转场（AE cartoon fire burn transition / ember ring reveal）：用带毛边和湍流置换的扩张圆形蒙版同源双叠并右移上层延迟 2~6 帧做 Alpha 反转得到空心白环，再用高对比分形杂色 + 色调映射橙色 + Deep Glow（或原生双层发光）生成跃动火星火圈，配合白心黑边径向渐变相乘压暗洞口与相加置顶。适用于“AE 燃烧转场”“火焰开场”“烧出画面”“卡通燃烧遮罩”“burning reveal transition”。
+description: "【Deep Glow · 卡通燃烧转场】 在 Adobe After Effects 中制作卡通/PV 风格燃烧洞口转场（AE cartoon fire burn transition / ember ring reveal）：用带毛边和湍流置换的扩张圆形蒙版同源双叠并右移上层延迟 2~6 帧做 Alpha 反转得到空心白环，再用高对比分形杂色 + 色调映射橙色 + Deep Glow（或原生双层发光）生成跃动火星火圈，配合白心黑边径向渐变相乘压暗洞口与相加置顶。适用于“AE 燃烧转场”“火焰开场”“烧出画面”“卡通燃烧遮罩”“burning reveal transition”。"
+tags: ["after-effects", "ae-vfx", "卡通燃烧转场", "deep-glow", "transition", "转场", "fire", "cartoon"]
 ---
 
 # AE 卡通燃烧转场（扩张圆 + 错帧白环 + 跳动火星火圈）

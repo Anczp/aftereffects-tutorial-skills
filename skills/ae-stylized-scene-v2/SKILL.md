@@ -1,6 +1,7 @@
 ---
 name: ae-stylized-scene-v2
-description: 在 Adobe After Effects 中制作黑白高光硬切 + 纯白描边 + 手绘毛边的风格化 3D 心形升空场景（卡通二值化质感）。核心链路为 Element 3D 载入黑色高光心形模型并做 3D 网格阵列散开，再叠加 AE 原生阈值 (Threshold)、图层样式描边 (Stroke) 与可选毛边 (Roughen Edges)。适用于“AE 风格化场景”“卡通 3D 心形”“黑白高光白描边”“阈值卡通质感”等需求。
+description: "【E3D · 风格化场景制作】 在 Adobe After Effects 中制作黑白高光硬切 + 纯白描边 + 手绘毛边的风格化 3D 心形升空场景（卡通二值化质感）。核心链路为 Element 3D 载入黑色高光心形模型并做 3D 网格阵列散开，再叠加 AE 原生阈值 (Threshold)、图层样式描边 (Stroke) 与可选毛边 (Roughen Edges)。适用于“AE 风格化场景”“卡通 3D 心形”“黑白高光白描边”“阈值卡通质感”等需求。"
+tags: ["after-effects", "ae-vfx", "风格化场景制作", "element-3d", "卡通", "3d"]
 ---
 
 # AE 风格化场景制作（黑白高光 + 白描边 3D 心形阵列）

@@ -1,6 +1,7 @@
 ---
 name: ae-heart-particle-burst
-description: 在 Adobe After Effects 中用 Trapcode Particular + Deep Glow 2 制作「爱心粒子爆炸 / 爆开后先快后慢飘散」特效。涵盖圆盘(Disc) + 爆炸(Explode)单次发射、空气阻力(Air Resistance = 0.8)先快后慢冲屏、Turbulence Field 湍流场延迟淡入(Fade-in Time = 2.0s)避免爆开瞬间扭曲、300×300 纯白爱心贴图关闭塌陷小太阳、用「纹理多边形填充(Textured Polygon Fill)」破解颜色锁死并配合「渐变随机(Random from Gradient)」柔和粉紫渐变，以及 Particular 内部混合模式「相加(Add)」+ Deep Glow 2 过曝辉光。适用于爱心爆炸、花瓣/星星圆环爆散、冲屏减速飘落、Trapcode Particular textured polygon fill、heart particle burst、explosion air resistance、turbulence fade-in VFX。
+description: "【Particular/Deep Glow · 爱心粒子爆炸】 在 Adobe After Effects 中用 Trapcode Particular + Deep Glow 2 制作「爱心粒子爆炸 / 爆开后先快后慢飘散」特效。涵盖圆盘(Disc) + 爆炸(Explode)单次发射、空气阻力(Air Resistance = 0.8)先快后慢冲屏、Turbulence Field 湍流场延迟淡入(Fade-in Time = 2.0s)避免爆开瞬间扭曲、300×300 纯白爱心贴图关闭塌陷小太阳、用「纹理多边形填充(Textured Polygon Fill)」破解颜色锁死并配合「渐变随机(Random from Gradient)」柔和粉紫渐变，以及 Particular 内部混合模式「相加(Add)」+ Deep Glow 2 过曝辉光。适用于爱心爆炸、花瓣/星星圆环爆散、冲屏减速飘落、Trapcode Particular textured polygon fill、heart particle burst、explosion air resistance、turbulence fade-in VFX。"
+tags: ["after-effects", "ae-vfx", "爱心粒子爆炸", "trapcode-particular", "deep-glow", "particles", "粒子"]
 ---
 
 # AE 爱心粒子爆炸（圆盘爆开 → 先快后慢 → 延迟湍流飘散）

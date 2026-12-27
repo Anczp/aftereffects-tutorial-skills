@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-windmill-spin
-description: 在 Adobe After Effects 中使用 Video Copilot Element 3D（单片三角蒙版挤出 + 细分级别 5 + Flat_Color 蓝边轮廓 8.21 + 弯曲轴 X -333.0° + 环形 4 叶阵列 + 群组 2 圆柱握柄）搭配 Maxon Red Giant Trapcode Particular（300×300 白叶精灵 + 关闭表面相机 + 风力 Z 1322.0 + 颜色随机 100%），制作卡通立体折纸风车转动与迎面飘飞彩叶效果。适用于「AE卡通风车」「折纸风车转动」「Element 3D 弯曲阵列」「风车飘叶粒子」「cartoon windmill spin」等需求。
+description: "【纯AE原生/E3D · 制作卡通风车转动 / AE卡通风车 / 折纸风车转动】 在 Adobe After Effects 中使用 Video Copilot Element 3D（单片三角蒙版挤出 + 细分级别 5 + Flat_Color 蓝边轮廓 8.21 + 弯曲轴 X -333.0° + 环形 4 叶阵列 + 群组 2 圆柱握柄）搭配 Maxon Red Giant Trapcode Particular（300×300 白叶精灵 + 关闭表面相机 + 风力 Z 1322.0 + 颜色随机 100%），制作卡通立体折纸风车转动与迎面飘飞彩叶效果。适用于「AE卡通风车」「折纸风车转动」「Element 3D 弯曲阵列」「风车飘叶粒子」「cartoon windmill spin」等需求。"
+tags: ["after-effects", "ae-vfx", "制作卡通风车转动", "ae-native", "element-3d", "trapcode-particular", "cartoon", "3d"]
 ---
 
 # AE 制作卡通风车转动（Element 3D 弯曲阵列 + Trapcode Particular 飘叶）

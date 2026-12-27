@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-letter-drop
-description: 在 After Effects 中用 PhysicDesk（v2.4.440）2D 物理引擎将卡通问号/字母从顶部线形发射并真实碰撞堆叠，烘焙为可编辑 Text 图层后预合成填充纯白并垫天蓝背景。适用于「AE卡通字母掉落」「问号掉落背景」「物理掉落文字」「PhysicDesk 文字发射」「cartoon letter drop」「falling question marks physics」。
+description: "【纯AE原生/PhysicDesk · 制作卡通字母掉落 / AE卡通字母掉落 / 问号掉落背景】 在 After Effects 中用 PhysicDesk（v2.4.440）2D 物理引擎将卡通问号/字母从顶部线形发射并真实碰撞堆叠，烘焙为可编辑 Text 图层后预合成填充纯白并垫天蓝背景。适用于「AE卡通字母掉落」「问号掉落背景」「物理掉落文字」「PhysicDesk 文字发射」「cartoon letter drop」「falling question marks physics」。"
+tags: ["after-effects", "ae-vfx", "制作卡通字母掉落", "ae-native", "physicdesk", "newton-4", "text-motion", "cartoon"]
 ---
 
 # AE 制作卡通字母掉落（PhysicDesk 2D 物理问号雨与碰撞堆叠）

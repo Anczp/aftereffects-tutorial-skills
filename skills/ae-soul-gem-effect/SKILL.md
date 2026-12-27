@@ -1,6 +1,7 @@
 ---
 name: ae-soul-gem-effect
-description: 在 Adobe After Effects 中结合 Element 3D、Pro Shaders 2 与 Deep Glow 2（附纯 AE 原生替代方案）导入并渲染 3D 魔法少女灵魂宝石吊坠，完成红宝石透光、黑金描边、黄金金属反射、物理环境旋转与 SSAO 暗部层次及辉光收尾；触发词：灵魂宝石、魔法少女、魔法少女小圆、3D宝石、挂饰渲染、红宝石辉光、soul gem、magical girl gem、Element 3D gem、Deep Glow 2。
+description: "【纯AE原生/E3D · 魔法少女灵魂宝石 3D 渲染与辉光 / 魔法少女小圆 / 3D宝石】 在 Adobe After Effects 中结合 Element 3D、Pro Shaders 2 与 Deep Glow 2（附纯 AE 原生替代方案）导入并渲染 3D 魔法少女灵魂宝石吊坠，完成红宝石透光、黑金描边、黄金金属反射、物理环境旋转与 SSAO 暗部层次及辉光收尾；触发词：灵魂宝石、魔法少女、魔法少女小圆、3D宝石、挂饰渲染、红宝石辉光、soul gem、magical girl gem、Element 3D gem、Deep Glow 2。"
+tags: ["after-effects", "ae-vfx", "魔法少女灵魂宝石 3D 渲染与辉光", "ae-native", "element-3d", "deep-glow", "3d"]
 ---
 
 # 魔法少女灵魂宝石 3D 渲染与辉光

@@ -1,6 +1,7 @@
 ---
 name: ae-mc-igloo-growth
-description: 在 After Effects 中使用 Element 3D 制作 Minecraft 冰屋/建筑方块逐块生长与卡通法线描边动画（MC Igloo Block Growth / E3D Animation Engine / Voxel Building Assemble / Cartoon Outline）。
+description: "【E3D · 制作 MC 冰屋生长方块动画】 在 After Effects 中使用 Element 3D 制作 Minecraft 冰屋/建筑方块逐块生长与卡通法线描边动画（MC Igloo Block Growth / E3D Animation Engine / Voxel Building Assemble / Cartoon Outline）。"
+tags: ["after-effects", "ae-vfx", "制作 MC 冰屋生长方块动画", "element-3d", "卡通", "growth", "生长", "minecraft"]
 ---
 
 # AE 制作 MC 冰屋生长方块动画

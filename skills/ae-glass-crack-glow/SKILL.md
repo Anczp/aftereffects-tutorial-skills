@@ -1,6 +1,7 @@
 ---
 name: ae-glass-crack-glow
-description: 在 Adobe After Effects 中用 Element 3D 制作玻璃破碎并从裂隙透出紫粉色自发光与放射光芒的效果（双 E3D 层 + Group 1 Matte Shadow 遮挡 Group 2 自发光平面 + Deep Glow + Trapcode Shine + 曲线压暗）。适用于「玻璃破碎发光」「裂缝光效」「破碎裂隙透光」「Glass shatter crack glow」「E3D broken glass matte shadow」「AE老胡 玻璃破碎 裂缝光效」等需求。
+description: "【E3D/Shine · 玻璃破碎 · 裂缝光效 / 玻璃破碎发光 / 破碎裂隙透光】 在 Adobe After Effects 中用 Element 3D 制作玻璃破碎并从裂隙透出紫粉色自发光与放射光芒的效果（双 E3D 层 + Group 1 Matte Shadow 遮挡 Group 2 自发光平面 + Deep Glow + Trapcode Shine + 曲线压暗）。适用于「玻璃破碎发光」「裂缝光效」「破碎裂隙透光」「Glass shatter crack glow」「E3D broken glass matte shadow」「AE老胡 玻璃破碎 裂缝光效」等需求。"
+tags: ["after-effects", "ae-vfx", "玻璃破碎 · 裂缝光效", "element-3d", "trapcode-shine", "deep-glow", "glass", "玻璃"]
 ---
 
 # AE 玻璃破碎 · 裂缝光效（双 E3D 层 Matte Shadow 抠缝法）

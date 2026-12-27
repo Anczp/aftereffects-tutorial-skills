@@ -1,6 +1,7 @@
 ---
 name: ae-anime-text-motion
-description: 在 After Effects 中复刻《文豪野犬》风格动漫文字阵列水波扩散动效：300×300 虚线方格单元（描边 11px / 虚线 10 / 修剪路径生长）→ Trapcode Form 7×6 网格纹理多边形阵列（含原生中继器近似替代）→ 四字主文字（A/E/老/胡）与 Form 分散同步甩出 → 椭圆正圆水波圆环 + 湍流置换 + 分形杂色「线的纹理」轨道遮罩 → 多圈错位激活 + 双实心蒙版叠亮晕染 7×6 满格文字预合成。适用于动漫 PV、异能台词卡片、GMV/MAD 标题揭示与片头文字阵。
+description: "【纯AE原生/Form · 动漫文字阵列水波扩散动效 | Anime Grid Text Motion】 在 After Effects 中复刻《文豪野犬》风格动漫文字阵列水波扩散动效：300×300 虚线方格单元（描边 11px / 虚线 10 / 修剪路径生长）→ Trapcode Form 7×6 网格纹理多边形阵列（含原生中继器近似替代）→ 四字主文字（A/E/老/胡）与 Form 分散同步甩出 → 椭圆正圆水波圆环 + 湍流置换 + 分形杂色「线的纹理」轨道遮罩 → 多圈错位激活 + 双实心蒙版叠亮晕染 7×6 满格文字预合成。适用于动漫 PV、异能台词卡片、GMV/MAD 标题揭示与片头文字阵。"
+tags: ["after-effects", "ae-vfx", "ae-native", "trapcode-form", "deep-glow", "text-motion", "文字", "水流"]
 ---
 
 # 动漫文字阵列水波扩散动效 | Anime Grid Text Motion

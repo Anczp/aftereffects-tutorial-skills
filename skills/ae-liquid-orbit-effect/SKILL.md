@@ -1,6 +1,7 @@
 ---
 name: ae-liquid-orbit-effect
-description: 在 Adobe After Effects 中结合 RealFlow 导出的 OBJ 网格序列与 Video Copilot Element 3D（E3D）制作高细节方舟螺旋液体环绕特效，并附纯原生替代方案；触发词：方舟液体环绕、液体环绕特效、螺旋液体、水花环绕、E3D 液体、RealFlow 导入 AE、OBJ 序列液体、liquid orbit effect、spiral liquid AE、Element 3D liquid、arcliquid orbit。
+description: "【纯AE原生/E3D · 制作方舟液体环绕特效 / 螺旋液体 / 水花环绕】 在 Adobe After Effects 中结合 RealFlow 导出的 OBJ 网格序列与 Video Copilot Element 3D（E3D）制作高细节方舟螺旋液体环绕特效，并附纯原生替代方案；触发词：方舟液体环绕、液体环绕特效、螺旋液体、水花环绕、E3D 液体、RealFlow 导入 AE、OBJ 序列液体、liquid orbit effect、spiral liquid AE、Element 3D liquid、arcliquid orbit。"
+tags: ["after-effects", "ae-vfx", "制作方舟液体环绕特效", "ae-native", "element-3d", "realflow", "water-fluid", "流体"]
 ---
 
 # AE 制作方舟液体环绕特效

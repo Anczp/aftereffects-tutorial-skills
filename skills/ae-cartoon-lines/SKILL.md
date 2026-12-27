@@ -1,6 +1,7 @@
 ---
 name: ae-cartoon-lines
-description: 在 Adobe After Effects 中制作强透视「卡通线条 / 双眼隧道同心圆环」动画：1080×1080 圆环母体 + 24mm 广角摄像机 + 先开 3D 开关后用 Trapcode EchoSpace（或零插件原生 3D 多层 `index` 表达式）做 Z 轴中继排列、负缩放形成望远镜锥体、X 轴偏心收缩关键帧，再在 1920×1080 总合成中 X 轴 -100% 镜像对称组成双眼造型。适用于漫剪、文字 PV 背景、卡通转场、眼睛意象构图。
+description: "【纯AE原生/EchoSpace · 卡通线条 / Cartoon Perspective Tunnel Lines】 在 Adobe After Effects 中制作强透视「卡通线条 / 双眼隧道同心圆环」动画：1080×1080 圆环母体 + 24mm 广角摄像机 + 先开 3D 开关后用 Trapcode EchoSpace（或零插件原生 3D 多层 `index` 表达式）做 Z 轴中继排列、负缩放形成望远镜锥体、X 轴偏心收缩关键帧，再在 1920×1080 总合成中 X 轴 -100% 镜像对称组成双眼造型。适用于漫剪、文字 PV 背景、卡通转场、眼睛意象构图。"
+tags: ["after-effects", "ae-vfx", "ae-native", "trapcode-echospace", "cartoon", "卡通", "3d"]
 ---
 
 # AE 卡通线条（强透视双眼圆环隧道） / Cartoon Perspective Tunnel Lines
