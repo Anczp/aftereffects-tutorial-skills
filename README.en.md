@@ -7,7 +7,7 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-151%20(Growing)-success.svg)](#included-skills)
+[![Tutorial count](https://img.shields.io/badge/Tutorials-151%20(Growing)-success.svg)](#included-skills)
 [![Reference Images](https://img.shields.io/badge/Reference%20Images-1219-orange.svg)](#included-skills)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
@@ -17,7 +17,7 @@
 
 > **Shared with the original creator’s permission.** [AE胡老师](https://space.bilibili.com/360442264) authorized the non-commercial publication of AI-readable Skills derived from selected tutorials on GitHub. This does not grant rights to redistribute the videos, use them commercially or sublicense third-party assets.
 
-**[v0.7.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.7.0)** · **151 Skills** · 1,219 images · 147 GLBs · [79 JSX examples](SCRIPTED.md) · 5 extended parameter sheets
+**[v0.7.1](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.7.1)** · **151 tutorials** · [Effect finder](skills/ae-skills-index/SKILL.md) · 1,219 images · 147 GLBs · [79 JSX examples](SCRIPTED.md) · 5 extended parameter sheets
 
 [The 30 new guides](#batch-6) include editable examples that need neither Element 3D nor private plug-in panels. Try [sand type](skills/ae-sand-type-dissolve/SKILL.md), [a radial card flip](skills/ae-form-card-turn/SKILL.md) or [type lifting off a page](skills/ae-flying-page-type/SKILL.md).
 
@@ -43,6 +43,8 @@
 ![Native ember reveal at three points in time](skills/ae-cartoon-fire-transition/images/native-preview.jpg)
 
 ## Highlights
+
+- **v0.7.1 (2026-12-28)**: [ae-skills-index](skills/ae-skills-index/SKILL.md) groups all 151 tutorials by visual intent in six tables. Four examples show how to combine techniques, such as drawing a light trail and making it pass behind a person.
 
 - **v0.7.0 (2026-12-28)**: 30 new guides, 229 annotated tutorial images and 30 three-frame previews. All 30 JSX examples ran in AE 24.6.2, with 90 frames and 49 expressions checked. Twelve use built-in effects, 14 use Particular (one also uses 3D Stroke), and four use Form.
 
@@ -259,7 +261,9 @@ Dependencies below apply to the example scripts. Each guide includes the source 
 git clone https://github.com/MXINGXXX/aftereffects-tutorial-skills.git
 ```
 
-Copy the complete folder into your agent's skill library, preserving `images/`, `assets/`, `references/` and `scripts/` where present.
+For Adero, Claude Code, Codex, Cursor or another agent, copy `ae-skills-index/` and the desired tutorial folders from `skills/` side by side into the skill library. Keep each folder intact, including `references/`, `images/`, `assets/` and `scripts/` where present. For the full collection, copy all folders under `skills/`. You can also follow the relative links in the [effect finder](skills/ae-skills-index/SKILL.md) directly.
+
+**Example prompt:** “Start with `ae-skills-index`. Use only built-in AE features. Have the letters fly in from the camera one by one, then sweep a colored highlight across their outlines once the last letter settles.”
 
 For a shot with several effects, pick two to four techniques by what the viewer should see. Read the quick start in each guide, confirm the layer order, inputs and timebase, and test each stage separately. Use any compatible bridge or your own implementation to edit properties. If your host can run JSX, try the optional example in a test project and compare the three marked frames before replacing the demo inputs.
 

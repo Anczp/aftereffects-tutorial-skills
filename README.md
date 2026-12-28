@@ -7,17 +7,17 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-151%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
+[![教程数量](https://img.shields.io/badge/Tutorials-151%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
 [![Reference Images](https://img.shields.io/badge/Reference%20Images-1219-orange.svg)](#已收录-skills-总览)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
 </div>
 
-**AE九转还魂丹skills** 把 [AE胡老师](https://space.bilibili.com/360442264) 的教程整理成智能体可以检索、操作和核验的步骤。每个目录都含中文说明与配图。读者可以按界面手工操作，也可以用现有的 AE 接口实现同一套图层关系。
+**AE九转还魂丹skills** 把 [AE胡老师](https://space.bilibili.com/360442264) 的教程整理成智能体可以检索、操作和核验的步骤。每份教程都含中文说明与配图。读者可以按界面手工操作，也可以用现有的 AE 接口实现同一套图层关系。
 
 > **已取得原作者 [AE胡老师](https://space.bilibili.com/360442264) 授权**，将其部分公开教程整理为 AI 易读的 Skills，在 GitHub 非营利公开分享。授权不涵盖原视频再发布、商业使用或第三方素材转授权。
 
-**[v0.7.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.7.0)** · **151 份技能** · 1,219 张配图 · 147 个 GLB · [79 个 JSX 示例](SCRIPTED.md) · 5 份扩展参数表
+**[v0.7.1](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.7.1)** · **151 份教程** · [选效总指引](skills/ae-skills-index/SKILL.md) · 1,219 张配图 · 147 个 GLB · [79 个 JSX 示例](SCRIPTED.md) · 5 份扩展参数表
 
 [第六批 30 份新教程](#batch-6) 都能用 AE 的公开属性和脚本完成示例，不依赖 Element 3D 或私有面板。先看 [文字沙化](skills/ae-sand-type-dissolve/SKILL.md)、[逐圈翻牌](skills/ae-form-card-turn/SKILL.md) 或 [纸页飞字](skills/ae-flying-page-type/SKILL.md)。
 
@@ -49,6 +49,8 @@
 [查看插件示例清单与实测帧](SCRIPTED.md)。示例通过普通效果属性控制 Particular、Form、Mir 3 等插件，不要求打开私有编辑器。请先确认所用版本的参数是否可写。
 
 ## 更新摘要
+
+- **v0.7.1（2026-12-28）**：新增 [ae-skills-index](skills/ae-skills-index/SKILL.md)。六张选效表按画面串起 151 份教程，另附四个组合示例。比如“光带绕到人物背后”，可以分别查光带轨迹和前后遮挡。
 
 - **v0.7.0（2026-12-28）**：新增 30 份教程、229 张标注图、30 个可编辑 JSX 与 30 张三帧实测图。30 个脚本在 AE 24.6.2 分别运行，检查 90 个画面和 49 条表达式。12 个示例仅用原生功能，14 个使用 Particular（其中 1 个另需 3D Stroke），4 个使用 Form。
 
@@ -277,15 +279,15 @@
 
 ## 使用方式
 
-### 1. 给 AI 智能体使用（ADE / Claude Code / Codex / Cursor 等）
+### 1. 给 AI 智能体使用（Adero / Claude Code / Codex / Cursor 等）
 
-将 `skills/` 下需要的整个目录复制进技能库，保留 `images/` 以及随附的 `assets/`、`references/` 和 `scripts/`。也可以直接按路径读取。索引按画面效果和主要依赖检索，不要求使用特定 MCP。
+把 `skills/` 下的 `ae-skills-index/` 和需要的教程目录并排复制进技能库，保留各自的 `references/`、`images/`、`assets/` 和 `scripts/`（如有）。整库安装就复制 `skills/` 下的全部目录。也可以直接打开[选效总指引](skills/ae-skills-index/SKILL.md)，按相对链接阅读。
 
 1. 先用画面词检索，例如「卡片翻面」「半字炫光」「前后遮挡」。复杂镜头分成 2–4 个子效果，每个只读相关章节。
 2. 检查输入和依赖。先建立最小合成，确认图层顺序、坐标与遮罩，再接上其他效果。跨技能共用同一时间基准，按目标画幅换算像素值。
 3. 有 JSX 执行能力时可在测试工程运行对应示例；只支持属性写入的自建接口也可照做。按图下时间回读关键帧、检查表达式和像素，再替换成自己的素材。
 
-**示例需求**：「让字先错落飘入，再扫过一道彩色轮廓。先读逐字飘入和半字炫光，以落版帧接第二段；仅用原生效果，检查入场、交界和收尾。」
+**示例需求**：「先查 `ae-skills-index`。只用 AE 自带功能，让文字从镜头前错落飞回，最后一个字落稳后扫过一道彩色亮边。」
 
 ### 2. 给人类学习者直接浏览
 

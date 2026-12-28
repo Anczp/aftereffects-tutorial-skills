@@ -2,6 +2,12 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.7.1] - 2026-12-28
+
+- Added [ae-skills-index](skills/ae-skills-index/SKILL.md), a standalone entry point for all 151 tutorials. Six visual lookup tables link to the guides and distinguish built-in JSX examples, plug-in requirements and Element 3D / GLB workflows.
+- Added four worked examples of combining techniques, including how to share a path, matte or timing cue between effects. The index works with relative links and requires no specific MCP provider.
+- Updated both READMEs with Adero installation guidance and a sample prompt. The 151 tutorials and their assets are unchanged.
+
 ## [v0.7.0] - 2026-12-28
 
 - Added 30 guides with 229 annotated figures, 30 editable JSX examples and 30 rendered comparison sheets. The library now contains 151 guides, 1,219 images, 79 JSX examples and 147 GLBs.
