@@ -1,14 +1,54 @@
 ---
 name: ae-stylized-cup-op
-description: "【纯AE原生/E3D · 酒鬼女神 OP 风格化杯子 / OP风格化杯子 / 卡通酒杯】 在 After Effects 中制作《酒鬼女神》OP 风格的红白黑高对比 3D 卡通玻璃酒杯效果。使用 Element 3D 原语（管+圆柱）建杯、锥化变形塑形、环形粒子复制、Glass/Paint Red 材质与高对比环境贴图，并叠加原生 CC Threshold RGB 完成硬边风格化。触发词：酒鬼女神、OP风格化杯子、卡通酒杯、E3D玻璃杯、CC Threshold RGB、stylized cup、anime OP cup、cel-shaded glass、Element 3D cup、threshold RGB stylize。"
-tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "ae-native", "element-3d", "粒子", "glass", "玻璃"]
+description: "三只酒杯环转，玻璃高光与红酒切成红白黑硬边（Stylized Cup / CC Threshold RGB）。E3D 用管、圆柱与 Glass；Blender 导出 GLB 酒液和高光分件近似玻璃，两路都在渲染后分色。"
+tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "element-3d", "blender", "glb", "advanced-3d", "glass", "玻璃", "cc-threshold-rgb"]
 ---
 
-# 酒鬼女神 OP 风格化杯子（Element 3D + CC Threshold RGB）
+# 酒鬼女神 OP 风格化杯子：环转与红白黑分色
 
-`[需插件: Video Copilot Element 3D v2.2.3]`（叠加 AE 原生 `CC Threshold RGB` 风格化）
+**A [需 Element 3D]** 从空场景拼杯，适合现场转动反射环境。**B [AE 24.1+ 高级 3D]** 从用户杯模或自建静态件开始，不需 E3D，适合可控的图形化反光。两路都用 AE 自带的 `CC Threshold RGB`。
 
-> **来源教程**：B 站 UP 主 **AE胡老师**《【AE教程】酒鬼女神OP风格化杯子》（`BV1eZCizHEW1`）  
+## A · Element 3D：先定杯型，再调玻璃
+
+1. 用 OK Use 或 Computer Use，只操作选中的合成副本。按控件文字或当前截图定位，Scene Setup 自绘区每步重截，核对选中行、组号和预览；看不清就停，改用已核对的杯阵模板或人工接手。
+2. 如图 02–04，在 25 fps 合成建 35 mm 摄像机、全幅二维纯色，添加 `Video Copilot → Element`。无需 Custom Layers。打开 Scene Setup，在群组 1 建管，另建圆柱压扁封底；侧看无缝，俯看同心。点 OK，确认是一个空杯；回群组 1 开多物体变形、锥化 `-0.3`，再设环形、数量 `3`，检查每只都有底。
+3. 重进场景核对群组 1。分别选中管和底的材质，换 `Glass`，核对高级混合为屏幕；图 05 环境对比度 `81%`。同组再建矮圆柱，缩进内壁、低于杯口，只给它 `Paint_Red`。切回玻璃槽确认未一起变红。点 OK 后应有三份完整红液和亮边（图 06），再转物理环境找高光。
+4. 对照图 07，先在透明输出上查看高光，再在 Element **下方**加 `CC Threshold RGB`，黑底放在效果层之下。建议用 25 帧让环形复制器 Y 从 `0°` 转到演示角度 `84°`，粒子自身 X/Y 从 `36°/30°` 到 `44°/54°`。这组节拍是建议，图中只展示调参状态。
+
+## B · GLB：用有厚度的杯口和反光片表现透明杯
+
+### Blender 重建与快速导入
+
+[完整 GLB](assets/model.glb) 用于整杯复制和环转。独立调液位时，改用 [杯壳与亮条](assets/parts/rim-glints.glb) 和 [红酒液](assets/parts/wine.glb)，不要与整杯叠放。
+
+在 AE 项目面板执行「文件→导入→文件」，右下文件类型选 **所有文件 (*.*)**，点选 GLB。左侧 **格式** 选 **3D 模型**，不选 Trapcode 专用模型；**导入为** 保持 **素材**，点「导入」。拖进合成，核对渲染器为 **高级 3D**、图层为模型层。
+
+![AE 导入 GLB：所有文件、格式为 3D 模型及本例在高级 3D 中的实测](images/glb-import.jpg)
+
+下列比例为建模示例，非原片参数。自建整杯可另存为 `cup.glb`。
+
+**建模提示词**：在 Blender 将微锥杯内外剖面绕竖轴旋转成厚底圆唇杯，高与口径约 `1.895:1.684`。杯壳分半透明、白亮条与黑细带三种材质；深红酒液从杯高 `11%` 到 `58%`，顶面提亮、边缘微翘。共用杯底中心原点，输出静态 GLB 整杯 `cup.glb`、杯壳 `rim-glints.glb` 和酒液 `wine.glb`。
+
+确认杯口朝上，核对高宽比。若分件各自居中，按上面的高度复位，父接杯底 3D 空对象。以酒液底为轴微调高度，检查斜壁不穿帮。亮条随杯转，液面不会自动找平。整杯可直接接第 4 步；透明排序遮住酒液时，改用下方简化杯壳。
+
+### 简化杯壳与环转
+
+1. **新增做法**：在 Blender 中取用户杯模纵剖面，或画上宽下窄、杯底封闭的内外双线剖面，绕竖轴旋转一周。用杯腔截面缩小一圈，截到目标液位并封顶做酒液。复制杯口、底圈与外壁几条窄面作亮边，沿法线略向外推，去掉其余遮住酒液的外壳。酒液和亮边分别导出二进制 glTF，建议名 `wine.glb`、`rim-glints.glb`，不靠改后缀。
+2. 两件应用缩放，统一单位、竖轴、杯底中心原点；保留各自相对高度。酒液深红非金属 PBR，顶面略亮；边条白色、薄片双面或加厚，检查内圈法线。纯色可不用贴图；若用渐变，圆周展开 UV，接缝放背后，嵌入色图。此法没有 Glass 屏幕模式或真实折射。
+3. 两件统一导入缩放，正视和侧视检查液面高度。用柔和环境光照亮红面，保持亮条接近白。建正视摄像机，试倾斜杯底空对象确认两件同转。
+4. 复制两套并重新指定各自杯底父级，三组沿画面平面圆周等距排开，共同父接圆心空对象。建议 0、12、25 帧让圆心绕视线转 `0°、30°、60°`，各杯反向补偿部分滚转并稍变俯仰，始终能看见液面。将整个杯阵作为**不折叠变换的二维预合成**放进主合成，按 Step 6 从三通道 `127.5` 试起；背景独立垫在下方。
+5. 要折射时，在建模端保留完整玻璃壳，匹配相机焦距、画幅、每帧杯位与灯光，用酒液作折射参照渲染透明反光序列，按相同帧率与起帧覆盖酒液并关掉亮边件；若还要扭曲液面，直接用包含酒液的完整折射 RGBA 序列替换对应杯，避免双影。此支为混合合成，仍在合并后分色。
+
+## 两路验收
+
+- **首**：左上、左下、右侧各一杯，杯口环和红液之间留黑缝。**中**：阵列转过一段，杯底与酒液同动，白色条带清楚。**尾**：一左两右，斜看仍能分辨三个杯口，红白黑没有整片灰雾。
+- 液面整片发白：先关阈值看图 06 对应的渲染。A 转开过亮的环境反射，B 缩窄遮住酒液的亮条；再单独检查绿、蓝是否也越过阈值。下图 `04:09` 等是录屏进度，非动画落键时间。
+
+## 原教程详解
+
+以下为 A 的图证与参数；B 只参考色板和 Step 6 的分色目标。
+
+> **来源教程**：B 站 UP 主 **AE胡老师**《【AE教程】酒鬼女神OP风格化杯子》（`BV1eZCizHEW1`）
 > **规格核验**：录屏视频为 `1920×1080`、`30.00 fps`（`290.4 s`）；教程工程合成 `合成 1` 为 **`1920×1080`、`25.00 fps`**（经典 3D 渲染器）。
 
 ![参考对比与实测色板](images/01_overview_style.jpg)
@@ -24,15 +64,11 @@ tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "ae-native"
 | 阈值化前 | `04:09` | `#810309` · `#D4AEB4` · `#96787C` · `#6F4347` · `#010101` | 物理环境调光后高光分布清晰 |
 | **阈值化终态** | **`04:48`** | **`#E00106` · `#FBF7F7` · `#958B8C` · `#504A4A` · `#010101`** | **`CC Threshold RGB` 压平为高饱和 OP 红白黑** |
 
-## 二、无第三方插件原生替代方案
+## 二、选读：二维预演
 
-若目标环境未安装 `Video Copilot Element 3D v2.2.3`，可采用以下纯 AE 原生方案复刻同类 OP 风格化杯子：
+仅试构图时，在 `800×800` 透明预合成画红矩形与白亮条，用 `CC Cylinder` 卷起，复制三层摆成环。可预看阈值，无法检验真实杯口、封底或折射。
 
-1. **伪 3D 杯体（`CC Cylinder`）**：新建 `800×800` 预合成，绘制矩形红酒液层 + 白色半透明反光条，在主合成添加原生 `CC Cylinder`（`matchName`: `CC Cylinder`），通过 `Rotation X/Y/Z` 实现多角度旋转，复制 3 层手动摆成环形构图。
-2. **真 3D 拉伸替代（Cinema 4D / 高级 3D 渲染器）**：将合成渲染器切换为 Cinema 4D 或 Advanced 3D，用钢笔工具绘制杯体半截面或圆环形状并开启「几何选项 → 拉伸深度」，分别设置红色酒液与亮白描边高光。
-3. **风格化统一收口**：在调整图层叠加原生 `CC Threshold RGB`（`R/G/B Threshold = 127.5`）或 `色调分离 (Posterize)`（级别 `2–3`）+ `着色 (Tint)`（暗部 `#010101` / 亮部 `#E00106` 或 `#FBF7F7`）。
-
-## 三、分步制作流程（像素核验终值）
+## 三、原片分步制作流程
 
 ### Step 1：新建合成、摄像机与挂载 Element 3D
 
@@ -52,7 +88,7 @@ tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "ae-native"
    - 分段（Segments）：提升至 **`109`**（顶点数由 `6976` 升至 **`27,032`**，面数 **`13,516`**）
    - 倒角（Bevel）：**`0.02`**，倒角分段数：**`3`**
 2. **杯底（`圆柱` / Cylinder）**：
-   - 半径：**`1.00`**（通过缩放与 Y 轴压扁贴合杯底）
+   - 图 03 右侧面板显示高度 `1.00`、半径 **`0.50`**，下方图注把高度写成半径。缩放至盖住内孔，沿 Y 压扁贴合杯底。
    - 高度分段：**`1`**，倒角：**`0.02`**，倒角分段数：**`3`**
    - 终态模型规格：顶点数 **`2,108`** / 面数 **`992`**
 3. **组合总面数**：**`29,140` 顶点 / `14,508` 面**。
@@ -88,7 +124,7 @@ tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "ae-native"
 重新进入 E3D `Scene Setup`：
 
 1. **杯体材质**：从 `Materials → Physical` 选择 **`Glass`** 分别赋予杯壁（管）与杯底（圆柱）。
-2. **混合模式**：选中 `Glass` 材质属性，将混合模式改为 **`屏幕`（Screen）**，取消勾选「强制不透明」，`Alpha 阈值` 保持 **`1.0%`**。
+2. **混合模式**：选中 `Glass` 材质属性，在**高级设置**中将混合模式改为 **`屏幕`（Screen）**。图 05 面板的强制不透明显示为百分比，`Alpha 阈值` 显示 `0.00`，与图下注释不符；不要照注释寻找复选框或强设 `1%`。以杯内红色可见、杯缘有亮带为准。
 3. **环境贴图锐化**：打开 `环境贴图` 纹理编辑弹窗（`Basic_2K_03.jpg`，`2048×1024`）：
    - `伽玛`：**`2.20`**
    - `对比度`：从 `0.0%` 拉高至 **`81.0%`**（让玻璃反光切成明快色块，大幅提升后续阈值化锐利度）
@@ -109,7 +145,7 @@ tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "ae-native"
 
 ![CC Threshold RGB 前后对比与终态](images/07_threshold_rgb_final.jpg)
 
-1. 选中 `白色纯色 1`，添加 AE 原生效果：**`效果 → 风格化 → CC Threshold RGB`**（`matchName`: `CC Threshold RGB`）。
+1. 选中 `白色纯色 1`，添加 AE 原生效果：**`效果 → 风格化 → CC Threshold RGB`**。
 2. 保持默认硬边阈值参数：
    - `Red Threshold`：**`127.5`**
    - `Green Threshold`：**`127.5`**
@@ -125,63 +161,6 @@ tags: ["after-effects", "ae-vfx", "酒鬼女神 OP 风格化杯子", "ae-native"
 | 工程帧率 | 易与录屏 `30 fps` 混淆 | **`25.00 fps`**（录屏为 `30.00 fps`） |
 | 管（Tube）半径 / 内半径 | `内半径 0.60` | **`半径 0.60`、`内半径 89.0%`** |
 | 管（Tube）分段 | 未读全 | **`109`**（`27,032` 顶点 / `13,516` 面） |
-| 锥化（Taper）数量 | `刁 · 3` | **`-0.3`**（ASCII 点阵核验） |
+| 锥化（Taper）数量 | 负号不清 | **`-0.3`**（图 04） |
 | 环境贴图对比度 | `0.0%` | **`81.0%`**（`Basic_2K_03.jpg`） |
 | 物理环境曝光 / 伽玛 | `1.00 / 1.00` | **`1.26 / 1.20`**（旋转 `X+13° / Y+95°`） |
-
-## 五、供应商中立 AE MCP 执行规范
-
-自动化构建本效果时，必须遵守以下规范（优先使用 `matchName`，避免硬编码中英文 UI 显示名）：
-
-1. **合成与图层创建**
-   - 目标合成：`1920×1080`，`pixelAspect = 1.0`，`frameRate = 25.0`，名称 `合成 1`。
-   - 摄像机：`comp.layers.addCamera("摄像机 1", [960, 540])`，焦距预设 `35mm`。
-   - 承载层：`comp.layers.addSolid([1, 1, 1], "白色纯色 1", 1920, 1080, 1.0)`。
-2. **效果挂载（`matchName` 优先）**
-   - Element 3D：`VIDEOCOPILOT 3DArray`（添加前先通过可用效果列表检索确认；若不存在则自动回退到本文第二节的原生 `CC Cylinder` 方案）。
-   - 风格化：`CC Threshold RGB`（AE 原生自带，`matchName` 稳定为 `"CC Threshold RGB"`）。
-3. **参考 ExtendScript 片段（安全构建框架与原生阈值效果）**
-
-```javascript
-(function () {
-    app.beginUndoGroup("ae-stylized-cup-op");
-    var comp = app.project.items.addComp("合成 1", 1920, 1080, 1.0, 15.0, 25.0);
-    comp.openInViewer();
-
-    var solid = comp.layers.addSolid([1, 1, 1], "白色纯色 1", 1920, 1080, 1.0, 15.0);
-    var cam = comp.layers.addCamera("摄像机 1", [960, 540]);
-
-    var fx = solid.property("ADBE Effect Parade");
-    var hasE3D = false;
-    for (var i = 0; i < app.effects.length; i++) {
-        if (app.effects[i].matchName === "VIDEOCOPILOT 3DArray") {
-            hasE3D = true;
-            break;
-        }
-    }
-    if (hasE3D) {
-        fx.addProperty("VIDEOCOPILOT 3DArray");
-    } else {
-        // 无 E3D 时回退为原生 CC Cylinder，避免脚本报错
-        var cyl = fx.addProperty("CC Cylinder");
-        if (cyl) {
-            cyl.property(1).setValue(180);
-        }
-    }
-
-    var thr = fx.addProperty("CC Threshold RGB");
-    if (thr) {
-        thr.property(1).setValue(127.5); // Red Threshold
-        thr.property(2).setValue(127.5); // Green Threshold
-        thr.property(3).setValue(127.5); // Blue Threshold
-        thr.property(7).setValue(0.0);   // Blend Original
-    }
-    app.endUndoGroup();
-})();
-```
-
-4. **私有 UI 操作三级退化链**  
-   由于 Element 3D 的 `Scene Setup`（原语添加、材质拖拽、环境贴图对比度编辑）属于插件私有 OpenGL 弹窗，ExtendScript/MCP 无法直接读写内部场景树，执行时严格按以下顺序退化：
-   1. **`ok-use`**：优先使用 `ok-use` 按图像/控件定位完成 `Scene Setup` 弹窗内的原语创建、材质分配与环境贴图对比度调整。
-   2. **`computer use`**：若 `ok-use` 不可用或无法识别 E3D 内部控件，退化为 `computer use` 基于截图坐标完成点击、输入与拖拽。
-   3. **`模板/人工清单`**：若两类 GUI 自动化均受阻，输出可复用的 `.aep` 预设模板或逐项人工操作清单，由用户完成 `Scene Setup` 内的 `管 (0.60 / 89% / 109)` + `圆柱` + `Glass (屏幕)` + `Paint Red` + `Basic_2K_03.jpg (对比度 81%)` 五步配置，随后由 MCP 继续自动写回 AE 效果控件中的锥化、环形复制、物理环境与 `CC Threshold RGB` 参数。

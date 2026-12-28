@@ -1,7 +1,7 @@
 ---
 name: ae-glowing-xmas-tree-particles
-description: "螺旋金丝圣诞树 | Trapcode Particular · Glowing Christmas Tree。3D 父子灯光收尖，条纹、金斑与雪花分层，Optical Flares 可选。"
-tags: ["after-effects", "trapcode-particular", "streaklet", "sprite", "light-emitter", "金丝圣诞树", "雪花"]
+description: "螺旋金丝圣诞树｜Trapcode Particular 跟随偏轴点光绕锥上升，零速金丝留轨，金斑与雪花向外飘，顶星可用 Optical Flares。"
+tags: ["after-effects", "trapcode-particular", "P粒子", "streaklet", "sprite", "light-emitter", "金丝圣诞树", "雪花"]
 ---
 
 # AE 绚丽圣诞树粒子
@@ -15,6 +15,13 @@ tags: ["after-effects", "trapcode-particular", "streaklet", "sprite", "light-emi
 - 每个 Particular 都跟同一盏灯。发射器选 Light(s) 时按当前 Light Naming 核对前缀；也可用 Point 的三维位置读取灯光世界坐标。主体速度与继承运动归零，光点略漂移。登顶前一帧维持发射量，到顶归零；生命要覆盖所需的展示窗口。雪花在预合成内提取后才给纹理槽采样。
 - [可选 JSX 示例](scripts/build.jsx) 在已打开工程中新建 960×540 / 25 fps / 5 秒示例，自绘黑底雪花并提取。调 `radius`、`turns`、`rise`（默认 193 px、3 圈、4 秒）。五个独立 Particular 点发射器读 `Emitter.toWorld`：三束偏移细粒子替代 Streaklet 菜单，两个实例做大小金斑。雪花实例按出生时间采样灯光投影，顶端持续跟踪并用原生 Glow 增亮，不调用 Sprite 或光晕预设面板。下文给出原教程的不同做法。
 - 示例验收：**0.8 s** 底圈分出细金丝；**2.4 s** 腰部收窄，雪花离开轨迹；**4.6 s** 星芒停在树尖，底圈仍在。若只见中心亮团，先查灯光父级、局部偏移、位置表达式和继承速度；若雪花有黑框，单看提取合成的 Alpha。
+
+## P 粒子 · 一盏偏轴灯画连续金线，雪花离轨，星芒跟灯
+
+- **先看线形**：这里靠父级升高、缩放和旋转连续绕锥，无需 Form。要往返分枝和涟漪地面，选 `ae-particle-xmas-tree`。原片用 Light(s) 取灯位，条纹留轨；雪花仍从灯旁出生，透明预合成只给 Sprite 外观。随机循环让动画纹理错相播放，对静帧无换帧效果。
+- **按镜头调三项**：底圈半径由灯的局部偏移定，末圈半径随父级缩放收小；圈距约为升高量除以圈数。最后调每秒粒子数，圈数增加或升顶更快时看最快的底圈补密度，别靠放大粒径填缝。换帧率保持上升秒数，把停发前键放在登顶前一帧。
+- **对照**：示例只留 `Filament`，关辉光，临时把灯的局部 X 从 `193` 改到 `0` 再恢复。应由螺旋变竖线再展开；若一直是直线，查父级和 `tc Particular-0581` 表达式是否误取局部 Position。若线被甩散，回读 `-0011` 速率与 `-0013` 继承均为 0。
+- **迁移到环柱光轨**：保持父级缩放不变，把轴心移到柱心。满幅 2D 粒子层的 Point 取灯的 `toWorld([0,0,0])`；2D 星芒取当前 `toComp`，飘片则取出生时 `toComp([0,0,0],inPoint)` 再叠位移。后者锁在屏幕空间；绕拍需保留三维出生点并逐帧投影。
 
 源教程：**AE胡老师**《【AE教程】AE制作绚丽圣诞树粒子》（`BV17fUjzmEuG`）。本技能基于逐帧中文 OCR 与局部像素采样核验编写，严格区分视频录屏帧率与 AE 工程合成帧率。
 
@@ -97,12 +104,12 @@ tags: ["after-effects", "trapcode-particular", "streaklet", "sprite", "light-emi
    - **黑场（Black Point）**：**`112`**
    - **白场（White Point）**：**`255`**
    - 用于快速抠出干净的白色雪花轮廓。
-2. **关键避坑**：将提取效果和素材一起预合成，确认透明背景后把新预合成拖回 `合成 1` 并将图层隐藏（小眼睛关闭），同时**务必关闭该层的「持续栅格化 / 小太阳」开关**，否则 Particular 读取纹理层时可能渲染异常或空白。
+2. **纹理源**：预合成时选「将所有属性移动到新合成中」，确认提取在内部，雪花外 Alpha 为 0。主合成中保留一份该预合成层供采样，关闭可见性与塌陷变换。
 3. 复制一层光斑粒子层作为雪花粒子层：
    - **Particles/sec**：**`20`**，**Emitter Size Z**：**`376`**。
    - **Velocity**：**`20.0`**，**Velocity Random**：**`20.0%`**，**Velocity Distribution**：**`0.5`**。
    - **Particle Type**：**`Sprite Colorize`（精灵着色）**。
-   - **Texture Layer**：选择已抠像的雪花素材层；**Time Sampling**：`Random - Loop`（随机-循环播放），**Random Seed**：**`1`**。
+   - **Texture Layer**：选择隐藏的雪花提取预合成层；**Time Sampling**：`Random - Loop`（随机-循环播放），**Random Seed**：**`1`**。
    - **Rotation Random（旋转随机）**：**`100.0`**，分散初始朝向。若要持续自转，再加 Z 轴转速，例如 `20°/s`。
    - 保持 `Size Random: 19.0%`、`Opacity Random: 99.0%`。
 
@@ -134,12 +141,13 @@ tags: ["after-effects", "trapcode-particular", "streaklet", "sprite", "light-emi
 
 ## 自动化边界
 
-先检查能否添加 `tc Particular`，核对 `-0581` 三维位置、`-0146` 每秒数量、`-0013` 继承运动、`-0314` 条纹数量、`-0315` 条纹大小与 `-0066` 纹理源。条纹和精灵的类型菜单在不同代际有变化，不能根据旧版序号硬写。分组撤销，按上方三个时刻检查。仅在指定光晕预设等私有交互确有必要时，可选 ok-use → computer use（截图定位并回读）→ 模板或人工。
+- 换版用 `matchName`、分组语义和值类型确认。原片路线检查 `tc Particular-0314/-0315` 条纹数量与大小、精灵 `-0066` 图层及 `-0067` 时间取样；`-0115` 是图层发射器，此处不用。光源命名 `-0530` 为自定义控件，不按普通字符串写入；类型菜单按当前选项核对。
+- 示例五层均沿用默认 Point。中心丝在 0 秒应为 `[673,425,0]`，4 秒接近 `[484,86,0]`，`-0146` 在 3.96 秒至 4 秒降至 0。另有 25 张雪花和 `Beacon`，均为可见的二维实例，未写精灵取样菜单。分组撤销，按上方三个时刻检查。
 
-## 验收核查清单
+## 原教程路线验收核查清单
 
 - [ ] 合成参数为 `1920×1080`、**`25.00 fps`**、时长 `0:00:15:00`。
 - [ ] `发射器` 灯光相对 `空 1` 具备 X 轴半径偏移，且 `空 1` 具备 Y 上移 + 缩放收尖 + Y 轴旋转关键帧。
 - [ ] L1 主体条纹层的速度、从运动得速度与发射器 Z 大小均为 `0`，生命 `6 s`。
 - [ ] L4 雪花素材已应用 `ADBE Extract`（`112 / 255`），并在主合成中隐藏且**关闭小太阳（持续栅格化）开关**。
-- [ ] 若选用 Optical Flares，L5 光晕图层混合模式为 `Add`（相加），`Positioning Mode` 为 `Track Lights`，全程紧跟圣诞树顶点。
+- [ ] 若选用 Optical Flares，L5 光晕图层混合模式为 `Add`（相加），`Positioning Mode` 为 `Track Lights`，随灯上升，登顶后停在树尖。

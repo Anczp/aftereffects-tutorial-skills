@@ -12,8 +12,10 @@
         function set(f,k,v){
             var id=f.matchName+'-'+k,p=f.property(id);
             if(!p || p.propertyValueType===PropertyValueType.CUSTOM_VALUE) throw Error('Data: unsupported '+id);
+            // Layer emitters can insert a helper, shifting the source index during setValue.
+            var source=p.propertyValueType===PropertyValueType.LAYER_INDEX && v>0 ? f.propertyGroup(2).containingComp.layer(v) : null;
             p.setValue(v);
-            if(p.propertyValueType===PropertyValueType.LAYER_INDEX && p.value!==v) throw Error('Data: bad sampling layer '+id);
+            if(source && p.value!==source.index) throw Error('Data: bad sampling layer '+id);
             return p;
         }
         function hidden(c,s){var l=c.layers.add(s);l.enabled=false;l.collapseTransformation=false;return l;}

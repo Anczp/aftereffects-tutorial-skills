@@ -1,16 +1,49 @@
 ---
 name: ae-chromatic-heart-effect
-description: "【E3D · 制作崩坏炫彩心脏 / 全息玻璃心脏 / 3D 心脏特效】 在 Adobe After Effects 中制作崩坏炫彩 3D 玻璃心脏效果（反射贴图黑白化预处理、Element 3D 导入 heart.obj 折射玻璃材质与自定义环境贴图、35mm 摄像机、SSAO 环境光吸收、Holographic Foil 全息虹彩条纹、Deform 锥化心跳挤压形变、Group 2 环形金属线条）。触发词：崩坏炫彩心脏、炫彩心脏、全息玻璃心脏、3D 心脏特效、折射心脏、Holographic Foil、Element 3D 心脏、chromatic heart、iridescent heart、glitched rainbow heart、3D glass heart AE。"
-tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "玻璃", "3d"]
+description: "切面玻璃心脏、虹彩心跳与放射金属细线（Chromatic Heart）。E3D 用 Glass、锥化和 Holographic Foil；Blender 导出 GLB 分件配高光通道近似，真实折射需另渲。"
+tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "blender", "glb", "advanced-3d", "holographic-foil", "玻璃", "3d"]
 ---
 
-# AE 制作崩坏炫彩心脏
+# 崩坏炫彩心脏：切面、脉动与金属射线
 
+有低模心脏 OBJ、紫蓝反光图和 Element 3D，选 A；还原图 06 的彩纹另需 Holographic Foil。选 B 可免这两款插件，用 GLB 保留立体轮廓和射线，另做虹彩。两路都先看图 08：上端带血管，周围是直线。
 
-> 来源教程：B站 **AE胡老师**《【AE教程】AE制作崩坏炫彩心脏》（`BV1YXCRzqEzK`）
-`[需插件: Element 3D v2.2.3, Holographic Foil]`
+## A · Element 3D 玻璃心脏与环形分布的细圆柱
 
-> **说明**：本效果以 **Video Copilot Element 3D**（简称 E3D）为核心三维渲染容器，并叠加风格化插件 **Holographic Foil** 产生高频虹彩条纹。若环境未安装对应第三方插件，请直接参考文末「无第三方插件原生替代方案」。
+1. 仅在选中的工程副本用 Computer Use 或 OK Use。按控件语义或当前截图重定位，Scene Setup 自绘区每次切对象、组号或材质后截图比对；看不清选中项就停止，用确认过的模板或交人工处理。
+2. 按图 03 将反光图大部去色、柔化提亮，保留局部紫蓝。把该预合成放入主合成并隐藏；黑纯色加「效果 → Video Copilot → Element」，在 Custom Layers → Custom Texture Maps 的第 1 槽绑定预合成。再进 Scene Setup 导入 `heart.obj` 至组 1。[Element 2.2 模型入口](https://video-copilot.gitbook.io/element2/importing-3d-objects-into-element/supported-3d-formats)常规接 OBJ/C4D，GLB 走 [AE 原生导入](https://helpx.adobe.com/after-effects/desktop/import-files/import-and-add-3d-models/import-3d-model.html)。选心脏材质槽赋 Physical → Glass，环境贴图选自定义图 1。确认图 04 的血管轮廓与明暗切面，点 OK，主画面应只见心脏，无满幅贴图。
+3. 用 35 mm 相机定构图，按图 05 转环境光、开 SSAO。Element 后接 Holographic Foil，Screen、强度 134%、频率 21.40（图 06）。组 1 打开 Deform → Taper，对称、曲线 0.1（图 07 标注）；建议第 0、4、12 帧给数量 0、−0.4、0，回落稍慢。组内变形不需要动画引擎。
+4. 再进 Scene Setup 创建圆柱，沿长轴拉成细针，独立放组 2，选针材质赋 Chrome；核对心脏仍为组 1 Glass。点 OK 后先看单根线宽，再按图 08 给组 2 环形复制 16 根，沿表面、大小随机 75%、旋转随机 112°，看射线能否从心脏四周伸出。
+
+## B · GLB 拆出心脏和前后射线，单做虹彩（新增迁移）
+
+### Blender 重建与快速导入
+
+[完整 GLB](assets/model.glb) 用于预览整体造型。做心跳时改用 [心室与血管](assets/parts/heart.glb)、[前景银针](assets/parts/near.glb)、[后景银针](assets/parts/far.glb)，只挤压心室，不叠加整件。静态切面用材质近似反光，真实折射与虹彩需另做。
+
+在 AE 项目面板走「文件 → 导入 → 文件」，右下文件类型选 **所有文件 (*.*)**，再点选 GLB。左侧 **格式** 选 **3D 模型**，不选 Trapcode 专用模型；**导入为** 保持 **素材**，点「导入」。拖进合成，核对渲染器为 **高级 3D**，每个文件对应一个模型层。
+
+![AE 导入 GLB：所有文件、格式为 3D 模型及本例在高级 3D 中的实测](images/glb-import.jpg)
+
+使用分件可直接从第 3 步合成。下方文件名仅供自建时另存。
+
+**建模提示词**：用 Blender 从偏右的心尖放样至宽厚心室，错开截面、交错三角化、平面着色，顶部扫掠拱形血管与细支管。用冰蓝、紫粉、白色低粗糙度 PBR 分面，导出 `heart-facets.glb`。周围错落放射 16 根细银针，前 6 根、后 10 根分别导出 `spokes-near.glb`、`spokes-far.glb`，三份静态 GLB 共用心室中心原点。
+
+### 自备心脏的建模与合成
+
+1. 在 Blender 导入用户的心脏 OBJ，保留平面着色的三角切面，修朝外法线、封闭薄壁，原点放在心室中心。展开 UV，把图 03 处理后的静帧用作烘焙反光的光源或色彩参考，做低粗糙度蓝紫 PBR，保留深色面与小片白高光。导出带贴图的 `heart-facets.glb`。这是反光近似，未移植 Glass 或动态环境。
+2. 在同一场景画一圈辅助点，放 16 根细长圆柱向外伸出，倾角、长短交错，赋银灰金属 PBR。以心脏中心为共同枢轴，按固定镜头下的前后关系导出 `spokes-near.glb`、`spokes-far.glb`。尽量让前束避开心脏中央。均为建议文件名。
+3. AE 24.1+ 使用独立的 1920×1080、25 fps 高级 3D 合成。核对单位、上轴和相对比例，勿分别自动铺满。让血管朝上，若各件自动居中，将射线根部校回心室周围，在 35 mm 相机下加环境光。三件挂同一构图空对象，心脏另经子级 3D 空对象控制；建议第 0、4、12 帧子级宽高从 100/100% 到 106/94% 再恢复，复制键组做循环。整体挤压只近似局部锥化。
+4. 复制合成分别只显示前束、心脏、后束，保留相同镜头、灯、时间与父级动画。在主合成按此前后次序叠透明预合成，均关闭折叠变换。复制心脏通道，曲线压暗低亮度，色光 Colorama 将亮度重复映射到彩虹，以上层滤色叠回并用心脏 Alpha 限域；有 Foil 可在心脏预合成上用原片步骤 4。射线保持银白。
+5. 大幅绕拍会破坏固定分层。需要真实折射或局部心跳时，在三维软件按相同机位、背景、分辨率及帧率做玻璃和局部形变，后束参与折射，输出心脏区域的 RGBA 序列和遮罩，替换近似心脏通道；跨越表面的针按逐帧遮挡分出前后。此为混合渲染，GLB 仍可用作对位参考。
+
+## 两路验收
+
+以建议的 12 帧脉冲检查：首帧能辨血管及明暗切面；第 4 帧心室压缩、虹彩附着，射线不随心跳变粗；第 12 帧轮廓复位，亮线长短错落。若出现一圈金属管，A 检查 Ring 只作复制形状，B 改回径向细柱。若整颗泛白，先关彩层恢复暗面，再降低滤色强度。图中 `t=` 是录屏进度。
+
+## 原教程详解
+
+来源：B 站 AE胡老师《【AE教程】AE制作崩坏炫彩心脏》（`BV1YXCRzqEzK`）。下文为 A 的录屏和配图标注，B 参考步骤 1、4 与成片色板。
 
 ![总览与最终成片预览](images/01_overview.jpg)
 
@@ -25,7 +58,7 @@ tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "玻
 | 合成时长 | `00:00:30:00` | 合成 1 与贴图合成均为 30 秒 |
 | 反射贴图合成 | `700 × 1050`，`25.00 fps` | 由原始紫蓝炫彩贴图单独建合成预处理 |
 | 摄像机 | `35 mm` 预设 | 固定观察角度后再调节环境旋转 |
-| 主体模型（Group 1） | 卡通心脏 OBJ（顶点 `9027` / 面数 `3009`） | 自备 `heart.obj` 或低多边形心脏模型 |
+| 主体模型（Group 1） | 低多边形解剖心脏 OBJ（顶点 `9027` / 面数 `3009`） | 自备 `heart.obj` 或低多边形心脏模型 |
 | 环绕线条（Group 2） | E3D 内置圆柱 `Cylinder`（顶点 `1020` / 面数 `480`） | 粒子复制 `16` 个形成错落金属环绕线 |
 
 ### 像素采样主色板
@@ -118,7 +151,7 @@ tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "玻
 
 ![Group 1 锥化变形打造心跳挤压感](images/07_taper_deform.jpg)
 
-展开 `Group 1 → Particle Look → Deform`：
+展开 `Group 1` 下的 `Deform`，按图 07 旁注设起点：
 
 - 勾选 **Enable（启用）**
 - 展开 **Taper（锥化）**，勾选 **Enable（启用）**
@@ -132,7 +165,7 @@ tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "玻
 ![Group 2 环形金属线条与最终成片](images/08_group2_rings.jpg)
 
 1. 重新进入 E3D 的 `Scene Setup`，在顶部「创建」中新增内置几何体 **圆柱（Cylinder）**（顶点 `1020` / 面数 `480`），拖入 **`Group 2`**。
-2. 给圆柱赋予 `Materials → Physical → Chrome`（金属铬）材质；可在材质面板中略微提亮漫射颜色，让金属高光更有层次。
+2. 将圆柱拉细拉长至线状，给圆柱赋予 `Materials → Physical → Chrome`（金属铬）材质；可在材质面板中略微提亮漫射颜色，让金属高光更有层次。
 3. 返回 AE 面板，展开 **`Group 2 → Particle Replicator`**：
    - **Particle Count（粒子量）**：`16`
    - **Replicator Shape（复制形状）**：`Ring`（环形）
@@ -140,7 +173,7 @@ tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "玻
    - **Position Z**：`0.0`
    - **Shape Scale（形状缩放）**：`2.60`
    - **Particle Order**：`Random`（随机）
-   - **Random Seed**：`5000`
+   - **Random Seed**：建议先固定为 `5000`，便于复查分布。
 4. 展开 **`Group 2 → Particle Look`**：
    - **Particle Size**：`10.00`
    - **Size Random（粒子大小随机）**：`75.0%`（形成粗细错落）
@@ -150,57 +183,7 @@ tags: ["after-effects", "ae-vfx", "制作崩坏炫彩心脏", "element-3d", "玻
 
 ---
 
-## 无第三方插件原生替代方案
-
-若当前环境未安装 **Element 3D** 或 **Holographic Foil**，可按以下纯 AE 原生方案近似复刻：
-
-1. **替代 Holographic Foil（炫彩虹彩层）**：
-   - 复制一层心脏渲染图层，混合模式改为 **`Screen`（滤色）**。
-   - 添加原生 **色光（`ADBE Colorama`）**，输出循环选彩虹预设，调节相位偏移（Phase Shift）模拟高频色带。
-   - 或添加原生 **查找边缘（`ADBE Find Edges`）** 并反相，叠加 **四色渐变（`ADBE 4ColorGradient`）**（`#8084DA`、`#7CB6D7`、`#A256DF`、`#CB89E0`）提取炫彩轮廓高光。
-2. **替代 Element 3D（心脏与环绕线）**：
-   - **心脏主体**：在 AE 高版本（2024+）启用 Advanced 3D 渲染器直接导入 `.obj` / `.glb` 模型并赋予玻璃质感材质与环境光；旧版本可用预处理的心脏透明底 PNG/视频配合 **CC Glass** / **Displacement Map** 制造伪折射起伏。
-   - **环绕金属线条**：使用原生 **形状图层（Shape Layer）** 绘制描边圆环或短弧线，启用 3D 图层并围绕心脏旋转 `X +60°`，添加 **修剪路径（Trim Paths）** 与 **渐变填充/CC Light Sweep** 模拟金属扫光。
-   - **心跳挤压形变**：对心脏图层添加原生 **凹凸（`ADBE Bulge`）** 或 **液化/网格变形（`ADBE Mesh Warp`）** 关键帧替代 Taper 锥化。
-
----
-
-## 供应商中立 AE MCP 执行规范
-
-使用任何支持 ExtendScript / Scripting 的 AE MCP 后端自动化构建本工程时，优先使用官方 `matchName` 而非本地化显示名称，避免中英文 AE 版本差异报错：
-
-### 核心原生效果 `matchName` 对照表
-
-| 步骤 / 用途 | 中文显示名 | 推荐 `matchName` | 关键属性设置 |
-| --- | --- | --- | --- |
-| 贴图黑白化 | 色调 | `ADBE Tint` | Amount to Tint = `100` |
-| 贴图柔化 | 快速方框模糊 | `ADBE Box Blur2` | Blur Radius = `28`, Iterations = `3` |
-| 贴图提亮 | 曲线 | `ADBE CurvesCustom` | RGB 提亮拉升白色高光 |
-| 原生替代虹彩 | 色光 | `ADBE Colorama` | Output Cycle = 彩虹色阶 |
-| 原生替代轮廓 | 查找边缘 | `ADBE Find Edges` | Invert 勾选配合滤色 |
-| 原生替代四色 | 四色渐变 | `ADBE 4ColorGradient` | `#8084DA` / `#7CB6D7` / `#A256DF` / `#CB89E0` |
-| 原生替代挤压 | 凹凸 | `ADBE Bulge` | Bulge Height 关键帧驱动呼吸感 |
-
-### 自动化执行与三级 UI 退化链
-
-Element 3D 的 `Scene Setup`（导入 `heart.obj`、切换 `Glass`/`Chrome` 材质、编辑环境贴图 Gamma）属于插件内部模态弹窗，标准 ExtendScript 无法直接写入其内部节点状态。执行时请遵循三级退化链：
-
-1. **第一级：`ok-use`（无头/语义脚本优先）**
-   - 自动创建 `700 × 1050`（`25 fps`）贴图合成、调整图层、羽化蒙版及 `ADBE Tint` / `ADBE Box Blur2` / `ADBE CurvesCustom` 效果与参数。
-   - 自动创建主合成 `1920 × 1080`（`25 fps`、`30 s`）、`35 mm` 摄像机、黑色纯色层。
-   - 检测已安装的插件 `matchName`（通过 `app.effects` 枚举），自动挂载 E3D 与 `Holographic Foil` 并写入外层可脚本化属性（`Exposure`、`Gamma`、`SSAO`、`Color Frequency`、`Taper`、`Group 2` 环形粒子参数）。
-2. **第二级：`computer use`（桌面 UI 自动化兜底）**
-   - 若需操作 E3D 内部 `Scene Setup` 模态窗口（导入 OBJ 模型、赋予 `Glass` / `Chrome`、设置环境贴图 Gamma），在确认用户已打开工程且屏幕就绪后，通过桌面 UI 自动化逐步点击完成。
-3. **第三级：`模板/人工清单`（零风险交付）**
-   - 若无桌面控制权限或插件缺失，则先落盘已完成原生预处理和外层效果挂载的 `.aep` 工程（或 ExtendScript 构造脚本），并向用户输出简洁的 4 步人工操作清单：
-     1. 在 E3D `Scene Setup` 中导入 `heart.obj` → Group 1 → 赋予 `Physical / Glass` 材质。
-     2. 环境贴图选择「自定义图 1」→ 调高 Gamma 至高光呈零碎斑块。
-     3. 创建内置圆柱 → Group 2 → 赋予 `Physical / Chrome` 材质并微提亮漫射色。
-     4. 确认渲染结果后微调 `Holographic Foil` 的 `Color Angle` 与 Group 2 的 `Shape Scale`。
-
----
-
-## 常见问题排查
+## 常见问题排查（原片路线）
 
 - **心脏表面反光过花、变成一团糊彩**：检查步骤 1 的贴图合成是否已转为黑白为主，以及 E3D 环境贴图弹窗中的 Gamma 是否足够高。
 - **添加 Holographic Foil 后画面过暗或条纹太稀疏**：确认 `Blend Mode` 为 `Screen`、`Intensity` 在 `134.0%` 左右，并将 `Color Frequency` 从默认 `1.50` 拉高至 `21.40`。

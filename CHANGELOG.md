@@ -2,6 +2,13 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.6.0] - 2026-12-28
+
+- Revised 67 of 121 Skills: 49 Element 3D / Blender-to-GLB workflows and 26 Trapcode Particular guides, including eight shared workflows. Kept the original tutorial figures.
+- Added 147 original static GLBs (49 assembled models and 98 parts), 49 redacted import guides and eight particle comparisons. Total images: 960. Kept mesh assets separate from editable AE particle controls.
+- Imported and rendered every model in AE 24.6.2. Re-ran 17 particle examples (46 instances) and compared eight additional setups with 11 Particular layers enabled and disabled. Fixed layer-index validation in the digital dissolve example.
+- Documented the limits of static models, private controls and multi-system creation. No source videos, proprietary plug-ins, original project files or third-party models are included.
+
 ## [v0.5.0] - 2026-12-28
 
 - Added 10 tutorials with 72 annotated figures. The collection now contains 121 Skills, 903 images (854 tutorial figures and 49 three-frame comparison sheets) and 5 extended parameter sheets.
