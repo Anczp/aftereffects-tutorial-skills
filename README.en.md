@@ -7,8 +7,8 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-121%20(Growing)-success.svg)](#included-skills)
-[![Reference Images](https://img.shields.io/badge/Reference%20Images-960-orange.svg)](#included-skills)
+[![Skills Count](https://img.shields.io/badge/Skills-151%20(Growing)-success.svg)](#included-skills)
+[![Reference Images](https://img.shields.io/badge/Reference%20Images-1219-orange.svg)](#included-skills)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
 </div>
@@ -17,7 +17,9 @@
 
 > **Shared with the original creator’s permission.** [AE胡老师](https://space.bilibili.com/360442264) authorized the non-commercial publication of AI-readable Skills derived from selected tutorials on GitHub. This does not grant rights to redistribute the videos, use them commercially or sublicense third-party assets.
 
-**v0.6.0** · 121 Skills · 960 images · 147 GLBs · 49 JSX examples · 5 extended parameter sheets
+**[v0.7.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.7.0)** · **151 Skills** · 1,219 images · 147 GLBs · [79 JSX examples](SCRIPTED.md) · 5 extended parameter sheets
+
+[The 30 new guides](#batch-6) include editable examples that need neither Element 3D nor private plug-in panels. Try [sand type](skills/ae-sand-type-dissolve/SKILL.md), [a radial card flip](skills/ae-form-card-turn/SKILL.md) or [type lifting off a page](skills/ae-flying-page-type/SKILL.md).
 
 ## Choosing a 3D or particle workflow
 
@@ -29,9 +31,9 @@
 
 ## Examples that run without mouse input
 
-**49 Skills include an optional `scripts/build.jsx`, a quick start and a three-frame comparison.** Of these, 24 use built-in AE features and [25 use directly scriptable plug-in controls](SCRIPTED.md). Try each in a test project. The individual guide explains where the example differs from the original tutorial.
+**79 Skills include an optional `scripts/build.jsx`, a quick start and a three-frame comparison.** Of these, 36 use built-in AE features and [43 use scriptable plug-in controls](SCRIPTED.md). Try each in a test project. The individual guide explains where the example differs from the original tutorial.
 
-### Built-in AE features only (24)
+### Built-in AE features only (selected examples from 36)
 
 - **Fire and light**: [cel fire](skills/ae-anime-fire/SKILL.md), [ember reveal](skills/ae-cartoon-fire-transition/SKILL.md), [impact flash](skills/ae-bw-impact-flash/SKILL.md), [radio waves](skills/ae-radio-wave-expand/SKILL.md), [prismatic rays](skills/ae-prismatic-rays/SKILL.md).
 - **Type**: [drift](skills/ae-per-character-drift/SKILL.md), [morph](skills/ae-silhouette-type-morph/SKILL.md), [flip](skills/ae-text-flip-anim/SKILL.md), [echo](skills/ae-text-trail/SKILL.md), [ink sweep](skills/ae-ink-displace-type/SKILL.md), [split glare](skills/ae-split-glare-title/SKILL.md).
@@ -41,6 +43,8 @@
 ![Native ember reveal at three points in time](skills/ae-cartoon-fire-transition/images/native-preview.jpg)
 
 ## Highlights
+
+- **v0.7.0 (2026-12-28)**: 30 new guides, 229 annotated tutorial images and 30 three-frame previews. All 30 JSX examples ran in AE 24.6.2, with 90 frames and 49 expressions checked. Twelve use built-in effects, 14 use Particular (one also uses 3D Stroke), and four use Form.
 
 - **v0.6.0 (2026-12-28)**: revised 67 guides (49 dual-route 3D guides and 26 Particular guides, with eight in common). Added 49 redacted import figures and eight particle comparisons. All 147 original models (49 assemblies and 98 parts, 38.42 MB total, 1.92 MB maximum per file) were imported and rendered in AE 24.6.2. Rechecked 17 Particular builds with 46 instances and 11 separate particle layers in eight hybrid tests. The fireworks check covered main-system behavior and field visibility, not full four-system creation.
 
@@ -210,6 +214,45 @@
 | 121 | [`ae-prismatic-rays`](skills/ae-prismatic-rays/SKILL.md) | Spectrum-colored backlight | Trapcode Shine | [BV1c4421F7AF](https://www.bilibili.com/video/BV1c4421F7AF/) | `03:09` | 10 |
 
 ---
+<a id="batch-6"></a>
+
+### Batch 6 · v0.7.0 (30 examples without Element 3D)
+
+Dependencies below apply to the example scripts. Each guide includes the source video link and explains how the example differs from the original, including scripted layer copies in place of EchoSpace Repeat and custom sprites in place of preset libraries.
+
+| # | Skill | Technique | Example requires | Images |
+| :-: | :--- | :--- | :--- | :-: |
+| 122 | [`ae-concentric-ring-type`](skills/ae-concentric-ring-type/SKILL.md) | Stacked rings of type | Built-in | 9 |
+| 123 | [`ae-helix-type-orbit`](skills/ae-helix-type-orbit/SKILL.md) | Helical text around a subject | Built-in | 9 |
+| 124 | [`ae-random-type-land`](skills/ae-random-type-land/SKILL.md) | Randomized letter landing | Built-in | 8 |
+| 125 | [`ae-snow-type-field`](skills/ae-snow-type-field/SKILL.md) | Falling snow reveals type | Particular | 8 |
+| 126 | [`ae-sand-type-dissolve`](skills/ae-sand-type-dissolve/SKILL.md) | Sand dispersal from glyph edges | Particular | 9 |
+| 127 | [`ae-local-type-shatter`](skills/ae-local-type-shatter/SKILL.md) | Localized letter shatter | Built-in | 8 |
+| 128 | [`ae-mechanical-type-wipe`](skills/ae-mechanical-type-wipe/SKILL.md) | Mechanical split-flap titles | Built-in | 8 |
+| 129 | [`ae-form-logo-shear`](skills/ae-form-logo-shear/SKILL.md) | Vertical shear in a dotted mark | Form | 9 |
+| 130 | [`ae-wallpaper-petal-light`](skills/ae-wallpaper-petal-light/SKILL.md) | Petals and luminous strokes | Particular + 3D Stroke | 9 |
+| 131 | [`ae-portrait-carousel-cut`](skills/ae-portrait-carousel-cut/SKILL.md) | Orbiting portraits | Built-in | 8 |
+| 132 | [`ae-wave-space-cut`](skills/ae-wave-space-cut/SKILL.md) | Push through rotating screens | Built-in | 8 |
+| 133 | [`ae-orbit-contact-sparks`](skills/ae-orbit-contact-sparks/SKILL.md) | Twin orbit trails | Particular | 9 |
+| 134 | [`ae-growing-path-chain`](skills/ae-growing-path-chain/SKILL.md) | Growing chain along a path | Built-in | 8 |
+| 135 | [`ae-fan-card-spiral`](skills/ae-fan-card-spiral/SKILL.md) | Spiraling card fan | Built-in | 8 |
+| 136 | [`ae-form-card-turn`](skills/ae-form-card-turn/SKILL.md) | Radial flip wave | Form | 9 |
+| 137 | [`ae-vfx-glass-spray`](skills/ae-vfx-glass-spray/SKILL.md) | Glass shards from a silhouette | Particular | 9 |
+| 138 | [`ae-light-streak-wind`](skills/ae-light-streak-wind/SKILL.md) | Five light streaks and flying shapes | Particular | 9 |
+| 139 | [`ae-fish-school`](skills/ae-fish-school/SKILL.md) | Fish swimming at different depths | Particular | 9 |
+| 140 | [`ae-form-energy-surge`](skills/ae-form-energy-surge/SKILL.md) | Energy displacing light strands | Form | 9 |
+| 141 | [`ae-stagger-card-axis`](skills/ae-stagger-card-axis/SKILL.md) | Staggered rotating cards | Built-in | 8 |
+| 142 | [`ae-form-orbit-gallery`](skills/ae-form-orbit-gallery/SKILL.md) | Orbiting gallery with magnification | Form | 9 |
+| 143 | [`ae-rope-coil-particles`](skills/ae-rope-coil-particles/SKILL.md) | Twisted strands along a coil | Particular | 9 |
+| 144 | [`ae-arc-hit-dissolve`](skills/ae-arc-hit-dissolve/SKILL.md) | Arc-triggered dissolve | Particular | 9 |
+| 145 | [`ae-blast-vanish-ring`](skills/ae-blast-vanish-ring/SKILL.md) | Expanding ring clears the center | Particular | 9 |
+| 146 | [`ae-particle-bounce-splash`](skills/ae-particle-bounce-splash/SKILL.md) | Impact splash on landing | Particular | 9 |
+| 147 | [`ae-particle-beam-contact`](skills/ae-particle-beam-contact/SKILL.md) | Twin beam contact rings | Particular | 8 |
+| 148 | [`ae-domain-suction`](skills/ae-domain-suction/SKILL.md) | Black hole with a crossing arc | Particular | 9 |
+| 149 | [`ae-graphic-op-strokes`](skills/ae-graphic-op-strokes/SKILL.md) | Staggered light pulse on stepped lines | Built-in | 8 |
+| 150 | [`ae-flying-page-type`](skills/ae-flying-page-type/SKILL.md) | Letters flying off a printed page | Built-in | 9 |
+| 151 | [`ae-burning-type-embers`](skills/ae-burning-type-embers/SKILL.md) | Burning edges and glowing embers | Particular | 9 |
+
 ## How to Use
 
 ```bash
@@ -225,7 +268,7 @@ For a shot with several effects, pick two to four techniques by what the viewer 
 - **Tutorials**: [AE胡老师 on Bilibili](https://space.bilibili.com/360442264). No original videos, third-party installers or paid assets are distributed.
 - **Gemini Helium** prepared the initial four batches, parameter notes and annotated figures.
 - **GPT-6.3 Astra** analyzed batch 5, reviewed all 111 older workflows, revised 39 and built the 49 script examples. Checks included reading back effect controls, sampling expressions and verifying rendered frames in After Effects.
-- In v0.6.0 **GPT-6.3 Astra** also rebuilt original teaching assets in Blender and verified the native AE model layers and particle controls.
+- In v0.6.0 **GPT-6.3 Astra** also rebuilt original teaching assets in Blender and verified the native AE model layers and particle controls. It prepared batch 6 in three groups, each followed by AE verification.
 
 ---
 

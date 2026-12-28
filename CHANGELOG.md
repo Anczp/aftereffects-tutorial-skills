@@ -2,6 +2,12 @@
 
 All notable changes to this repository will be documented in this file.
 
+## [v0.7.0] - 2026-12-28
+
+- Added 30 guides with 229 annotated figures, 30 editable JSX examples and 30 rendered comparison sheets. The library now contains 151 guides, 1,219 images, 79 JSX examples and 147 GLBs.
+- The new examples require no Element 3D or private panel clicks: 12 use built-in features, 14 use Trapcode Particular (one also uses 3D Stroke), and 4 use Trapcode Form.
+- Tested all 30 in AE 24.6.2, captured 90 frames and sampled 49 expressions. Corrected spatial tangent dimensions, layer ordering, Form mapping and a hidden light property before the clean build.
+
 ## [v0.6.0] - 2026-12-28
 
 - Revised 67 of 121 Skills: 49 Element 3D / Blender-to-GLB workflows and 26 Trapcode Particular guides, including eight shared workflows. Kept the original tutorial figures.

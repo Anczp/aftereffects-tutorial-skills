@@ -1,4 +1,4 @@
-# 无需鼠标的 49 个示例 / 49 scriptable examples
+# 无需鼠标的 79 个示例 / 79 scriptable examples
 
 [中文首页](README.md) · [English](README.en.md)
 
@@ -6,10 +6,22 @@
 
 Each row links to a guide, a script and real frames captured in After Effects 24.6.2. Dependencies describe the sample build, not every optional step in the source tutorial. Use a scratch project. The sample adds compositions; it does not edit an existing shot.
 
-## AE 自带功能 / Built-in effects (24)
+## AE 自带功能 / Built-in effects (36)
 
 | 效果 / Guide | 示例依赖 / Required | 代码 / Script | 实测帧 / Frames (s) |
 | --- | --- | --- | --- |
+| [同轴字筒](skills/ae-concentric-ring-type/SKILL.md) | AE | [JSX](skills/ae-concentric-ring-type/scripts/build.jsx) | [0.40 / 2.00 / 4.80](skills/ae-concentric-ring-type/images/script-preview.jpg) |
+| [绕人螺旋字](skills/ae-helix-type-orbit/SKILL.md) | AE | [JSX](skills/ae-helix-type-orbit/scripts/build.jsx) | [0.40 / 2.48 / 4.60](skills/ae-helix-type-orbit/images/script-preview.jpg) |
+| [随机落版](skills/ae-random-type-land/SKILL.md) | AE | [JSX](skills/ae-random-type-land/scripts/build.jsx) | [0.64 / 1.20 / 2.40](skills/ae-random-type-land/images/script-preview.jpg) |
+| [局部文字破碎](skills/ae-local-type-shatter/SKILL.md) | AE | [JSX](skills/ae-local-type-shatter/scripts/build.jsx) | [0.60 / 1.48 / 4.00](skills/ae-local-type-shatter/images/script-preview.jpg) |
+| [机械翻字](skills/ae-mechanical-type-wipe/SKILL.md) | AE | [JSX](skills/ae-mechanical-type-wipe/scripts/build.jsx) | [0.80 / 2.28 / 4.00](skills/ae-mechanical-type-wipe/images/script-preview.jpg) |
+| [人物环绕](skills/ae-portrait-carousel-cut/SKILL.md) | AE | [JSX](skills/ae-portrait-carousel-cut/scripts/build.jsx) | [0.24 / 2.40 / 4.56](skills/ae-portrait-carousel-cut/images/script-preview.jpg) |
+| [四屏推镜](skills/ae-wave-space-cut/SKILL.md) | AE | [JSX](skills/ae-wave-space-cut/scripts/build.jsx) | [0.40 / 2.64 / 4.40](skills/ae-wave-space-cut/images/script-preview.jpg) |
+| [路径珠链](skills/ae-growing-path-chain/SKILL.md) | AE | [JSX](skills/ae-growing-path-chain/scripts/build.jsx) | [0.60 / 2.80 / 5.76](skills/ae-growing-path-chain/images/script-preview.jpg) |
+| [扇形开牌](skills/ae-fan-card-spiral/SKILL.md) | AE | [JSX](skills/ae-fan-card-spiral/scripts/build.jsx) | [0.12 / 0.60 / 3.80](skills/ae-fan-card-spiral/images/script-preview.jpg) |
+| [卡牌错帧](skills/ae-stagger-card-axis/SKILL.md) | AE | [JSX](skills/ae-stagger-card-axis/scripts/build.jsx) | [0.40 / 1.68 / 3.60](skills/ae-stagger-card-axis/images/script-preview.jpg) |
+| [折线光峰](skills/ae-graphic-op-strokes/SKILL.md) | AE | [JSX](skills/ae-graphic-op-strokes/scripts/build.jsx) | [0.48 / 1.28 / 4.80](skills/ae-graphic-op-strokes/images/script-preview.jpg) |
+| [飞离纸页的文字](skills/ae-flying-page-type/SKILL.md) | AE | [JSX](skills/ae-flying-page-type/scripts/build.jsx) | [0.00 / 2.16 / 4.40](skills/ae-flying-page-type/images/script-preview.jpg) |
 | [AE 动漫火焰制作（纯程序化赛璐璐风格）](skills/ae-anime-fire/SKILL.md) | AE | [JSX](skills/ae-anime-fire/scripts/build.jsx) | [0.40 / 2.04 / 3.28](skills/ae-anime-fire/images/native-preview.jpg) |
 | [AE 原生黑白闪冲击帧与横向拉丝笔触（ae-bw-impact-flash）](skills/ae-bw-impact-flash/SKILL.md) | AE | [JSX](skills/ae-bw-impact-flash/scripts/build.jsx) | [1.96 / 2.00 / 2.12](skills/ae-bw-impact-flash/images/native-preview.jpg) |
 | [双面卡阵翻转](skills/ae-card-atlas-flip/SKILL.md) | AE | [JSX](skills/ae-card-atlas-flip/scripts/build.jsx) | [0.20 / 2.40 / 4.60](skills/ae-card-atlas-flip/images/native-preview.jpg) |
@@ -35,7 +47,7 @@ Each row links to a guide, a script and real frames captured in After Effects 24
 | [白缝碎片转场](skills/ae-voronoi-split/SKILL.md) | AE | [JSX](skills/ae-voronoi-split/scripts/build.jsx) | [0.80 / 2.00 / 4.60](skills/ae-voronoi-split/images/native-preview.jpg) |
 | [AE 制作流动水彩线条背景](skills/ae-watercolor-line-bg/SKILL.md) | AE | [JSX](skills/ae-watercolor-line-bg/scripts/build.jsx) | [0.00 / 2.00 / 4.80](skills/ae-watercolor-line-bg/images/native-preview.jpg) |
 
-## 需安装插件 / Plug-ins required (25)
+## 需安装插件 / Plug-ins required (43)
 
 | 效果 / Guide | 示例依赖 / Required | 代码 / Script | 实测帧 / Frames (s) |
 | --- | --- | --- | --- |
@@ -64,3 +76,21 @@ Each row links to a guide, a script and real frames captured in After Effects 24
 | [绚丽丝光穿梭背景（AE Silky Light Ribbon）](skills/ae-silky-light-ribbon/SKILL.md) | Starglow, Deep Glow 2, Trapcode Particular, 3D Stroke | [JSX](skills/ae-silky-light-ribbon/scripts/build.jsx) | [1.80 / 2.40 / 4.60](skills/ae-silky-light-ribbon/images/script-preview.jpg) |
 | [水彩墨条流动（Watercolor Ink Flow）](skills/ae-watercolor-ink-flow/SKILL.md) | Trapcode Particular | [JSX](skills/ae-watercolor-ink-flow/scripts/build.jsx) | [0.80 / 2.40 / 4.20](skills/ae-watercolor-ink-flow/images/script-preview.jpg) |
 | [AE 制作武器粒子流光](skills/ae-weapon-particle-glow/SKILL.md) | Trapcode Particular | [JSX](skills/ae-weapon-particle-glow/scripts/build.jsx) | [0.40 / 2.44 / 4.32](skills/ae-weapon-particle-glow/images/script-preview.jpg) |
+| [落雪文字](skills/ae-snow-type-field/SKILL.md) | Particular | [JSX](skills/ae-snow-type-field/scripts/build.jsx) | [0.60 / 2.80 / 5.20](skills/ae-snow-type-field/images/script-preview.jpg) |
+| [文字沙化](skills/ae-sand-type-dissolve/SKILL.md) | Particular | [JSX](skills/ae-sand-type-dissolve/scripts/build.jsx) | [0.40 / 2.00 / 3.84](skills/ae-sand-type-dissolve/images/script-preview.jpg) |
+| [标志错位粒子流](skills/ae-form-logo-shear/SKILL.md) | Form | [JSX](skills/ae-form-logo-shear/scripts/build.jsx) | [0.84 / 2.40 / 3.36](skills/ae-form-logo-shear/images/script-preview.jpg) |
+| [花瓣流光](skills/ae-wallpaper-petal-light/SKILL.md) | Particular, 3D Stroke | [JSX](skills/ae-wallpaper-petal-light/scripts/build.jsx) | [0.40 / 2.40 / 4.60](skills/ae-wallpaper-petal-light/images/script-preview.jpg) |
+| [交错光笔](skills/ae-orbit-contact-sparks/SKILL.md) | Particular | [JSX](skills/ae-orbit-contact-sparks/scripts/build.jsx) | [0.40 / 2.40 / 4.80](skills/ae-orbit-contact-sparks/images/script-preview.jpg) |
+| [逐圈翻牌](skills/ae-form-card-turn/SKILL.md) | Form | [JSX](skills/ae-form-card-turn/scripts/build.jsx) | [0.16 / 1.60 / 4.40](skills/ae-form-card-turn/images/script-preview.jpg) |
+| [玻璃喷散](skills/ae-vfx-glass-spray/SKILL.md) | Particular | [JSX](skills/ae-vfx-glass-spray/scripts/build.jsx) | [0.68 / 2.00 / 4.00](skills/ae-vfx-glass-spray/images/script-preview.jpg) |
+| [五线流光](skills/ae-light-streak-wind/SKILL.md) | Particular | [JSX](skills/ae-light-streak-wind/scripts/build.jsx) | [0.80 / 2.64 / 4.88](skills/ae-light-streak-wind/images/script-preview.jpg) |
+| [鱼群游动](skills/ae-fish-school/SKILL.md) | Particular | [JSX](skills/ae-fish-school/scripts/build.jsx) | [0.60 / 2.00 / 3.92](skills/ae-fish-school/images/script-preview.jpg) |
+| [能量波动](skills/ae-form-energy-surge/SKILL.md) | Form | [JSX](skills/ae-form-energy-surge/scripts/build.jsx) | [0.16 / 0.68 / 4.52](skills/ae-form-energy-surge/images/script-preview.jpg) |
+| [环形图库](skills/ae-form-orbit-gallery/SKILL.md) | Form | [JSX](skills/ae-form-orbit-gallery/scripts/build.jsx) | [0.80 / 2.48 / 4.32](skills/ae-form-orbit-gallery/images/script-preview.jpg) |
+| [粒子绞绳](skills/ae-rope-coil-particles/SKILL.md) | Particular | [JSX](skills/ae-rope-coil-particles/scripts/build.jsx) | [0.96 / 2.48 / 4.72](skills/ae-rope-coil-particles/images/script-preview.jpg) |
+| [弧形扫除](skills/ae-arc-hit-dissolve/SKILL.md) | Particular | [JSX](skills/ae-arc-hit-dissolve/scripts/build.jsx) | [0.40 / 2.16 / 4.04](skills/ae-arc-hit-dissolve/images/script-preview.jpg) |
+| [金环清场](skills/ae-blast-vanish-ring/SKILL.md) | Particular | [JSX](skills/ae-blast-vanish-ring/scripts/build.jsx) | [0.80 / 2.08 / 2.64](skills/ae-blast-vanish-ring/images/script-preview.jpg) |
+| [碰撞溅射](skills/ae-particle-bounce-splash/SKILL.md) | Particular | [JSX](skills/ae-particle-bounce-splash/scripts/build.jsx) | [0.80 / 2.00 / 3.64](skills/ae-particle-bounce-splash/images/script-preview.jpg) |
+| [光束触面](skills/ae-particle-beam-contact/SKILL.md) | Particular | [JSX](skills/ae-particle-beam-contact/scripts/build.jsx) | [0.60 / 2.16 / 4.68](skills/ae-particle-beam-contact/images/script-preview.jpg) |
+| [领域黑洞](skills/ae-domain-suction/SKILL.md) | Particular | [JSX](skills/ae-domain-suction/scripts/build.jsx) | [0.80 / 2.80 / 4.64](skills/ae-domain-suction/images/script-preview.jpg) |
+| [燃烧文字与余烬](skills/ae-burning-type-embers/SKILL.md) | Particular | [JSX](skills/ae-burning-type-embers/scripts/build.jsx) | [1.20 / 1.84 / 3.52](skills/ae-burning-type-embers/images/script-preview.jpg) |

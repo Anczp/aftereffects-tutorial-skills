@@ -7,8 +7,8 @@
 [简体中文](README.md) · [English](README.en.md)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-blue.svg)](LICENSE)
-[![Skills Count](https://img.shields.io/badge/Skills-121%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
-[![Reference Images](https://img.shields.io/badge/Reference%20Images-960-orange.svg)](#已收录-skills-总览)
+[![Skills Count](https://img.shields.io/badge/Skills-151%20(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)-success.svg)](#已收录-skills-总览)
+[![Reference Images](https://img.shields.io/badge/Reference%20Images-1219-orange.svg)](#已收录-skills-总览)
 [![Source](https://img.shields.io/badge/Source-Bilibili%20AE%E8%83%A1%E8%80%81%E5%B8%88-fb7299.svg)](https://space.bilibili.com/360442264)
 
 </div>
@@ -17,21 +17,23 @@
 
 > **已取得原作者 [AE胡老师](https://space.bilibili.com/360442264) 授权**，将其部分公开教程整理为 AI 易读的 Skills，在 GitHub 非营利公开分享。授权不涵盖原视频再发布、商业使用或第三方素材转授权。
 
-**v0.6.0** · 121 份技能 · 960 张配图 · 147 个 GLB · 49 个 JSX 示例 · 5 份扩展参数表
+**[v0.7.0](https://github.com/MXINGXXX/aftereffects-tutorial-skills/releases/tag/v0.7.0)** · **151 份技能** · 1,219 张配图 · 147 个 GLB · [79 个 JSX 示例](SCRIPTED.md) · 5 份扩展参数表
+
+[第六批 30 份新教程](#batch-6) 都能用 AE 的公开属性和脚本完成示例，不依赖 Element 3D 或私有面板。先看 [文字沙化](skills/ae-sand-type-dissolve/SKILL.md)、[逐圈翻牌](skills/ae-form-card-turn/SKILL.md) 或 [纸页飞字](skills/ae-flying-page-type/SKILL.md)。
 
 ## 三维模型和 P 粒子怎么选
 
 49 份三维教程提供两种做法。**A** 在 Element 3D 的 Scene Setup 里改对象、组号和材质，界面步骤可用 Computer Use 或 OK Use。**B** 直接使用 `assets/model.glb`，或按文中的提示词在 Blender 重建。需要独立旋转、折叠或生长时，用 `assets/parts/` 里的分件替代整件。
 
 - [风车](skills/ae-cartoon-windmill-spin/SKILL.md) · [导入图解](skills/ae-cartoon-windmill-spin/images/glb-import.jpg)：右下选「所有文件」，点 GLB，左侧「格式」选「3D 模型」，「导入为」保持「素材」。拖入合成后核对高级 3D 和模型层。
-- [水下罗盘](skills/ae-compass-underwater-bubbles/SKILL.md) · [开关对照](skills/ae-compass-underwater-bubbles/images/particular-check.jpg)：罗盘来自 GLB，气泡由独立 Particular 层生成。26 份技能讲解粒子控制，常规参数可直接从 AE 效果控件调整，无需进入 Designer。
+- [水下罗盘](skills/ae-compass-underwater-bubbles/SKILL.md) · [开关对照](skills/ae-compass-underwater-bubbles/images/particular-check.jpg)：罗盘来自 GLB，气泡由独立 Particular 层生成。40 份技能讲解 Particular 粒子控制，常规参数可直接从 AE 效果控件调整，无需进入 Designer。
 - [纸鹤定格](skills/ae-time-freeze-trail/SKILL.md) · [粒子穿插](skills/ae-e3d-particle-interaction/SKILL.md)：前者用单体透明动画采样，后者用同机位深度控制遮挡。GLB 是静态教学模型，连续形变、流体与折射依各篇说明另做。
 
 ## 无需鼠标的示例
 
-**49 份技能附有 `scripts/build.jsx`：24 份仅用 AE 自带功能，25 份使用可直接写入参数的插件。** 在测试工程运行会新增可编辑合成。先看「快速复现」和三帧图，再按需要读原教程参数。示例演示核心机制，素材和做法与原片的差异在文中单独说明。
+**79 份技能附有 `scripts/build.jsx`：36 份仅用 AE 自带功能，43 份使用可直接写入参数的插件。** 在测试工程运行会新增可编辑合成。先看「快速复现」和三帧图，再按需要读原教程参数。示例演示核心机制，素材和做法与原片的差异在文中单独说明。
 
-### 仅用 AE 自带功能（24 份）
+### 仅用 AE 自带功能（36 份，以下为选例）
 
 | 要做的画面 | 从这里开始 |
 | --- | --- |
@@ -42,10 +44,13 @@
 
 ![火圈转场原生示例：日景、过渡中间帧、夜景](skills/ae-cartoon-fire-transition/images/native-preview.jpg)
 
-### 需安装对应插件（25 份）
+### 需安装对应插件（43 份）
 
 [查看插件示例清单与实测帧](SCRIPTED.md)。示例通过普通效果属性控制 Particular、Form、Mir 3 等插件，不要求打开私有编辑器。请先确认所用版本的参数是否可写。
+
 ## 更新摘要
+
+- **v0.7.0（2026-12-28）**：新增 30 份教程、229 张标注图、30 个可编辑 JSX 与 30 张三帧实测图。30 个脚本在 AE 24.6.2 分别运行，检查 90 个画面和 49 条表达式。12 个示例仅用原生功能，14 个使用 Particular（其中 1 个另需 3D Stroke），4 个使用 Form。
 
 - **v0.6.0（2026-12-28）**：翻新 67 份技能（49 份三维与 26 份 Particular，交叉 8 份）。新增 49 张脱敏导入图、8 张粒子开关对照图。147 个原创 GLB 含 49 个整件及 98 个分件，总计 38.42 MB，最大单件 1.92 MB。
 
@@ -62,7 +67,7 @@
 
 - [无需鼠标的示例](#无需鼠标的示例)
 - [依赖与验证范围](#依赖与验证范围)
-- [已收录 Skills 总览（121 份）](#已收录-skills-总览)
+- [已收录 Skills 总览（151 份）](#已收录-skills-总览)
 - [使用方式](#使用方式)
 - [来源致谢与提炼模型说明](#来源致谢与提炼模型说明)
 - [AE MCP 兼容性、插件标注与常见问题](#ae-mcp-兼容性插件标注与常见问题)
@@ -231,6 +236,45 @@
 | 121 | [`ae-prismatic-rays`](skills/ae-prismatic-rays/SKILL.md) | 色光映射与放射背光 | Trapcode Shine | [BV1c4421F7AF](https://www.bilibili.com/video/BV1c4421F7AF/) | `03:09` | 10 张 |
 
 ---
+<a id="batch-6"></a>
+
+### 第六批 · v0.7.0（30 份免 E3D 的可编辑动效）
+
+下表列**示例**实际使用的效果。原片中的 EchoSpace Repeat、素材库或额外发光在部分练习中改用脚本建层、自制精灵和原生发光。每篇均保留原片链接、做法差异与三帧核对图。
+
+| # | Skill | 画面与技法 | 示例依赖 | 配图 |
+| :-: | :--- | :--- | :--- | :-: |
+| 122 | [`ae-concentric-ring-type`](skills/ae-concentric-ring-type/SKILL.md) | 圆环文字变成立体漏斗 | AE 原生 | 9 张 |
+| 123 | [`ae-helix-type-orbit`](skills/ae-helix-type-orbit/SKILL.md) | 文字螺旋绕人上升 | AE 原生 | 9 张 |
+| 124 | [`ae-random-type-land`](skills/ae-random-type-land/SKILL.md) | 随机散字下落归位 | AE 原生 | 8 张 |
+| 125 | [`ae-snow-type-field`](skills/ae-snow-type-field/SKILL.md) | 落雪逐行显字 | Particular | 8 张 |
+| 126 | [`ae-sand-type-dissolve`](skills/ae-sand-type-dissolve/SKILL.md) | 沙粒从字形边缘吹散 | Particular | 9 张 |
+| 127 | [`ae-local-type-shatter`](skills/ae-local-type-shatter/SKILL.md) | 文字局部破碎 | AE 原生 | 8 张 |
+| 128 | [`ae-mechanical-type-wipe`](skills/ae-mechanical-type-wipe/SKILL.md) | 机械翻片切字 | AE 原生 | 8 张 |
+| 129 | [`ae-form-logo-shear`](skills/ae-form-logo-shear/SKILL.md) | 标志点列上下错位 | Form | 9 张 |
+| 130 | [`ae-wallpaper-petal-light`](skills/ae-wallpaper-petal-light/SKILL.md) | 花瓣与流光线束 | Particular + 3D Stroke | 9 张 |
+| 131 | [`ae-portrait-carousel-cut`](skills/ae-portrait-carousel-cut/SKILL.md) | 群像绕轴转场 | AE 原生 | 8 张 |
+| 132 | [`ae-wave-space-cut`](skills/ae-wave-space-cut/SKILL.md) | 画屏环绕与推镜切换 | AE 原生 | 8 张 |
+| 133 | [`ae-orbit-contact-sparks`](skills/ae-orbit-contact-sparks/SKILL.md) | 两支光笔交错留迹 | Particular | 9 张 |
+| 134 | [`ae-growing-path-chain`](skills/ae-growing-path-chain/SKILL.md) | 弯道跟随与珠链增长 | AE 原生 | 8 张 |
+| 135 | [`ae-fan-card-spiral`](skills/ae-fan-card-spiral/SKILL.md) | 卡牌螺旋开扇 | AE 原生 | 8 张 |
+| 136 | [`ae-form-card-turn`](skills/ae-form-card-turn/SKILL.md) | 光环驱动整阵翻牌 | Form | 9 张 |
+| 137 | [`ae-vfx-glass-spray`](skills/ae-vfx-glass-spray/SKILL.md) | 玻璃碎片沿轮廓喷散 | Particular | 9 张 |
+| 138 | [`ae-light-streak-wind`](skills/ae-light-streak-wind/SKILL.md) | 五线流光与沿线图形 | Particular | 9 张 |
+| 139 | [`ae-fish-school`](skills/ae-fish-school/SKILL.md) | 鱼群近远错向游动 | Particular | 9 张 |
+| 140 | [`ae-form-energy-surge`](skills/ae-form-energy-surge/SKILL.md) | 光核撑开能量线束 | Form | 9 张 |
+| 141 | [`ae-stagger-card-axis`](skills/ae-stagger-card-axis/SKILL.md) | 错帧翻牌绕轴收拢 | AE 原生 | 8 张 |
+| 142 | [`ae-form-orbit-gallery`](skills/ae-form-orbit-gallery/SKILL.md) | 环形图库靠近放大 | Form | 9 张 |
+| 143 | [`ae-rope-coil-particles`](skills/ae-rope-coil-particles/SKILL.md) | 粒子绞绳盘绕 | Particular | 9 张 |
+| 144 | [`ae-arc-hit-dissolve`](skills/ae-arc-hit-dissolve/SKILL.md) | 弧形扫过，阵列依次消失 | Particular | 9 张 |
+| 145 | [`ae-blast-vanish-ring`](skills/ae-blast-vanish-ring/SKILL.md) | 金色冲击环向外清场 | Particular | 9 张 |
+| 146 | [`ae-particle-bounce-splash`](skills/ae-particle-bounce-splash/SKILL.md) | 小球触地溅射 | Particular | 9 张 |
+| 147 | [`ae-particle-beam-contact`](skills/ae-particle-beam-contact/SKILL.md) | 双光束触面爆环 | Particular | 8 张 |
+| 148 | [`ae-domain-suction`](skills/ae-domain-suction/SKILL.md) | 领域黑洞与穿心光弧 | Particular | 9 张 |
+| 149 | [`ae-graphic-op-strokes`](skills/ae-graphic-op-strokes/SKILL.md) | 发光折线分排接力 | AE 原生 | 8 张 |
+| 150 | [`ae-flying-page-type`](skills/ae-flying-page-type/SKILL.md) | 字母从书页逐个飞起 | AE 原生 | 9 张 |
+| 151 | [`ae-burning-type-embers`](skills/ae-burning-type-embers/SKILL.md) | 燃烧边缘与余烬显字 | Particular | 9 张 |
+
 ## 使用方式
 
 ### 1. 给 AI 智能体使用（ADE / Claude Code / Codex / Cursor 等）
@@ -258,7 +302,7 @@
 ### 智能体协作
 
 - **Gemini Helium**：前四批教程的整理、参数提取和原始配图。
-- **GPT-6.3 Astra**：第五批逐条分析、前四批逐项复核、39 份旧稿翻新、49 个 JSX 示例与 AE 实机验收。v0.6.0 继续在 Blender 重建示例，并在 AE 中核对模型、粒子层与关联参数。
+- **GPT-6.3 Astra**：第五批逐条分析、前四批逐项复核、39 份旧稿翻新、49 个 JSX 示例与 AE 实机验收。v0.6.0 继续在 Blender 重建示例，并在 AE 中核对模型、粒子层与关联参数。第六批由 GPT-6.3 Astra 分三组提炼，逐个运行示例并核对渲染画面。
 - **核对方式**：录屏参数以清晰的效果控件和时间轴为准，脚本另标演示值。视频帧率与合成帧率分开记录。缩略图、转写和评论只用于定位。
 - **典型核验纠偏举例（v0.1 + v0.2）**：
   - `ae-particle-flow`：口播听感近似“flow 型”，经菜单截图核实插件真名为 **`Fluxion`**（推荐 **`v1.1`** 避开 1.0 崩溃）。
@@ -295,6 +339,7 @@
 - [x] 第四批（v0.4.0）：40 份进阶 E3D/流体/物理/粒子与原生实战 Skills（全部含精确 B 站 BV 链接）
 - [x] 第五批（v0.5.0）：10 份新技能、39 份旧稿修订，附脚本与实测帧。
 - [x] v0.6.0：三维双路线、GLB 分件与可独立控制的 Particular。
+- [x] 第六批（v0.7.0）：30 份免 E3D 技法，全部附可选 JSX 和三帧图。
 - [ ] 补齐缺件复测，复核两份来源冲突，按条件验证需要私有界面的教程。
 - [ ] 补全第二批剩余视频的 B 站精确 BV 号链接
 - [ ] 持续扩充更多 AE 教程方向（调色、运镜、转场、文字动效、PV/MAD 包装）
