@@ -8,7 +8,8 @@ This repository is actively expanding with more After Effects tutorial Skills.
 skills/
 └── ae-<effect-slug>/
     ├── SKILL.md                  # Required: YAML frontmatter + full step-by-step guide
-    ├── images/                   # Recommended: 5–10 annotated verification images (relative paths only)
+    ├── images/                   # Tutorial evidence and optional three-frame previews
+    ├── scripts/build.jsx         # Optional self-contained example; keep differences explicit
     └── references/               # Optional: extended parameter sheets, expression snippets
 ```
 
@@ -18,6 +19,8 @@ skills/
 - [ ] Original tutorial attribution included (creator name, homepage URL, BV/AV ID, publish date, duration).
 - [ ] Parameters are **pixel-verified** against the original video frames (explicitly note narration slips or UI differences).
 - [ ] All image links use relative paths (`images/...`) with zero broken or unused images.
-- [ ] Zero personal local file paths (`C:\Users\...`, `D:\...`, `E:\...`) or secrets.
+- [ ] Check for private paths, user identifiers, access credentials and workspace-only integrations.
+- [ ] Lead with inputs, layer order, timing, adjustable values and an observable acceptance test. Describe capabilities, not calls to a particular MCP server.
+- [ ] For scripted examples, test in a scratch project, check expressions and compare three actual frames. Document differences from the source and any input-dependent behavior.
 - [ ] Plugin private-panel steps document the fallback chain: vendor-neutral AE MCP / ExtendScript (no hardcoded MCP tool names, prefer `matchName`) vs `ok-use` / `computer use` GUI control vs template/manual fallback.
 - [ ] Explicit plugin requirement badge at the top (`[纯 AE 原生]` / `[需插件: ...]`) and inline step tags where third-party plugins are used.

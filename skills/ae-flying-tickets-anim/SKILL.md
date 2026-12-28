@@ -1,12 +1,20 @@
 ---
 name: ae-flying-tickets-anim
-description: "【纯AE原生/Particular · 制作飞舞的门票动画 / 飘飞票券 / 门票粒子动画】 在 After Effects 中使用粒子系统制作飞舞门票/票券/纸片沿空间轨迹飘散的三维动画，包含 Motion Path 1 灯光轨迹纠偏、精灵纹理替换、双节点摄像机景深、多层粒子大小分层及无第三方插件原生替代方案。触发词：飞舞的门票、飘飞票券、门票粒子动画、粒子纸片飞舞、Trapcode Particular 精灵贴图、flying tickets animation、flying cards particles、ticket particle trail、sprite emitter、motion path light。"
-tags: ["after-effects", "ae-vfx", "制作飞舞的门票动画", "ae-native", "trapcode-particular", "粒子"]
+description: "飞舞票券、纸片飘带｜Trapcode Particular。用点光引导空间路径，精灵贴图沿运动转向，近远双层错落飞散（Flying Tickets / Sprite Trail）。"
+tags: ["after-effects", "ae-vfx", "飞舞门票", "trapcode-particular", "sprite", "motion-path"]
 ---
 
-# AE 制作飞舞的门票动画
+# AE 飞舞门票：沿曲线穿行的票券群
 
-`[需插件: Red Giant Trapcode Particular]`
+## 快速复现
+![AE 实测：票券起飞、汇成一束、转向铺开](images/script-preview.jpg)
+
+`[需插件: Trapcode Particular]` · `[AE原生]` 点光路径、摄像机和票面合成。
+
+1. **输入与层栈**：准备透明底横票，先在小合成里做完图案，再放到主合成中隐藏、关闭塌陷。相机和路径点光下放两层全幅二维纯色，各挂一个 Particular，分别作为近景大票与远景小票。先建 `Motion Path 1`，给位置打左下、中央回转、右上三个阶段的空间键。
+2. **运动方式二选一**：原教程的路径模式要求同名点光，建灯后再在「运动路径」里选对应编号。也可让 Box 发射位置直接跟随灯光，运动路径开关保持关闭。前者让粒子沿轨迹走，后者让粒子在轨迹上出生、继承部分运动速度后散开。两层都用 Sprite 采样票面、定向到运动 100%、定向淡入 0，分开调种子与尺寸。
+3. **示例差异**：[可选 JSX 示例](scripts/build.jsx) 建 960×540、25 fps、5 秒示例，内置 240×116 票面，用第二种做法。点光的七个位置键驱动两个发射器，远层加 180 的 Z 偏移。大小 35/17，每秒 13/24 张，生命 3.4 秒；加少量湍流与旋转，省去原片的景深和高采样运动模糊。
+4. **验收**：0.4 秒看左下能否读出票形；2 秒看中段折返、票面转向与远近层次；4.6 秒看新票移向右上、旧票离开路径。若都堆在一点，先查点光名、位置键、发射位置关联；若只有圆点，先查 Sprite 和精灵图层引用。
 
 > **来源**：B 站 UP 主 **AE胡老师**《【AE教程】AE制作飞舞的门票》（`BV1mZUKzqEHg`）  
 > **依赖说明**：本教程实操使用 Maxon Red Giant 第三方付费插件 **Trapcode Particular**。无该插件时，请直接跳转文末「纯 AE 原生替代方案」。
@@ -47,14 +55,15 @@ tags: ["after-effects", "ae-vfx", "制作飞舞的门票动画", "ae-native", "t
 1. 图层 → 新建 → 灯光，类型选择 **点光（Point）**。
 2. **命名踩坑纠偏**：若将点光命名为中文「`运动路径`」，在 Particular 中开启「运动路径」时会直接弹出 After Effects 错误警告：
    > `"运动路径"功能需要跟随光。目前找不到名为 "Motion Path 1" 的光。请选择"图层">"新建">"光"来创建光。`
-3. 选中点光图层按 `Enter`，将其严格重命名为英文 **`Motion Path 1`**（区分大小写），再归零或居中位置（`960, 540, 0`）并 K 关键帧绘制飞行曲线。
+3. 选中点光图层按 `Enter`，将其命名为 **`Motion Path 1`**，按画幅设置起点并给位置打关键帧。图 03 记录的是缺灯警告，未展示完整路径坐标；图 07 的局部时间轴也未显示该灯。可按画面设计空间曲线。
 
 ![跟随灯光命名纠偏 Motion Path 1](images/03_motion_path_fix.jpg)
 
 ### 步骤三：创建粒子层并配置发射器（Emitter）
 
 1. 图层 → 新建 → 纯色（命名如 `par-1`），添加效果 **Red Giant → Trapcode Particular**。
-2. 在「发射器（Emitter）」中设置：
+2. 使用原路径模式时，在 Particular 的「运动路径」选择与灯光名称对应的第 1 条路径，确认不再报缺灯错误。使用发射位置关联时跳过此步。
+3. 在「发射器（Emitter）」中设置：
    - 发射器类型：**盒子（Box）**（可对比预览 Form in Particular，但飞舞路径以盒子发射器为主）
    - 发射器行为：**连续（Continuous）**
    - 粒子 / 秒：**`100`**
@@ -74,7 +83,7 @@ tags: ["after-effects", "ae-vfx", "制作飞舞的门票动画", "ae-native", "t
 2. 展开「精灵控件（Sprite Controls）」：
    - 纹理图层：下拉选择预处理好的门票 PNG 图层
    - 时间取样：**`随机 - 循环`**
-   - 图层子帧取样/数量：默认 `2`（静态单帧 PNG 可保持 `0`）
+   - 图层子帧取样是开关，静态票面可关闭；`2` 是「剪辑数量」，只在分割剪辑模式使用。
    - 上色：`0%`，颜色填充：`0%`（保留门票原本暖金配色）
 3. 粒子羽化：`50.0%`。
 4. **尺寸分层技巧**：主近景层大小设为 **`37.0`**，复制粒子层后将辅助远景层设为 **`15.0`**，形成大小错落的透视层次。
@@ -127,17 +136,9 @@ seedRandom(index, true);
 value + time * random(45, 160)
 ```
 
-## 4. 供应商中立 AE MCP 执行规范
+## 4. 版本与可编辑性
 
-当通过任意 After Effects MCP / ExtendScript 自动化接口复现本效果时，应遵守以下中立规范：
-
-1. **优先使用 `matchName`**：添加内置效果或属性时，优先按语言无关的 `matchName` 定位（如 `ADBE Transform Group`、`ADBE Position`、`ADBE Camera Options Group`、`CC Particle World`），避免中英文 AE 界面切换导致脚本失败。
-2. **第三方插件预检**：在添加 `tc Particular` 前，先遍历 `app.effects` 校验插件是否已安装；若缺失，自动降级执行第 3 节的纯 AE 原生方案并在结果中明确告知用户。
-3. **关键命名锁**：自动化创建运动路径点光时，强制将图层名设为英文 `Motion Path 1`，防止触发 Particular 弹窗阻塞批处理。
-4. **私有 UI 三级退化链**：对于仅能通过插件面板交互或弹窗调整的选项（如 Particular Designer 预设），按以下顺序退化处理：
-   - 第 1 级：`ok-use`（桌面 UI 自动化精准点击面板控件）
-   - 第 2 级：`computer use`（视觉定位与鼠标键盘回退操作）
-   - 第 3 级：`模板/人工清单`（导出已挂载基础合成与摄像机的工程模板 + 分步参数核对清单交由人工收尾）
+先检查 `tc Particular` 可添加。第一系统的 `0782` 是发射器类型，`0581` 是三维位置；先用 `0703` 选精灵，再将 `0066` 指向票面源，最后设 `0726` 和 `0822`。按图层当前索引绑定，勿把精灵图层填入「图层发射器」。缺插件时可另选第 3 节，示例会明确报错。需要手调面板时，可选 `ok-use` → `computer use`（截图定位后操作、回读）→ 模板或人工。
 
 ## 5. 常见问题速查
 

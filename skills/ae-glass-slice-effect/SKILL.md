@@ -1,14 +1,29 @@
 ---
 name: ae-glass-slice-effect
-description: "【纯AE原生 · 玻璃切片效果 / 长虹玻璃折射 / 条纹玻璃墙】 在 Adobe After Effects 中用 100% 原生自带效果（梯度渐变 + CC RepeTile + CC Blobbylize + 卡片擦除）制作长虹玻璃/竖条玻璃切片折射与随机错位抖动墙效果。零第三方插件，支持图片/视频一键替换与 ExtendScript/JSX 全自动构建。适用于「玻璃切片」「长虹玻璃折射」「条纹玻璃墙」「竖条错位转场」「CC Blobbylize 玻璃」等视觉需求。"
-tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "玻璃"]
+description: "用 AE 原生梯度渐变、CC RepeTile 和 CC Blobbylize 制作长虹玻璃折射（Fluted Glass），用 Card Wipe 让竖条横向错位、不翻面。含可替换图像的动态 JSX 示例。"
+tags: ["after-effects", "ae-native", "玻璃切片", "长虹玻璃", "fluted-glass", "cc-blobbylize", "card-wipe"]
 ---
 
 # AE 玻璃切片效果（长虹玻璃折射 + 动态错位抖动墙）
 
-> **插件需求标注**：`[纯 AE 原生 · 零第三方插件]`（内置 `梯度渐变 / CC RepeTile / CC Blobbylize / Card Wipe`） ｜ 分类：**纯 AE 原生**
+## 快速复现
+**[纯 AE 原生]** 使用随附的 CC 效果。
 
-用 100% After Effects 原生自带效果与内置 Cycore FX（CC）插件，复刻经典竖条长虹玻璃折射切片、折痕高光叠加与随机宽窄抖动玻璃墙效果。全流程零第三方插件，既可手工 5 分钟搭建，也可通过 ExtendScript (JSX) 全自动一键生成。
+![AE 实测：等宽玻璃条、重叠处折射、双圆换边](images/native-preview.jpg)
+
+**输入**：一张带斜线或弧形轮廓的图，或一段满画幅视频。没有素材时，在已有 AE 工程中执行 [可选 JSX 示例](scripts/build.jsx)，返回主合成 `Glass / 04 Glass Slice`。全套 5 秒、1920×1080、25 fps（单条宽 200 px），只用 AE 原生和随附 CC 效果。
+
+1. **做灰度图**：`01 Stripe` 里从右侧黑色 `(200,540)` 渐变到左侧白色 `(0,540)`。`02 Tiles` 里先用 CC RepeTile 向右扩 3508、向左扩 4334，再把图层缩放到 `[30.9677%, 100%]`，全宽正好 31 条。
+2. **让缝移动**：`03 Jitter` 顶层是 `02 Tiles`，加卡片擦除 `APC CardWipeCam`，过渡 **0%**、独立 **1 行 × 31 列**、X 抖动量峰值 **1.51**、速度 **2**，Y/Z 量为 0。底层放黑色实体。
+3. **让画面折弯**：主合成顶层放 `03 Jitter`，模式叠加；下方素材加 CC Blobbylize，Blob Layer 取顶层的**源**，Property 为 Lightness，视频用 Softness **7.8**、Cut Away **1**。示例另在它之前加水平置换，便于看清斜线断差；脚本开头 `shiftPx = 0` 可去掉这一步。
+
+| 示例时间（从第 0 帧计） | 先看 `03 Jitter` | 再看主合成 |
+| --- | --- | --- |
+| 0.40 s / 10 帧 | 等宽竖条 | 暖色圆盘在左，冷色圆在右，折痕规则 |
+| 2.40 s / 60 帧 | 黑缝与窄亮边交替，前后几帧位置变化 | 两圆在中央交叠，斜线和圆边沿条缝横向断开 |
+| 4.40 s / 110 帧 | 回到等宽 | 两圆换边，额外横移归零，保留规则玻璃折痕 |
+
+**只有明暗条、轮廓没断开**：先检查两个取图效果是否都指向 `#1` 的预合成源，再检查 `02 Tiles` 是否为横向白到黑、`03 Jitter` 中段是否变宽窄。整排翻倒先把过渡完成从默认 25% 改为 0%。
 
 ![总览：玻璃切片效果成品对照与四级合成管线](images/01_overview.png)
 
@@ -32,14 +47,14 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 | 梯度渐变 | Gradient Ramp | 生成 / Generate | `ADBE Ramp` | 制作单条白左黑右线性灰度条纹 |
 | CC RepeTile | CC RepeTile | 风格化 / Stylize | `CC RepeTile` | 将单条渐变横向重复平铺为整排条纹 |
 | CC Blobbylize | CC Blobbylize | 扭曲 / Distort | `CC Blobbylize` | 核心折射置换效果（音频口播误称「泡泡球」） |
-| 卡片擦除 | Card Wipe | 过渡 / Transition | `ADBE Card Wipe` | 在不翻面的前提下用位置抖动制造条纹宽窄随机错位 |
+| 卡片擦除 | Card Wipe | 过渡 / Transition | `APC CardWipeCam` | 在不翻面的前提下用位置抖动制造条纹宽窄随机错位 |
 
 > **[纠偏]** 原片音频转写中 `[01:10]` 提到的「泡泡球」在 AE 效果控件与扭曲菜单中实测准确名称为 **`CC Blobbylize`**（中文界面下亦直显英文，位于 `效果 → 扭曲 → CC Blobbylize`），**不是** `CC Glass`、`CC Ball Action`、`CC Lens` 或 `置换图 (Displacement Map)`。
 
 ## 3. 核心原理
 
 1. **灰度高度图驱动折射**：单个 `200×1080` 纯色层用「白左黑右」线性渐变形成一个斜坡周期；用 `CC RepeTile` 横向平铺为 `31` 条连续锯齿波（白→黑硬切边界）。
-2. **`CC Blobbylize` 光学置换**：以条纹预合成作为 `Blob Layer`（取 `Lightness / 亮度`），每个锯齿波的渐变斜率被解算为曲面法线，产生竖条圆柱状玻璃折射拉扯；锯齿硬切处形成玻璃切片接缝。
+2. **模拟折射**：`CC Blobbylize` 读取 `Blob Layer` 的 `Lightness`，把灰度坡面和亮暗跳变变成带明暗、弯折的棱面。它负责玻璃质感；单看叠加条纹只能判断明暗，判断折射要看跨缝的轮廓。
 3. **高光折痕增强**：将同一条纹预合成保留在主合成顶层、混合模式设为 **`叠加 (Overlay)`**，亮面增强高光、暗面压暗折痕，玻璃立体感翻倍。
 4. **随机错位抖动墙（可选）**：在条纹预合成外再包一层，对其加 `卡片擦除 (Card Wipe)`，固定 **`过渡完成 = 0%`** 阻止翻面，设置 **`行数 = 1`**、**`列数 = 可见条纹根数 (31)`**，仅打开 **`位置抖动 (Position Jitter)`** 的 X 轴抖动，让每根玻璃条独立左右偏移、实时重组。
 
@@ -51,13 +66,13 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 主合成（原片：合成 6 | 1920×1080, 25 fps）
 ├── #1 抖动条纹（原片：合成 4 | 混合模式：叠加 Overlay）
 │   ├── #1 拓展渐变（原片：合成 1 | fx: 卡片擦除 Card Wipe）
-│   │   └── #1 基础条纹（原片：合成 2 | fx: CC RepeTile + X方向缩放约31%）
+│   │   └── #1 基础条纹（原片：合成 2 | fx: CC RepeTile → 图层 X 缩放 30.9677%）
 │   │       └── #1 黑色纯色（200×1080 | fx: 梯度渐变 Gradient Ramp）
 │   └── #2 黑色纯色（原片：黑色 纯色 2 | 垫底防抖动露出透明黑洞）
 └── #2 目标图片 / 视频（fx: CC Blobbylize | Blob Layer → #1 抖动条纹 / 源）
 ```
 
-> 若只需要**静态等宽玻璃切片**，可跳过 `抖动条纹` 一层，直接将 `拓展渐变` 放到主合成 `#1` 设为 `叠加 (Overlay)`。
+> 这是原片四级依赖。等宽版跳过第 3 级，主合成 `#1` 改放 `拓展渐变`，`#2` 的 Blob Layer 仍取 `#1`。脚本另建 `Glass / Input - Transit` 作为 `#2` 的可替换片源，不串进灰度图；主合成 `#3 Underlay` 是深蓝实体，接住切除后可能露出的透明区。
 
 | 合成层级 | 推荐名称（原片名） | 尺寸 / 帧率 | 图层与顺序（自上而下） | 混合模式 / 开关 |
 | --- | --- | --- | --- | --- |
@@ -111,8 +126,8 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 | `Tiling`（平铺方式） | `Repeat` | **`Repeat`** | 保持锯齿硬切边界 |
 | `Blend Borders`（混合边缘） | `0.0%` | **`0.0%`** | 保持锋利切片线 |
 
-4. `[必做]` **缩放图层（Scale）**：原片未展开时间轴的 `变换 → 缩放` 属性栏（**未露出精确百分比 / 按比例调整**）。对 `[02:46]` 画面做亮度跳变峰计数确认：画幅内共 **`31` 根**可见条纹（每条约 `62 px` 宽），按原片单条 `200 px` 折算，**X 轴缩放约 `31%`**（若保持原垂直满高，请关闭等比缩放锁，设置 `Scale = [31%, 100%]`，并将 `Expand Left / Right` 设为左右各 **`3100~4500`** 以铺满 `1920` 宽并留出抖动余量）。
-5. `[可调]` 若要更粗/更细的长虹玻璃条纹，可按「`1920 ÷ 期望条数`」反推单条宽度与缩放比例；但若后续叠加 `卡片擦除`，必须同步修改 `列数 (Columns)` 使其相等。
+4. **按条数算缩放**。`[02:46]` 能数到 31 条，原片没展开精确缩放。单条间距 `p = 1920 / 31 ≈ 61.9355 px`，图层 X 缩放为 `100 × p / 200 ≈ 30.9677%`，Y 保持 `100%`。约写成 31% 会让全宽多 2 px。扩展量是缩放前的像素；31 条居中时左右至少各需 `(31 − 1) × 200 / 2 = 3000 px`，演示阶段的 986 / 1347 不够。
+5. **对齐卡片边界**。改条数 `N` 时同时改间距、扩展量和卡片列数。源锚点为 `(100,540)` 时，奇数列让单条中心落在 `(960,540)`；偶数列把中心向右挪半个间距，让接缝落在画面中心。对齐后再加抖动。
 
 ---
 
@@ -135,7 +150,7 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 | `Property`（采样属性） | **`Lightness`**（亮度） | **`Lightness`**（亮度） | 按灰度明暗折射 |
 | `Softness`（柔和度） | **`16.5`**（初试 `20.0 → 17.3 → 16.5`） | **`7.8`**（初试 `16.5 → 2.6 → 8.0 → 7.8`） | 数值越小玻璃折棱越硬朗锐利 |
 | `Cut Away`（切除阈值） | **`11.0`**（初试 `25.0 → 0.0 → 11.0`） | **`1.0`**（初试 `19.0 → 0.0 → 1.0`） | 控制暗部切边收缩；越小边缘越饱满连续 |
-| `Light` / `Shading` | **未展开修改（默认）** | **未展开修改（默认）** | 原片全程未改动灯光与着色 |
+| `Light` / `Shading` | **未展开修改（默认）** | **未展开修改（默认）** | 示例沿用默认灯光与着色 |
 
 5. `[必做]` 将 **`#1` 条纹层**的混合模式由 `正常 (Normal)` 改为 **`叠加 (Overlay)`**（对应 `[01:56~01:58]` 实测帧；若不开启此层显示，也可独立得到无高光折痕的纯折射版本）。
 6. `[说明]` **发光 / 模糊核验**：原片主合成中**未**添加 Glow（发光）、Fast Box Blur（模糊）或调色效果；片头 `[00:02]` 的商业成品光泽感属于进阶包装（见第 8 节）。
@@ -150,7 +165,7 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 
 ![步骤 4：卡片擦除完整参数面板、0% 避坑与抖动前后对比](images/05_step4_card_wipe.png)
 
-1. `[必做]` 将 `拓展渐变`（原片 `合成 1`）**预合成**，命名为 `抖动条纹`（原片 `合成 4`，建议 `60 fps` 使抖动更丝滑）。
+1. 将 `拓展渐变`（原片 `合成 1`）放入同尺寸新合成 `抖动条纹`（原片 `合成 4`）。原片此层为 `60 fps`，示例统一 `25 fps`；主合成输出的帧数仍由主合成帧率决定。
 2. `[必做]` 进入 `抖动条纹` 合成，在 `拓展渐变` **下方**新建一层 `黑色纯色`（原片名 `黑色 纯色 2`）垫底，防止卡片横向抖动后露透明缝隙。
 3. `[必做]` 选中顶层 `拓展渐变`，添加 **`效果 → 过渡 → 卡片擦除 (Effect → Transition → Card Wipe)`**，按实测核验逐项填写：
 
@@ -179,72 +194,26 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 
 ---
 
-## 6. 供应商中立 AE 自动化边界（ExtendScript / JSX & MCP）
+## 6. 脚本入口与参数核对
 
-本效果 **100% 由 AE 原生自带效果与内置 CC 插件构成，零第三方插件依赖，完全可通过 ExtendScript (JSX) 一次脚本化全自动生成**（包括创建 4 级合成、新建纯色层、添加全部 4 个效果、写入实测参数、设定 `叠加 (Overlay)` 混合模式）。
+[可选 JSX 示例](scripts/build.jsx) 在已有工程中新增合成，使用独立形状层画出两颗交错移动的圆、轨道和斜线。它不读取选中项、外部文件、字体或音频。换片时在 `Input - Transit` 顶部放入铺满画面的不透明素材，主合成的效果与图层引用可以保持不动。
 
-### 执行通道优先级
+- `columns` 同时控制平铺缩放、中心相位、左右余量和列数。先用 31；想看更宽的折面可试 17。
+- `peakJitter` 控制错位幅度，`speed` 控制重组速度，`overlay` 只改变高光层不透明度（示例 42%）。原片直接调 X 抖动量，示例在 0.40 → 1.60 → 3.20 → 4.40 秒写入 0 → 峰值 → 峰值 → 0，便于比较。
+- 原片素材层只有 CC Blobbylize。示例在它之前加 `ADBE Displacement Map`，同取 `#1`，灰度图的红通道用于水平采样，最大水平置换随上面四个时间点从 0 变到 `shiftPx`（24 px）再归零，垂直为 0。想对照原片效果链，设 `shiftPx = 0` 重建。若只想检查几何断差，保留 `shiftPx = 24`，设 `overlay = 0` 排除叠加高光干扰。
 
-1. **首选（AE 脚本 / JSX 通道）**：若当前环境连接了具备脚本执行能力的 AE 自动化接口，直接运行下方 JSX 蓝图创建完整工程骨架；随后读取渲染帧或预览截图目检条纹对齐与折射强度。
-2. **备选一（UI 自动化 `ok-use`）**：无脚本通道时，通过 UI 自动化逐项新建合成、点击效果菜单添加 `CC Blobbylize` 与 `Card Wipe`。
-3. **备选二（`computer use`）**：仅在特定对话框或快捷键失焦时介入点击。
-4. **最终兜底（人工微调）**：替换最终素材后，根据画面主体的明暗对比手工微调 `Softness`、`Cut Away`、`X 抖动量` 与 `X 抖动速度`。
+**AE 24.6.2 接口对照**：下表编号是效果内的属性序号，后缀拼接到该行效果的 matchName。两者不能互换。面板图给出目标名称，枚举记录给出新效果默认值；脚本保留行列模式 1、采样属性 6，并在写入后复核行列数。
 
-### 全自动 ExtendScript (JSX) 核心参考（纯原生 Match Name）
+| 效果 matchName | 属性序号 → 后缀 | 参数与示例值 |
+| --- | --- | --- |
+| `ADBE Ramp` | 1–5 → `-0001` 至 `-0005` | 起点、黑色、终点、白色、线性 1；颜色用 RGBA |
+| `CC RepeTile` | 1、2、5、6 → `-0001`、`-0002`、`-0005`、`-0006` | 右 3508、左 4334、Repeat 1、混边 0 |
+| `APC CardWipeCam` | 1、4、5、6 → `-0002`、`-0008`、`-0010`、`-0012` | 过渡 0%、行列模式、行 1、列 31 |
+| `APC CardWipeCam` | 46、47、48、50 → `-0074`、`-0076`、`-0078`、`-0082` | X 量峰值 1.51、X 速度 2、Y/Z 量 0；第 45 项是分组 |
+| `ADBE Displacement Map`（示例增强） | 1、3、5 → `-0001`、`-0003`、`-0005` | 图层索引、最大水平置换、最大垂直置换 |
+| `CC Blobbylize` | 2–5 → `-0002` 至 `-0005` | Blob Layer 索引、Property、Softness 7.8、Cut Away 1；第 1 项是分组 |
 
-```javascript
-(function () {
-    app.beginUndoGroup("Build Glass Slice Effect");
-    var proj = app.project;
-
-    // 1. 基础条纹 (200x1080, 25fps, 12s)
-    var baseComp = proj.items.addComp("基础条纹", 200, 1080, 1, 12, 25);
-    var rampSolid = baseComp.layers.addSolid([0, 0, 0], "条纹渐变底", 200, 1080, 1, 12);
-    var ramp = rampSolid.property("ADBE Effect Parade").addProperty("ADBE Ramp");
-    ramp.property("ADBE Ramp-0001").setValue([200, 540]); // 起点右侧
-    ramp.property("ADBE Ramp-0002").setValue([0, 0, 0]);  // 黑色
-    ramp.property("ADBE Ramp-0003").setValue([0, 540]);   // 终点左侧
-    ramp.property("ADBE Ramp-0004").setValue([1, 1, 1]);  // 白色
-
-    // 2. 拓展渐变 (1920x1080, 60fps, 12s) -> 31条可见
-    var tileComp = proj.items.addComp("拓展渐变", 1920, 1080, 1, 12, 60);
-    var baseLayer = tileComp.layers.add(baseComp);
-    var rep = baseLayer.property("ADBE Effect Parade").addProperty("CC RepeTile");
-    rep.property("CC RepeTile-0001").setValue(3508); // Expand Right
-    rep.property("CC RepeTile-0002").setValue(4334); // Expand Left
-    rep.property("CC RepeTile-0003").setValue(0);    // Expand Down
-    rep.property("CC RepeTile-0004").setValue(0);    // Expand Up
-    baseLayer.property("ADBE Transform Group").property("ADBE Scale").setValue([31, 100]);
-
-    // 3. 抖动条纹 (1920x1080, 60fps, 12s) -> Card Wipe 31列
-    var jitterComp = proj.items.addComp("抖动条纹", 1920, 1080, 1, 12, 60);
-    jitterComp.layers.addSolid([0, 0, 0], "黑色垫底", 1920, 1080, 1, 12);
-    var tileLayer = jitterComp.layers.add(tileComp);
-    var cw = tileLayer.property("ADBE Effect Parade").addProperty("ADBE Card Wipe");
-    cw.property("ADBE Card Wipe-0001").setValue(0);     // Transition Completion = 0%
-    cw.property("ADBE Card Wipe-0004").setValue(2);     // Rows & Columns: Independent
-    cw.property("ADBE Card Wipe-0005").setValue(1);     // Rows = 1
-    cw.property("ADBE Card Wipe-0006").setValue(31);    // Columns = 31
-    cw.property("ADBE Card Wipe-0023").setValue(1.51);  // X Jitter Amount (按AE版本核对属性索引)
-    cw.property("ADBE Card Wipe-0024").setValue(2.00);  // X Jitter Speed
-
-    // 4. 主合成 (1920x1080, 25fps, 12s)
-    var mainComp = proj.items.addComp("玻璃切片_主合成", 1920, 1080, 1, 12, 25);
-    var holder = mainComp.layers.addSolid([0.18, 0.22, 0.30], "替换为图片或视频", 1920, 1080, 1, 12);
-    var topStripe = mainComp.layers.add(jitterComp);
-    topStripe.blendingMode = BlendingMode.OVERLAY;
-
-    var blob = holder.property("ADBE Effect Parade").addProperty("CC Blobbylize");
-    blob.property("CC Blobbylize-0002").setValue(topStripe.index); // Blob Layer = #1
-    blob.property("CC Blobbylize-0003").setValue(5);               // Property: Lightness (核对枚举)
-    blob.property("CC Blobbylize-0004").setValue(7.8);             // Softness
-    blob.property("CC Blobbylize-0005").setValue(1.0);             // Cut Away
-
-    app.endUndoGroup();
-})();
-```
-
-> **注意**：`Card Wipe` 与 `CC Blobbylize` 在不同 AE 大版本中少量参数索引可能存在微小偏移；脚本执行后应遍历 `property(i).name` 二次核对 `Transition Completion = 0%`、`Rows = 1`、`Columns = 31`、`Property = Lightness` 与 `X Jitter Amount = 1.51`（推荐使用属性显示名匹配或执行后读回验证）。
+脚本通道可直接构建，无需界面操作。仅在缺少脚本通道且允许操作界面时，按 `ok-use → computer use（按控件重新截图核对）→ 模板或人工` 兜底。
 
 ## 7. 排错速查表
 
@@ -252,7 +221,7 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 
 | 异常现象 | 根因 | 解决方式 |
 | --- | --- | --- |
-| 条纹切缝错位、把一条渐变切成了两半 | `Card Wipe` 的 `列数 (Columns)` ≠ `拓展渐变` 内实际可见的条纹数量 | 放大预览数清画幅内条纹总根数（本例实测 `31`），把 `Columns` 改为完全相同的整数 |
+| 一条渐变被切成两半 | 周期或中心相位不对 | 暂把 X 量归零，对照步骤 2 复核列数、X 缩放及偶数列半周期偏移 |
 | 加了 `CC Blobbylize` 画面完全无折射 | 直接把带有 `Gradient Ramp` 效果的**未预合成纯色层**喂给 `Blob Layer` | 必须先将条纹与平铺效果**预合成**，并在 `Blob Layer` 下拉选择 `源 (Source)` |
 | 玻璃折痕平直、锯齿或凹凸方向诡异 | `Gradient Ramp` 设成了垂直方向或径向，或缩放时破坏了横向周期 | 确保为水平线性渐变、白左黑右（`200,540` 黑 → `0,540` 白） |
 | 加上 `卡片擦除` 后画面整片变黑或斜着翻过去 | 误改了 `过渡完成 (Transition Completion)` 大于 `0%` | 将 `过渡完成` 固定为 **`0%`**，仅靠 `位置抖动 → X 抖动量` 产生错位 |
@@ -262,9 +231,9 @@ tags: ["after-effects", "ae-vfx", "玻璃切片效果", "ae-native", "glass", "�
 
 ## 8. 商业级进阶扩展
 
-- **复刻片头 `[00:02]` 电影感长虹玻璃**：在主合成 `#1` 与 `#2` 下方或顶部新建调整图层，按需叠加轻度 `发光 (Glow)`、`曲线 (Curves)` 压暗暗部、`色差 / 通道偏移 (Shift Channels)`，即可做出类似商业宣传片封面的冷暖撞色玻璃墙。
-- **玻璃擦除入场转场**：给 `拓展渐变` 中 `基础条纹` 的水平位置加关键帧，或给 `抖动条纹` 的 `X 抖动量` 从 `3.0` 收到 `0.0`，同时把 `CC Blobbylize → Cut Away` 键入平滑缓动，可做出丝滑的长虹玻璃扫光入场。
-- **局部玻璃遮罩**：在主合成顶部对 `#1 抖动条纹` 画羽化矩形蒙版，并在 `#2` 层复制同一份蒙版控制效果作用域，即可实现人物主体清晰、背景被玻璃切片扭曲的分层景深感。
+- **复刻片头 `[00:02]` 电影感长虹玻璃**：在主合成最上方新建调整图层，按需叠加轻度 `发光 (Glow)`、`曲线 (Curves)` 压暗暗部、`色差 / 通道偏移 (Shift Channels)`，即可做出类似商业宣传片封面的冷暖撞色玻璃墙。
+- **玻璃入场**：先将 X 抖动量由 1.51 收到 0，得到等宽玻璃；若要露出完全清晰的原图，再把整套玻璃合成淡出到下方同步的干净片源。
+- **局部玻璃**：把完成的玻璃合成叠在同步原片上，只给上层合成加羽化蒙版，避免同时裁掉底图。
 
 ## 9. 验收清单
 

@@ -1,16 +1,22 @@
 ---
 name: ae-pingpong-effect
-description: "【纯AE原生/Particular · 制作乒乓球火焰光晕与粒子拖尾特效 / AE乒乓球特效 / 球类运动追踪】 在 After Effects 中为高速乒乓球对打视频制作火焰光晕与粒子拖尾特效：通过 AI 逐帧识别（或手动插值）生成空对象追踪点，绑定灯光 Emitter 驱动 Optical Flares 镜头光晕与 Trapcode Particular 烟火粒子尾迹，并附纯 AE 原生替代方案。触发关键词：AE乒乓球特效、球类运动追踪、高速小球追踪、火焰球拖尾、粒子尾迹、光晕追踪灯光、After Effects ping pong effect、ball tracking trail、Optical Flares track lights、Trapcode Particular emitter light。"
-tags: ["after-effects", "ae-vfx", "制作乒乓球火焰光晕与粒子拖尾特效", "ae-native", "trapcode-particular", "optical-flares", "粒子", "火焰"]
+description: "乒乓球追踪与火焰拖尾 / Ball Tracking Trail｜Trapcode Particular、Optical Flares 共用球心轨迹，按源时间戳写入空对象，处理遮挡、重复帧和出画。"
+tags: ["after-effects", "trapcode-particular", "optical-flares", "ball-tracking", "乒乓球", "火焰拖尾"]
 ---
 
 # AE 制作乒乓球火焰光晕与粒子拖尾特效
 
-`[需插件: Optical Flares (Video Copilot), Trapcode Particular (Maxon / Red Giant)]`
+## 快速复现
+![AE 实测：球心、光晕和转向处的延迟拖尾](images/script-preview.jpg)
 
-> **无第三方插件时的原生替代方案**：若环境未安装上述插件，可使用 AE 内置效果 **`ADBE Lens Flare`（镜头光晕）+ `ADBE Glo2`（发光）** 替代 Optical Flares，使用 **`CC Particle World`** 替代 Trapcode Particular，使用 **`ADBE Fractal Noise`（分形杂色）+ `ADBE Tint`（色调）** 替代 `Fire Loop` 循环火焰素材，完整对照见下文第 5 节。
+**[需插件: Trapcode Particular、Optical Flares（原片光晕）]** 先准备底片与球心轨迹。已有自动识别结果时直接用 `[合成秒数,x,y]` 坐标表，跳过图 02–03 的跟踪过程。
 
-本技能蒸馏自 AE 实战教程《【AE教程】AE制作乒乓球特效》（UP 主：AE胡老师，B站 `BV1HvmmzrE9g`），全部合成参数、色系、图层层级与效果值均经过本地逐帧 OCR 与像素采样核实。
+1. 从上到下放追踪空对象、粒子、光晕、`Emitter` 点光、火焰纹理与底片。球心数据写入无父级的 3D 空对象位置，Z=0，时间与空间均线性。点光取空对象位置。原片 Particular 用 Light(s)，430 粒/秒；Optical Flares 用 Track Lights，亮度 114。两层都用相加，火焰纹理也对齐球心。
+2. 无需操作跟踪面板。画面无缩放、无裁切、无相机投影差异时，也可把同一轨迹直接接到点发射器的三维位置和光晕的二维 `Position XY`，保留 `Center Position` 作为光学中心。不要同时加灯光偏移。末次确认后停发，让余粒自然消失。
+3. [可选 JSX 示例](scripts/build.jsx) 新建 960×540、25 fps、5 s 的俯视球台；`samples` 是原创轨迹，替换为同尺寸下按时间递增的连续可见段即可，不含图像识别。示例用直接坐标、短寿命暖色粒子和原生发光，省去实拍与 Fire Loop。检测到 Optical Flares 时使用默认二维光源；未安装时改用形状光斑。点光保留作跟随参照。
+4. **0.4 s** 看球心与暖光重合，**2.0 s** 看左侧反弹后旧尾消散，**4.6 s** 看出击方向与粒子轨迹。偏移先检查时间基准、坐标缩放和层变换；断尾先查发射率与运动继承。示例在 4.84 s 停发。
+
+原教程：AE胡老师《AE制作乒乓球特效》，B 站 `BV1HvmmzrE9g`。《【AE教程】AE制作乒乓球特效》（UP 主：AE胡老师，B站 `BV1HvmmzrE9g`），全部合成参数、色系、图层层级与效果值均经过本地逐帧 OCR 与像素采样核实。
 
 ![成片效果与实测色系总览](images/01_overview_showcase.jpg)
 
@@ -64,7 +70,9 @@ tags: ["after-effects", "ae-vfx", "制作乒乓球火焰光晕与粒子拖尾特
 - 球员白色衣服、胸前号码、球鞋反光与手臂高光极易触发特征误匹配；
 - 球经过球员脸部、球拍或白色球台边缘时会被遮挡，导致跟踪点瞬间飞掉。
 
-### 步骤二：AI 逐帧识别乒乓球并写入空对象
+### 步骤二：从坐标或逐帧检测结果写入空对象
+
+有坐标就从第 4 项开始。无变速且首帧对应合成 `t0` 时，`t = t0 + 源帧号 / 源帧率`；可变帧率直接用显示时间戳。画幅等比缩小且未裁切时，`x = x分析 × W合成 / W分析`，Y 同理。若分析图有黑边、裁剪或底片经过变换，先还原到源像素，再按底片当帧变换投影至合成。长时间不可见时分段收尾。
 
 ![AI 逐帧追踪工作流](images/03_ai_tracking_workflow.jpg)
 
@@ -92,7 +100,7 @@ tags: ["after-effects", "ae-vfx", "制作乒乓球火焰光晕与粒子拖尾特
    - **Positioning Mode**：`Track Lights`（追踪灯光）
    - **Track Light Options**：
      - `Select Lights`：`On`
-     - `Name Starts`：`Anything`（若场景有多个灯光，可改为 `Emitter` 精确限定）
+     - `Name Starts`：`Anything`（多灯时按插件可用的名称前缀筛选，确保只匹配目标灯光）
      - 勾选 `Use Light Intensity` 与 `Use Light Color`
 
 ### 步骤四：添加 Trapcode Particular 粒子火焰尾迹
@@ -125,42 +133,28 @@ tags: ["after-effects", "ae-vfx", "制作乒乓球火焰光晕与粒子拖尾特
 
 ## 5. 纯 AE 原生替代方案（无第三方插件）
 
-当目标机器未安装 Optical Flares 或 Trapcode Particular 时，按以下映射无损降级为纯 AE 原生效果：
+缺少插件时可按下表近似制作，光晕光学结构和粒子分布会变化：
 
 | 原教程插件 / 素材 | 原生替代 `matchName` / 名称 | 配置要点与表达式 |
 |---|---|---|
-| **Optical Flares** | `ADBE Lens Flare`（镜头光晕）+ `ADBE Glo2`（发光） | 图层混合模式设为 `Add`；将镜头光晕 `Flare Center` 绑定表达式：`thisComp.layer("乒乓球追踪点").transform.position` |
+| **Optical Flares** | `ADBE Lens Flare`（镜头光晕）+ `ADBE Glo2`（发光） | 图层混合模式设为 `Add`；将镜头光晕 `Flare Center` 绑定表达式：`var p=thisComp.layer("乒乓球追踪点").transform.position; [p[0],p[1]]` |
 | **Trapcode Particular** | `CC Particle World` | 将 `Producer -> Position X/Y/Z` 通过归一化表达式换算自空对象位置（X: `(pos[0]-width/2)/width`，Y: `(pos[1]-height/2)/width`），粒子类型选 `Faded Sphere`，开启 `Motion Blur` 与 `ADBE Glo2` 模拟拖尾 |
 | **Fire Loop 4.mov** | `ADBE Fractal Noise`（分形杂色）+ `ADBE Tint`（色调） | 为分形杂色添加圆形羽化蒙版并驱动 `Evolution` 动画，再用 `Tint` 将白色映射为 `#F09025`（亮橙）或 `#FAE335`（金黄），混合模式设为 `Add` |
 | **AI 逐帧追踪工具** | 手动关键帧 + `运动平滑器` | 在第 0–73 帧每隔 2–3 帧手动拖动空对象至球心，并在击球反弹拐点处逐帧精修，开启线性插值 |
 
 ---
 
-## 6. 供应商中立 AE MCP 执行规范
+## 6. 接口与核验
 
-任何兼容 ExtendScript / Adobe After Effects 的自动化 MCP 或代理执行本技能时，必须遵循以下规范：
-
-1. **优先使用 `matchName` 而非本地化显示名称**：添加与定位效果时严禁依赖中英文 UI 文本，统一优先使用内部 `matchName`：
-   - 镜头光晕：`ADBE Lens Flare`
-   - 发光：`ADBE Glo2`
-   - 分形杂色：`ADBE Fractal Noise`
-   - 色调：`ADBE Tint`
-   - 高斯模糊：`ADBE Gaussian Blur 2`
-   - 原生粒子：`CC Particle World`
-   - 变换位置属性：`ADBE Transform Group` → `ADBE Position`
-2. **第三方插件预检与回退**：在执行前先检查目标 AE 实例是否包含对应第三方插件 `matchName`；若检测缺失，自动切换至第 5 节的纯 AE 原生替代方案，并在结果报告中明确标注已启用原生降级。
-3. **关键帧与时间戳校验**：写入 `乒乓球追踪点` 位置关键帧时，按源素材时间基准换算 `time = frameIndex / sourceFps`（而非直接硬编码假设工程 fps 等于源 fps），写完后回读 `numKeys`、首尾帧坐标与 `keyInInterpolationType`。
-4. **合成与图层的非破坏性操作**：所有特效叠加均在新建纯色层（`黑色纯色 4`、`黑色纯色 6`）上完成，严禁直接覆盖或修改原始实拍底片图层。
-5. **私有 UI 三级退化链**：当需要操作仅限 GUI 的插件弹窗（如 Optical Flares 内部 Preset 预设面板或 Particular Designer）且当前环境无脚本 API 可达时，严格按以下三级顺序退化：
-   1. **`ok-use`**：优先调用结构化 UI 自动化定位控件与按钮；
-   2. **`computer use`**：若控件树不可访问，退化至基于截图坐标的桌面级键鼠操作；
-   3. **`模板/人工清单`**：若上述自动化均不可用或受系统权限限制，直接生成预配置参数清单与分步人工操作说明，交由用户在插件弹窗中一键确认。
+- 枚举效果并确认可添加。AE 24.6.2 属性清单中，`tc Particular-0581` 是第一系统的三维位置，`-0146` 是每秒粒子数，`-0013` 控制运动继承。示例将继承设为 0、寿命设为 0.34 s，避免尾迹追上球。光晕插件若已安装但二维位置字段无法识别，先核对当前版本的字段名与维数。
+- 批量写入后核对位置键数、首尾时间、击球前后一帧和重复帧。图 04 的源第 73 帧对应 60 fps 合成第 146 帧（起点为 0）。离场时给发射率写 0 并用保持插值切断，光晕和火焰同时收掉。
+- 只有需要自定镜片或 Designer 私有预设时才考虑 `ok-use` → `computer use`（截图定位，操作后回读设置和画面）→ 模板或人工调整。：若上述自动化均不可用或受系统权限限制，直接生成预配置参数清单与分步人工操作说明，交由用户在插件弹窗中一键确认。
 
 ---
 
 ## 7. 常见排查清单
 
-- **光晕不跟着球走**：检查 `Optical Flares` 的 `Positioning Mode` 是否设为 `Track Lights`，且 `Emitter` 灯光名称是否满足 `Name Starts` 规则。
+- **光晕不跟着球走**：直接坐标版先查 Position XY 表达式；灯光版检查 `Optical Flares` 的 `Positioning Mode` 是否设为 `Track Lights`，且 `Emitter` 灯光名称是否满足 `Name Starts` 规则。
 - **粒子出现一截一截断层**：球速过快时提高 `Particles/sec`（基准 `430`，可按实际球速上调至 `600–1200`），或在 `Particular` 的 `Physics / Emitter` 子项提高子采样。
 - **纯色层把原画面挡黑**：确认 `黑色纯色 4` 与 `黑色纯色 6` 的混合模式均已设为 **`相加 (Add)`**（或 `滤色 (Screen)`）。
-- **第 73 帧后效果停在半空**：在第 73 帧之后给 `Emitter` 的 `Intensity` 或两个特效层的不透明度 `Opacity` 打关键帧收尾归零。
+- **第 73 帧后效果停在半空**：检查停发键、火焰和光晕的出点。只关灯光强度无法停止直接取坐标的点发射器。

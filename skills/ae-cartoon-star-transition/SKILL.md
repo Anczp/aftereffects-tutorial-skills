@@ -1,14 +1,21 @@
 ---
 name: ae-cartoon-star-transition
-description: "【Particular · 卡通星星转场】 在 Adobe After Effects 中用 Trapcode Particular（点发射器 + 定向 + 35mm 双节点摄像机 + 空气湍流 + 精灵「随机-静止帧」双星子合成 + 渐变随机取色 + 上色 100%）搭配纯原生图层样式「描边」与「画笔描边」制作手绘卡通星星飘过转场/背景效果（AE cartoon star transition / sprite star particles / hand-drawn brush stroke outline）。适用于“AE 卡通星星转场”“手绘星星背景”“糖果色星星飘过”“白描边星星粒子”“Trapcode Particular 精灵星星”。"
-tags: ["after-effects", "ae-vfx", "卡通星星转场", "trapcode-particular", "transition", "cartoon"]
+description: "手绘白边星星转场 · Trapcode Particular / Cartoon Star Transition。双星图层随机定帧，定向喷射与空气湍流拉出斜向星流，原生画笔描边收边。"
+tags: ["after-effects", "trapcode-particular", "sprite", "transition", "brush-strokes", "星星转场"]
 ---
 
-# AE 卡通星星转场（Particular 双星精灵 + 渐变上色 + 手绘白描边）
+# 手绘白边星星转场 · Cartoon Star Transition
 
-> **[需插件: Red Giant Trapcode Particular（Maxon，菜单 `RG Particles and 3D → Trapcode Particular`） | 可选零插件原生替代: AE 原生「CC Particle World」或形状图层/预合成多层表达式]**
+## 快速复现
+![AE 实测：多色星形聚集、冲向中心、向右上散开](images/script-preview.jpg)
 
-用 **300×300 双星错帧子合成** 驱动 **Trapcode Particular 精灵粒子**，借助 **35mm 双节点摄像机斜视** 与 **空气湍流** 拉出由左下向右上飘散的 3D 透视星流；再通过 **「上色 100% + 继承渐变随机值」** 批量染出糖果粉紫/晴空蓝配色；最后仅靠 AE 原生 **图层样式「描边」** 与 **「画笔描边」** 完成厚白贴纸边与手绘蜡笔锯齿质感，保留透明通道（Alpha）可直接叠在任意镜头上方作为转场或背景。
+> **[需插件: Trapcode Particular]**　双星形状、相机、画笔描边和白边用 AE 原生功能。
+
+1. 透明小合成中画白色五角星和内凹六角星，各占一段，不重叠、无空帧。发射合成自上而下：斜视相机 → Particular 纯色层 → 隐藏双星合成。设点发射、定向、Y +90°、扩展 32%、空气湍流影响位置 36、缩放 30。
+2. 粒子选 Sprite，**精灵控件 → 图层**选双星合成的源，**随机－静止帧**固定单颗形状。上色 100%，随机旋转 100，大小随机 62%。先做画笔笔触，再包白边，透明叠在剪点上方。星形闪变先查采样和源内空帧，始终纯白先查上色。
+3. [可选 JSX 示例](scripts/build.jsx) 新建 960×540、25 fps、5 秒演示。内层用原创 180×180 双星、偏左发射点、速率 245、大小 37；三个不同种子的实例各 10 粒/秒，分别取原片三色，替代连续渐变随机取色。外层上方是画笔描边，下方为同源副本扩边 4 px 后填白，替代图层样式。保留透明空隙，不保证全屏遮切。
+
+检查 **0.4 s** 左下起喷，**2.0 s** 星流沿斜线展开，**4.6 s** 形状混排、粉紫与蓝色同时可见，放大确认白边包住笔触。
 
 ![卡通星星转场成品对比](images/01_final_effect_overview.jpg)
 
@@ -46,12 +53,12 @@ tags: ["after-effects", "ae-vfx", "卡通星星转场", "trapcode-particular", "
 | **Trapcode Particular** | `tc Particular`（常见菜单：`RG Particles and 3D → Trapcode Particular`） | **第三方插件（核心）** | 3D 空间定向发射、空气湍流、双星精灵随机静态切片、渐变随机上色 | 见下方「无插件原生替代方案」 |
 | 膨胀和收缩 / Pucker & Bloat | `ADBE Vector Filter - PB`（形状图层「添加」） | AE 原生 | 将纯白六角星的直边内收为卡通尖角星 | 无需替代 |
 | 双节点摄像机 / Two-Node Camera | AE 原生摄像机（35mm 预设） | AE 原生 | 倾斜视角制造左下→右上的 3D 纵深透视星流 | 无需替代 |
-| **图层样式 · 描边** / Layer Style: Stroke | `stroke/frameFX`（右键图层 → 图层样式 → 描边） | AE 原生 | 在所有星星外缘统一生成 `#FFFFFF` 贴纸白边（自动包住画笔锯齿） | 无需替代 |
+| **图层样式 · 描边** / Layer Style: Stroke | 右键图层 → 图层样式 → 描边 | AE 原生 | 在所有星星外缘统一生成 `#FFFFFF` 贴纸白边（自动包住画笔锯齿） | 无需替代 |
 | **画笔描边** / Brush Strokes | `ADBE Brush Strokes`（`效果 → 风格化 → 画笔描边`） | AE 原生 | 在星星边缘与填充色交界处制造手绘蜡笔笔触 | 无需替代 |
 
 ### 无 Trapcode Particular 的零插件原生替代方案
 
-若本机未安装 Red Giant Trapcode Particular，可按以下两套原生方案平替（视觉特征保留约 80%~90%，差异在于随机切片与湍流灵活性略弱）：
+若本机未安装 Red Giant Trapcode Particular，可按以下两套原生方案平替（随机采样、湍流和透视与原版有差异）：
 
 1. **方案 A · `CC Particle World`（`CC Particle World`）**：
    - 将粒子类型设为 `Textured QuadPolygon`（纹理四边形），指定 `合成 2` 作为纹理层（若需双星不闪变，建议拆成两层 `CC Particle World`，各读一张单星静帧子合成，各自设为不同 `Random Seed` 与颜色）。
@@ -78,11 +85,11 @@ tags: ["after-effects", "ae-vfx", "卡通星星转场", "trapcode-particular", "
 ```text
 合成 1（主合成，1920×1080 / 25fps / 30s，透明通道可用）
 ├── #1 摄像机 1（双节点摄像机，35mm 预设，手动倾斜营造左下→右上透视）
-└── #2 白色 纯色 1（1920×1080，实为 Particular 承载层，透明背景）
-    ├── 效果 1：Trapcode Particular
-    │   └── 精灵纹理来源 → 合成 2（随机-静止帧，剪辑数量 2，上色 100%）
-    ├── 效果 2：画笔描边（ADBE Brush Strokes，135° / 2.0 / 5 / 1.0 / 1.0）
-    └── 图层样式：描边（#FFFFFF，正常，外部，像素实测等效约 10~12 px）
+├── #2 白色 纯色 1（1920×1080，实为 Particular 承载层，透明背景）
+│   ├── 效果 1：Trapcode Particular，精灵读取 #3（随机静止帧，上色 100%）
+│   ├── 效果 2：画笔描边（ADBE Brush Strokes，135° / 2.0 / 5 / 1.0 / 1.0）
+│   └── 图层样式：描边（#FFFFFF，正常，外部，估计约 10~12 px）
+└── #3 合成 2（隐藏，保留为精灵源）
 
 合成 2（精灵单元子合成，300×300 / 25fps，工作区修剪至两段总长）
 ├── #1 形状图层 2（纯白六角星 #FFFFFF，无描边 + 形状「膨胀和收缩」负值尖角，占后段）
@@ -97,6 +104,7 @@ tags: ["after-effects", "ae-vfx", "卡通星星转场", "trapcode-particular", "
 |---|---|---|---|---|
 | #1 | `摄像机 1`（双节点摄像机） | — | — | `35mm` 预设（焦距 `35.00mm` / 视角 `54.43°` / 关景深）；手动旋转拉出斜向透视视角 |
 | #2 | `白色 纯色 1`（纯色层） | 正常（Normal） | 无 | 依次挂 `Trapcode Particular` + `画笔描边` + 图层样式 `描边`；黑底实为透明 Alpha |
+| #3 | `合成 2`（隐藏） | 正常 | 无 | 精灵图层的源；子合成内完成图形和错帧 |
 
 ---
 
@@ -185,7 +193,7 @@ tags: ["after-effects", "ae-vfx", "卡通星星转场", "trapcode-particular", "
    - **图层（Layer）**：选择 **`合成 2`**（面板中显示如 `3. 合成 2`）
    - **时间取样（Time Sampling）**：下拉选择 **`随机-静止帧（Random - Still Frame）`**
      - **[纠偏]** 自动转写字幕中出现的“精灵里面的空间”“飞机静止”均为语音误识别，真实选项名是 **`随机-静止帧`**。
-   - **剪辑数量**：`2`（对应两颗星形状）
+   - **剪辑数量**：图 05 灰显的 `2` 不控制随机静止帧。该模式按源帧取样；两段等长便于得到相近的出现概率。
    - **表面相机（Face Camera）**：**勾选**（确保所有星星永远正面朝向摄像机，不变成纸片细线）
    - **上色（Colorize）**：**从 `0%` 改为 `100%`**（**最关键开关！不改这一项，下一步渐变条完全不会生效**）
    - **颜色填充**：保持 `0%`
@@ -244,20 +252,11 @@ tags: ["after-effects", "ae-vfx", "卡通星星转场", "trapcode-particular", "
 
 ---
 
-## 自动化 Agent 实现边界
+## 脚本接口与版本差异
 
-### 供应商中立 AE MCP 规范
+`tc Particular` 第一系统的方向 `-0113` 选定向，`-0703` 选精灵（六项菜单最后一项），再给 `-0066` 写实际源层索引，`-0067` 选图 05 的第五项。`-0700` 控制上色，`-0070` 是单色；每个实例独立改 `-0230` 随机种子，避免不同颜色完全重叠。无需 Designer、私有渐变或菜单命令。脚本在一个撤销组内只新建内容。
 
-若通过支持 After Effects 脚本执行的 MCP 服务自动化构建本工程，须遵守以下中立规范：
-
-1. **只读探测优先**：创建任何合成前，先以只读方式探测当前项目状态、AE 版本与已安装效果清单，确认本机是否存在 `Trapcode Particular` 及其实际 `matchName`（常见为 `tc Particular`）。若本机缺失该插件，则自动切换至「原生替代方案」（如 `CC Particle World` 或多层形状表达式）并向用户说明差异。
-2. **脚本执行优先 `matchName`**：挂载与读写原生效果和形状修饰器一律使用语言无关的 `matchName`（`ADBE Brush Strokes`、`ADBE Vector Filter - PB`、`ADBE Vector Graphic - Fill`、`stroke/frameFX` 等），避免中英文 AE 界面差异导致属性定位失败。
-3. **Undo 还原点保护**：把创建双合成、绘制双星形状、添加摄像机、挂载效果与写入参数包裹在独立的撤销组（`app.beginUndoGroup(...)` / `app.endUndoGroup()`）中，确保单次撤销即可完整回滚，不覆盖用户原有工程内容。
-4. **帧预览闭环核验**：构建完成后，至少抽取 `0.5s`（起喷）、`4.0s`（铺展）与 `7.5s`（满屏终态）三个渲染帧进行视觉检查：① 视口中央不能出现多余的未隐藏静止大白星；② 星星必须同时存在五角星和六角尖角星两种形态且不闪变；③ 星星须成功染出渐变糖果色而非全白；④ 外缘须有清晰纯白贴纸边及手绘笔触锯齿。
-5. **插件私有 UI 三级退化链**：`Trapcode Particular` 的渐变编辑器、精灵纹理选取下拉框和部分新版参数在不同版本间可能无法直接通过标准 ExtendScript 属性稳定写入，遇此情况按三级退化处理：
-   - **第 1 级（界面精准自动化）**：通过 `ok-use` 定位效果控件面板中的 `Trapcode Particular` 参数行、渐变条色标与精灵弹窗，写入实测参数与色值；
-   - **第 2 级（视觉兜底交互）**：若插件自定义控件树不可访问，退化到 `computer use` 基于截图坐标交互完成颜色拾取、下拉框选择与摄像机旋转；
-   - **第 3 级（模板与人工清单）**：若无图形交互权限或脚本属性受阻，先用脚本搭好 `合成 1`/`合成 2`/双星错帧/摄像机/`画笔描边`/图层样式 `描边` 全套原生骨架，并输出一份人工复核参数清单（逐条列出 `Y轴旋转 +90°`、`时间取样=随机-静止帧`、`上色 100%`、`继承渐变随机值` 与三色标 Hex `#FDFDFD / #DA90FE / #8BD3F7`）。
+若要逐一匹配原渐变色标及图层样式，可选 `ok-use` → `computer use`（截图定位色标和描边参数，修改后截图回读）→ 模板或人工照图 06–07 调整。
 
 ---
 

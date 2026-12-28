@@ -117,7 +117,7 @@
 | 分形杂色 | 溢出 | `允许 HDR 结果` | `允许 HDR 结果` |
 | 分形杂色 | 复杂度 | `6.0` | `6.0` |
 | 马赛克 (`ADBE Mosaic`) | 水平块 / Horizontal Blocks | `151` | **`151`** ★终值 |
-| 马赛克 | 垂直块 / Vertical Blocks | `38` | **`38`** ★终值（横扁长方形像素块） |
+| 马赛克 | 垂直块 / Vertical Blocks | `38` | **`38`** ★终值（约 12.7×28.4 px 的竖长块） |
 | 马赛克 | 锐化颜色 / Sharp Colors | 未勾选 | **`☑ 已勾选`** ★终值（必开，消除模糊块边） |
 
 #### 底层：`timg.png 合成 1`（白色主体退场）
@@ -230,6 +230,6 @@
 | 提取 | Extract（转 Alpha 备用） | `ADBE Extract` |
 | Trapcode Form | Form | `tc Form` |
 | Trapcode Particular | Particular | `tc Particular` |
-| Deep Glow | Deep Glow | `PE Deep Glow`（以当前 AE 实例 `app.effects` 实查为准！） |
+| Deep Glow | Deep Glow | `PEDG`（Deep Glow 1.x；`PEDG2` 为另一效果，参数不可混用） |
 
-> 提醒：任何自动化脚本操作 AE 前，遵循 曲线编辑器 与 只读枚举 `app.effects` 约定先读全 `app.effects` 核对当前机器真实 `matchName` 和属性名，再分批写入可编辑关键帧；不要硬编码第三方插件私有参数索引。
+> 运行前用 `app.effects` 和 `canAddProperty` 核对版本。图层采样按合成内实时索引写入：`tc Form-0027` 数字纹理、`tc Form-0055` 明暗映射、`tc Particular-0115` 出生区域。切换菜单后重查字段并回读。

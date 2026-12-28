@@ -1,12 +1,20 @@
 ---
 name: ae-glowing-xmas-tree-particles
-description: "【Particular/Optical Flares · 绚丽圣诞树粒子 / 发光圣诞树 / 螺旋粒子圣诞树】 使用 After Effects 制作 3D 螺旋发光金色圣诞树粒子动画（含主体流光条纹 Streaklet、大小金色光斑、抠像雪花精灵粒子与顶部追踪灯光星芒光晕）。触发关键词：圣诞树粒子、发光圣诞树、螺旋粒子圣诞树、金色粒子树、雪花精灵粒子、圣诞开场、AE 圣诞特效、glowing christmas tree particles、spiral particle tree、Trapcode Particular christmas tree、Optical Flares track lights、AE holiday VFX。"
-tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular", "optical-flares", "particles", "粒子", "christmas"]
+description: "螺旋金丝圣诞树 | Trapcode Particular · Glowing Christmas Tree。3D 父子灯光收尖，条纹、金斑与雪花分层，Optical Flares 可选。"
+tags: ["after-effects", "trapcode-particular", "streaklet", "sprite", "light-emitter", "金丝圣诞树", "雪花"]
 ---
 
 # AE 绚丽圣诞树粒子
 
-`[需插件: Trapcode Particular, Video Copilot Optical Flares]`
+## 快速复现
+![AE 实测：金线沿锥面盘绕上升并点亮顶星](images/script-preview.jpg)
+
+**[需插件: Trapcode Particular] [可选: Video Copilot Optical Flares]**
+
+- 输入：一个 3D 空对象、一盏偏轴点光、一张有 Alpha 的雪花。先做灯光轨迹，再从下往上叠暗底、金丝、大小光斑、雪花、顶端星芒。空对象升高、绕 Y 转近三圈、同步缩小；灯光保持局部 X 偏移，切勿对灯光再做一次上升动画。
+- 每个 Particular 都跟同一盏灯。发射器选 Light(s) 时按当前 Light Naming 核对前缀；也可用 Point 的三维位置读取灯光世界坐标。主体速度与继承运动归零，光点略漂移。登顶前一帧维持发射量，到顶归零；生命要覆盖所需的展示窗口。雪花在预合成内提取后才给纹理槽采样。
+- [可选 JSX 示例](scripts/build.jsx) 在已打开工程中新建 960×540 / 25 fps / 5 秒示例，自绘黑底雪花并提取。调 `radius`、`turns`、`rise`（默认 193 px、3 圈、4 秒）。五个独立 Particular 点发射器读 `Emitter.toWorld`：三束偏移细粒子替代 Streaklet 菜单，两个实例做大小金斑。雪花实例按出生时间采样灯光投影，顶端持续跟踪并用原生 Glow 增亮，不调用 Sprite 或光晕预设面板。下文给出原教程的不同做法。
+- 示例验收：**0.8 s** 底圈分出细金丝；**2.4 s** 腰部收窄，雪花离开轨迹；**4.6 s** 星芒停在树尖，底圈仍在。若只见中心亮团，先查灯光父级、局部偏移、位置表达式和继承速度；若雪花有黑框，单看提取合成的 Alpha。
 
 源教程：**AE胡老师**《【AE教程】AE制作绚丽圣诞树粒子》（`BV17fUjzmEuG`）。本技能基于逐帧中文 OCR 与局部像素采样核验编写，严格区分视频录屏帧率与 AE 工程合成帧率。
 
@@ -18,8 +26,8 @@ tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular"
 | --- | --- | --- |
 | 视频录屏规格 | `1920×1080`，`30.00 fps`，`535.97 s` | 仅代表源视频封装参数，非 AE 工程帧率 |
 | AE 合成（`合成 1`） | `1920×1080`，像素比 `1.00`，**`25.00 fps`** | 实证取自项目面板（切勿误设为 30 fps） |
-| 合成时长 | `0:00:15:00`（15 秒） | 粒子生命值 `6 s`，确保收尖时底部螺旋仍留存 |
-| 必需第三方插件 | Trapcode Particular、Video Copilot Optical Flares | 详见文末「无第三方插件时的原生替代方案」 |
+| 合成时长 | `0:00:15:00`（15 秒） | 原例生命 `6 s`，若要从起点留满 15 秒需增加生命值 |
+| 第三方插件 | 主体用 Trapcode Particular | 原片的 Optical Flares 仅做顶端光晕，可省略 |
 | 内置原生效果 | 抠像 → 提取（`ADBE Extract`） | 用于去除雪花素材背景底色 |
 
 ## 像素采样真实配色（RGB / HEX）
@@ -55,15 +63,15 @@ tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular"
 
 1. 新建纯色层（示例命名 `par`），添加 **Trapcode Particular**。
 2. 发射器（Emitter）：
-   - **Emitter Type（发射器类型）**：`Light(s)`（灯光(s)），自动绑定 `发射器`。
-   - **Velocity / Velocity Distribution / Velocity from Motion / Emitter Size Z**：全部归 **`0`**（确保粒子牢牢吸附灯光路径，不四散）。
+   - **Emitter Type（发射器类型）**：`Light(s)`（灯光），命名前缀与 `发射器` 一致才会跟随。
+   - **Velocity / Velocity from Motion / Emitter Size Z**：归 **`0`**，使粒子留在路径上。Velocity Distribution 保留合法默认值即可，部分版本下限为 `0.01`。
    - **Particles/sec（粒子/秒）**：初调 `950` → 过渡 `580` → 终调加密至 **`1590`**，防止螺旋线条出现断层。
 3. 粒子（Particle）：
    - **Life [sec]（生命[秒]）**：**`6`**（Life Random `0%`）。
    - **Particle Type（粒子类型）**：**`Streaklet`（条纹）**。
    - **Streak Feather（条纹羽化）**：**`50.0`**。
    - **Streak Count（条纹数）**：初设 `7` → 终调 **`10`**。
-   - **Streak Size（条纹大小）**：初设 `3` → 终调加宽以增强丝带饱满度。
+   - **Streak Size（条纹大小）**：图 03 左下可见 `14`，与上方粒子大小 `71` 分开；条纹数和宽度按实际间距调。
    - **Size（大小）**：初设 `38.0` → 终调 **`71.0`**。
    - **Opacity（不透明度）**：`100.0`，Color 调整为暖金色（参考 `#ECD050`）。
    - 叠加方式：使用相加/叠加混合模式增强光线穿透感。
@@ -77,7 +85,7 @@ tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular"
    - 给予轻微发射速度与惯性，使光斑离开轨迹后缓缓散开并带有微动（避免完全静止）。
    - **Life**：**`6`** s；**Particle Type**：球体 / 羽化球体（羽化 **`50.0`**）。
    - **Size**：**`21.0`**，**Size Random**：**`19.0%`**。
-   - **Opacity**：`100.0`，**Opacity Random**：**`99.0%`**（产生自然的明暗闪烁与景深）。
+   - **Opacity**：`100.0`，**Opacity Random**：**`99.0%`**（产生粒子间明暗差，闪烁或真实景深需另设动画或相机）。
    - **Color**：偏暗金色（参考 `#C98F23` / `#A36E20`），避免喧宾夺主。
 2. **第 3 层（小光点）**：直接复制第 2 层，调小粒子尺寸、维持 `19.0%` 大小随机度与 `99.0%` 不透明度随机度，作为萦绕圣诞树周围的细碎星尘。
 
@@ -89,16 +97,16 @@ tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular"
    - **黑场（Black Point）**：**`112`**
    - **白场（White Point）**：**`255`**
    - 用于快速抠出干净的白色雪花轮廓。
-2. **关键避坑**：将雪花素材拖回主合成 `合成 1` 并将图层隐藏（小眼睛关闭），同时**务必关闭该层的「持续栅格化 / 小太阳」开关**，否则 Particular 读取纹理层时可能渲染异常或空白。
+2. **关键避坑**：将提取效果和素材一起预合成，确认透明背景后把新预合成拖回 `合成 1` 并将图层隐藏（小眼睛关闭），同时**务必关闭该层的「持续栅格化 / 小太阳」开关**，否则 Particular 读取纹理层时可能渲染异常或空白。
 3. 复制一层光斑粒子层作为雪花粒子层：
    - **Particles/sec**：**`20`**，**Emitter Size Z**：**`376`**。
    - **Velocity**：**`20.0`**，**Velocity Random**：**`20.0%`**，**Velocity Distribution**：**`0.5`**。
    - **Particle Type**：**`Sprite Colorize`（精灵着色）**。
    - **Texture Layer**：选择已抠像的雪花素材层；**Time Sampling**：`Random - Loop`（随机-循环播放），**Random Seed**：**`1`**。
-   - **Rotation Random（旋转随机）**：**`100.0`**，让雪花在飘散过程中各自缓慢旋转。
+   - **Rotation Random（旋转随机）**：**`100.0`**，分散初始朝向。若要持续自转，再加 Z 轴转速，例如 `20°/s`。
    - 保持 `Size Random: 19.0%`、`Opacity Random: 99.0%`。
 
-### 步骤 5：第 5 层 — 顶部星芒 Optical Flares 跟踪灯光
+### 步骤 5：第 5 层 — 顶部星芒 Optical Flares 跟踪灯光（可选）
 
 ![第5层 Optical Flares 跟踪灯光](images/06_layer5_optical_flares.jpg)
 
@@ -109,7 +117,7 @@ tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular"
    - **Brightness**：`100.0`
    - **Scale**：初始 `100.0`，末段可放大至 **`180.0`** 强化树顶之星视觉重心。
    - **Positioning Mode**：设为 **`Track Lights`（跟踪灯光）**。
-   - **Track Light Options**：`Select Lights` = **`On`**，`Name Starts With` = **`Anything`**，`Light Color Mix` = **`100.0%`**（自动锁定 `发射器` 灯光轨迹）。
+   - **Track Light Options**：`Select Lights` = **`On`**，`Name Starts With` = **`Anything`**，`Light Color Mix` = **`100.0%`**。`Anything` 仅在单灯时能唯一锁定，多灯工程改用名称前缀。
 
 ## 最终图层堆栈与无第三方插件原生替代方案
 
@@ -124,31 +132,14 @@ tags: ["after-effects", "ae-vfx", "绚丽圣诞树粒子", "trapcode-particular"
 | 顶部追踪灯光星芒 | Optical Flares | **镜头光晕**（`ADBE Lens Flare`）+ **发光**（`ADBE Glo2`） | 用表达式 `thisComp.layer("发射器").toComp([0,0,0])` 绑定 `Flare Center`，混合模式设为 `Add` |
 | 全局柔化辉光增强 | 内置叠加 | **发光**（`ADBE Glo2`）调整图层 | `Threshold` 约 `65%`，`Radius` 约 `60`，`Intensity` 约 `0.8` 提亮金色交叠处 |
 
-## 供应商中立 AE MCP 执行规范
+## 自动化边界
 
-自动化构建或改写本工程时，应遵循以下中立执行原则，不绑定任何单一 MCP 实现或私有脚本名：
-
-1. **优先使用 `matchName` 检索与添加效果及属性**：
-   - 抠像提取：`ADBE Extract`
-   - 发光增强：`ADBE Glo2`
-   - 镜头光晕：`ADBE Lens Flare`
-   - 变换属性组：`ADBE Transform Group`（下含 `ADBE Position`、`ADBE Scale`、`ADBE Rotate Y` 等）
-   - 第三方插件（Particular / Optical Flares）在不同版本安装包中 `matchName` 可能存在差异（如 `tc Particular`、`VIDEOCOPILOT OpticalFlares`），执行前应先枚举宿主已安装效果列表确认确切 `matchName`，不可硬编码猜测。
-2. **安全操作与可回滚**：创建/修改前先确认目标合成存在，以 `25.00 fps` 校验时间码转换（`秒数 × 25 = 帧数`），每完成一层即记录图层索引与属性读写结果。
-3. **表达式绑定替代硬坐标**：当需要将粒子发射器或光晕中心跟随 3D 灯光时，优先写入标准 ExtendScript / 表达式（如 `toComp([0,0,0])`），避免因分辨率或父子级变换导致坐标偏移。
-
-## 私有 UI 三级退化链
-
-当第三方插件内部对话框（如 Particular 的 Designer 面板、Optical Flares 的 Preset Browser）无法通过 `matchName` 或属性接口直接写入时，按以下三级顺序退化处理：
-
-1. **`ok-use`**：优先调用结构化 UI 自动化能力定位弹窗控件、预设列表与确认按钮，完成预设选择与关闭。
-2. **`computer use`**：若控件无标准无障碍树，退化至基于截图与坐标的桌面视觉交互完成点击/拖拽，并在操作后二次截图核验结果。
-3. **`模板/人工清单`**：若无桌面交互权限或弹窗受阻，跳过该内部 UI 动作，向用户交付带确切参数（预设类别、混合模式、关键帧数值）的人工点选清单与可复用工程模板说明。
+先检查能否添加 `tc Particular`，核对 `-0581` 三维位置、`-0146` 每秒数量、`-0013` 继承运动、`-0314` 条纹数量、`-0315` 条纹大小与 `-0066` 纹理源。条纹和精灵的类型菜单在不同代际有变化，不能根据旧版序号硬写。分组撤销，按上方三个时刻检查。仅在指定光晕预设等私有交互确有必要时，可选 ok-use → computer use（截图定位并回读）→ 模板或人工。
 
 ## 验收核查清单
 
 - [ ] 合成参数为 `1920×1080`、**`25.00 fps`**、时长 `0:00:15:00`。
 - [ ] `发射器` 灯光相对 `空 1` 具备 X 轴半径偏移，且 `空 1` 具备 Y 上移 + 缩放收尖 + Y 轴旋转关键帧。
-- [ ] L1 主体条纹层的速度、分布、从运动得速度与发射器 Z 大小均为 `0`，生命 `6 s`。
+- [ ] L1 主体条纹层的速度、从运动得速度与发射器 Z 大小均为 `0`，生命 `6 s`。
 - [ ] L4 雪花素材已应用 `ADBE Extract`（`112 / 255`），并在主合成中隐藏且**关闭小太阳（持续栅格化）开关**。
-- [ ] L5 光晕图层混合模式为 `Add`（相加），`Positioning Mode` 为 `Track Lights`，全程紧跟圣诞树顶点。
+- [ ] 若选用 Optical Flares，L5 光晕图层混合模式为 `Add`（相加），`Positioning Mode` 为 `Track Lights`，全程紧跟圣诞树顶点。

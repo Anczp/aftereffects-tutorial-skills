@@ -1,14 +1,23 @@
 ---
 name: ae-bw-impact-flash
-description: "【纯AE原生 · 原生黑白闪冲击帧与横向拉丝笔触】 在 Adobe After Effects 中 100% 原生零第三方插件制作「黑白闪冲击帧 / 横向笔触拉丝」风格效果：底层用「色调 (Tint) + CC Threshold (Blend w. Original 38%)」保留灰阶层次，上层用「普通阈值 (Threshold) + 提取 (Extract)」抠白留黑并用蒙版圈定局部拉丝区域，再引用隐藏的「分形杂色 (Fractal Noise) 条纹预合成」作为「置换图 (Displacement Map)」驱动纯横轴笔触撕裂。适用于动漫剪辑、PvP Montage、卡点爆发、Impact Frame 风格化转场。"
-tags: ["after-effects", "ae-vfx", "原生黑白闪冲击帧与横向拉丝笔触", "ae-native"]
+description: "在 AE 制作黑白闪冲击帧（Impact Frame）：Tint 与随附 CC Threshold 保留灰阶，普通阈值加提取抠出局部黑块，用横向分形条纹驱动 Displacement Map 拉出细笔触。"
+tags: ["after-effects", "ae-native", "impact-frame", "threshold", "fractal-noise", "displacement-map", "黑白闪", "横向拉丝"]
 ---
 
 # AE 原生黑白闪冲击帧与横向拉丝笔触（ae-bw-impact-flash）
 
-> **插件需求标注**：`[纯 AE 原生 · 零第三方插件]`（`Tint / CC Threshold / Threshold / Extract / Fractal Noise / Displacement Map`） ｜ 分类：**纯 AE 原生**
+## 快速复现
+**[纯 AE 原生]**
 
-本技能完全基于 **After Effects 内置效果（零第三方插件）**，将普通静态截图或视频帧快速转化为具有「柔和灰阶层次 + 局部横向拉丝笔触」的黑白闪冲击帧（Impact Frame）质感。所有参数均经过源视频 `1920×1080` 无损逐帧放大目检核验。
+![AE 实测：击中前一帧、黑白横拉峰值与三帧后回落](images/native-preview.jpg)
+
+**依赖：AE 原生效果及随附的 CC Threshold。** 准备一帧明暗分明的图或视频，主体与暗背景相连时先分离。按 25 fps 搭建三个同尺寸图层，从上到下为局部墨块、灰阶底图、隐藏条纹图：
+
+1. 先做底图：Tint 100% → CC Threshold 127.5、混回原图 38%，预合成。复制到底图上方，圈住局部暗面，加普通 Threshold 128 → Extract 明亮度、黑场 0 / 白场 63，再连蒙版一起预合成。独看上层，应只剩透明底上的黑块。
+2. 底部放独立条纹预合成：纯色 → Fractal Noise，对比度 302、亮度 −37，关统一缩放，宽 816 / 高 7，演化每秒 180°。关掉这层可见性。在上层挂 Displacement Map，引用底部预合成，水平 48、垂直 0、扩展输出开。
+3. [可选 JSX 示例](scripts/build.jsx) 在已有工程中新建 1280×720、5 秒的 `Impact / Slipstream`。用原创折面闪电与日轮代替人物，彩色底片上定格切入三次黑白闪；中段延长到 16 帧方便检查。`hits` 控制帧区间（不含结束帧），`peak` 控制最远拉距，`stripeHeight` 控制线粗。
+
+**看主合成**：1.96 s 彩色蓄力，2.00 s 切黑白、右侧横向拉开 120 的峰值，2.12 s 收到 48，灰阶底图仍清楚。若无拉丝，先看 `04 Ink` 是否只剩局部黑块、`05 Stripes` 是否为细横纹，再核对 `06 Impact` 的置换源和垂直值。下文图中时间为教程录屏时间。
 
 ![参考目标与三层合成总览](images/01_overview_and_architecture.jpg)
 
@@ -25,13 +34,13 @@ tags: ["after-effects", "ae-vfx", "原生黑白闪冲击帧与横向拉丝笔触
 | 演示主合成规格 | `920×698`，`25.00 fps`，`00:00:10:00`（源素材为静态 PNG 截图，方形像素 `1.00`） |
 | 条纹置换图预合成规格 | `1920×1080`，`25.00 fps`，内含 `1920×1080` 淡灰色纯色层（`淡灰色 纯色 3`） |
 | 颜色深度 | `8 bpc` |
-| 插件依赖 | **零第三方插件（100% AE 原生内置效果）** |
+| 插件依赖 | AE 原生与随附 CC Threshold，无需另装插件 |
 
 > 实战适配说明：演示工程的 `920×698` 来自作者导入的 QQ 截图尺寸。制作正式 `1920×1080` / `2560×1440` 成片时，只需把主体与置换图预合成保持同尺寸（如 `1920×1080`），并按比例微调「最大水平置换」与分形杂色「缩放宽度 / 高度」。
 
 ---
 
-## 2. 依赖清单（100% AE 原生）
+## 2. 依赖清单（AE 内置与随附效果）
 
 | 中文效果名 | 英文效果名 | 菜单路径（中 / 英） | 作用 |
 | --- | --- | --- | --- |
@@ -187,26 +196,18 @@ tags: ["after-effects", "ae-vfx", "原生黑白闪冲击帧与横向拉丝笔触
 
 ---
 
-## 6. 供应商中立 AE MCP 自动化边界
+## 6. 脚本值与面板值
 
-> 本效果 **100% 为 AE 原生功能，零第三方插件**，**完全可以通过 ExtendScript / JSX 脚本化自动生成全部合成、图层、纯色、效果、参数与关键帧**。不依赖任何特定 MCP 供应商或私有工具名。
+附件以 AE 24.6.2 的属性顺序为准。下表序号指 `effect.property(i)`；面板按教程 8 bpc 读数，不要把两种单位混用。
 
-### 6.1 推荐执行层级（通用能力边界）
+| 效果 matchName | 脚本写法与核对点 |
+| --- | --- |
+| `ADBE Tint` → `CC Threshold` | Tint 第 3 项写 100。CC 第 1 项写 `0.5`（面板 127.5）；第 4 项按属性量程写入 38%（上限为 1 时写 `0.38`，百分数量程写 `38`）。混回的是去色后的图。 |
+| `ADBE Threshold2` → `ADBE Extract` | 普通阈值第 1 项同样写 `0.5`（面板整数 128）。提取第 1 项是自定义直方图，跳过；第 2～4 项依次为明亮度 `1`、黑场 `0`、白场 `63`，后两项用 0～255 刻度。 |
+| `ADBE Fractal Noise` | 第 9 项先写 `0`，再写第 11、12 项宽高。演化在第 24 项，matchName 后缀是 `-0023`。 |
+| `ADBE Displacement Map` | 层序确定后第 1 项写隐藏条纹层的实际 `index`；第 3、5 项分别为水平、垂直距离，第 8 项为扩展输出。源设为预合成，内部纯色层保持可见。 |
 
-1. **首选：AE 脚本执行能力（ExtendScript / JSX）**
-   - 可一键全自动完成：创建主合成 / `Base_BW` / `Stroke_Mask` / `Fractal_Map` 三个预合成；添加 `Tint`（`ADBE Tint`）、`CC Threshold`（`CC Threshold`）、`Threshold`（`ADBE Threshold2`）、`Extract`（`ADBE Extract`）、`Fractal Noise`（`ADBE Fractal Noise`）、`Displacement Map`（`ADBE Displacement Map`）；设置全部核验数值（`Blend w. Original=38`、`White Point=63`、`Contrast=302`、`Brightness=-37`、`Uniform Scaling=0`、`Scale Width=816`、`Scale Height=7`、`Max Horizontal Displacement=48`、`Max Vertical Displacement=0`、`Expand Output=1`）；绑定 `Displacement Map Layer` 指向 `Fractal_Map` 层；给 `Evolution` 添加 `0° → 360°~458°` 线性关键帧或 `time * 180` 表达式；将 `Fractal_Map` 的 `enabled` 设为 `false` 隐藏。
-   - **唯一无法仅靠固定数值自动拍板的内容**：人物精准抠像轮廓与「局部拉丝区蒙版」的审美形状（可先默认生成全图或中心矩形占位蒙版，或由视觉分析后写入贝塞尔顶点）。
-2. **次选：桌面/UI 自动化能力（`ok-use` → `computer use`）**
-   - 仅在 AE 未开放脚本通道，或需要操作 `Roto Brush` 交互式刷取人物轮廓、可视化微调钢笔蒙版节点时使用。优先顺序：`ok-use` 控件级操作 → `computer use` 图像点击兜底。
-3. **人工兜底**
-   - 对复杂头发丝/武器边缘的人物抠像精修，以及根据镜头动势手动调整局部拉丝钢笔蒙版范围与冲击帧切入拍点（通常 `2~6` 帧）。
-
-### 6.2 自动化校验建议
-
-- 脚本创建完毕后，建议通过无损渲染单帧截图检查：
-  1. 底层是否存在灰阶过渡（非死黑死白）；
-  2. 上层是否仅在蒙版局部产生纯水平拉丝（无垂直撕裂）；
-  3. 隐藏 `Fractal_Map` 层后，主合成画面仍能看到明显的横向置换效果。
+换镜头时在 `02 Colour` 中替换画面，按暗部位置重画 `04 Ink` 内蒙版；示例没有自动抠像或识别击打帧。脚本通道不可用时，可选 `ok-use` → `computer use`（按控件操作，每步重截图确认）→ 复用模板或人工调整。
 
 ---
 
@@ -246,4 +247,4 @@ tags: ["after-effects", "ae-vfx", "原生黑白闪冲击帧与横向拉丝笔触
 - [ ] **置换源正确且隐藏**：`合成 1` 为独立预合成、内部含动态 `Fractal Noise`、`主合成` 中眼睛已关闭；`置换图` 源确实指向 `合成 1` 而非底图。
 - [ ] **纯横轴拉扯且不裁边**：`最大垂直置换 = 0.0`、`最大水平置换 = 48.0`（按分辨率等比调整）、`扩展输出` 已勾选。
 - [ ] **混合模式核对**：主合成三层混合模式均为 `正常 (Normal)`，无额外冗余叠加。
-- [ ] **文档路径合规**：本文件所有配图均使用 `images/...` 相对路径，无任何本地盘符路径或私有工具名。
+- [ ] **切闪核对**：逐帧检查切入前、峰值和回落，彩色与黑白版本应对齐，切口没有半透明叠帧。

@@ -1,17 +1,33 @@
 ---
 name: ae-anime-op-light-rays
-description: "【Particular/Form · 动漫 OP 光线三镜头】 在 Adobe After Effects 中复刻《刀剑神域 Alicization》风格三大动漫 OP 粒子光线镜头：镜头一「穿梭冲屏光流线」（Trapcode Particular 定向 X=180° + 速度 500 + Aux 连续拖尾刀刃曲线 + #2589B3 Add）、镜头二「高密度 AI 大脑/星云粒子球」（Trapcode Form 单层球壳 1000×200 + 分形场 Displace 200 + #77DDFF + 原生发光 AB 色 + 反向 Alpha 圆遮罩）、镜头三「三层方形数字光柱」（3 层 Trapcode Particular 差异种子/尺寸/速度 + Inherit Main Velocity 控距 + 顶层调整图层原生发光染琥珀金 #C58427 至暗赤红 #9B1A17）。含全参数核验速查表、10 张原帧高清标注图、中英对照、口播与面板纠偏、插件替代思路、排错表与自动化三级链。适用于动漫 OP 光线、穿梭隧道、粒子星云球、数字方点光柱、Alicization 风格特效。"
-tags: ["after-effects", "ae-vfx", "动漫 OP 光线三镜头", "trapcode-particular", "trapcode-form", "trapcode-starglow", "粒子", "anime"]
+description: "冲屏蓝光、星云球与金红方点光柱 · Trapcode Particular + Form / Anime OP Light Rays。用 Aux 拖尾、分形球壳和原生 Glow 分镜调色。"
+tags: ["after-effects", "ae-vfx", "trapcode-particular", "trapcode-form", "aux", "glow", "动漫光线", "粒子球"]
 ---
 
-# AE 动漫 OP 光线三镜头（《刀剑神域 Alicization》风）
+# AE 动漫 OP 光线三镜头（Anime OP Light Rays）
 
-> **插件依赖声明**：
-> - **`[需插件: Trapcode Particular]`**（镜头一 × 1 层；镜头三 × 3 层）
-> - **`[需插件: Trapcode Form]`**（镜头二 × 1 层）
-> - **`[需插件: Trapcode Starglow (可选)]`**（原片口播曾提及；逐帧核验面板实测**未使用** Starglow，而是使用 **`[AE原生]` 发光 (`Glow`)** 实现 A/B 双色光晕。若需要十字/星芒拉丝可另行叠加 Starglow）
+## 快速复现
+![AE 实测：冰蓝冲屏射线、青色球壳、分段光柱](images/script-preview.jpg)
 
-本 Skill 完整提炼 B 站 19 分钟长教程《【ae教程】动漫op光线》中的 **3 套独立可复用镜头**：
+> **[需插件: Trapcode Particular + Trapcode Form]** ｜ 摄像机、轨道遮罩和双色 Glow 为 AE 原生。
+
+无需外部素材。把三个独立镜头做成预合成，在主合成顺次剪接，背景用近黑色。各镜头从上到下：
+
+| 示例时间 | 层序与采样 | 应看到什么；异常先查 |
+| --- | --- | --- |
+| `1.00 s` | 冰蓝 Glow 调整层 → Particular → 三层 `Needles` → 隐藏的蓝色收尖贴图 → 24 mm 相机。Directional，X 180°，速度 500，Aux 连续 200/s、寿命 0.5 秒。 | 蓝色长针从中心向四周加速冲出。只见圆点先查 `Needles` 的可见性与缩放键，再核对 Aux 采样。 |
+| `2.40 s` | 羽化圆形 Alpha 源 → Form + 原生 Glow → 相机。Sphere - Layered 只留一层，先调分形位移再挖中心。 | 冰蓝球壳内部有暗孔，外缘有褶皱。若只剩实心圆，查反向 Alpha 和球层数。 |
+| `4.60 s` | 金红 Glow 调整层 → 细线、碎点、粗柱三层 Particular → 三层 `Columns` → 隐藏白方块 → 相机。三层 Aux 由上至下 50、8、6/s。 | 方点间有向外加粗的分段长柱。只见方点先查 `Columns`；颜色发白先查 Glow 的 A/B 模式。 |
+
+[可选 JSX 示例](scripts/build.jsx) 新建 960×540、25 fps、5 秒主合成，切点 1.64、3.32 秒。原教程用粒子拖尾成线；示例保留真实粒子层，另加可关闭的原生形状层，避免 Aux 在部分版本中只显示点状采样。下文分步手册保留原片参数，示例差异如下：
+
+- **首镜**预滚 0.76 秒。主粒子 48/s、大小 1.5；Aux 用 0.52 秒的缩放贴图近似刀刃曲线。每层 `Needles` 布置 32 根两端收尖的蓝色长针。全局 Glow 阈值 24%、半径 10、强度 1.35，A/B 为 `#81EEFF` / `#0F52B8`。
+- **中镜**单层 Form 球壳 320×80，位移 72、Y 旋转 0°→52°，Glow 半径 6。中心反向遮罩半径 103 px、羽化 21 px。
+- **末镜**预滚 1.24 秒。白方块 Sprite 配 Aux Square；由上至下主粒子 20/20/55 个每秒、大小 1/1.5/2。每层 `Columns` 有 24 列，每列五段矩形，由内向外增宽、拉长、加大间距。全局 Glow 阈值 54.1%、半径 12、强度 3.3，沿用原片金红 A/B 色。
+- **调速度与密度**：两镜各三层形状围绕 `(480,270)` 相加，错开 14 帧，42 帧一轮。第 0、10、23、34、41 帧的缩放为 7%、28%、73%、140%、234%，首尾透明。等比例拉伸缩放和不透明度键可改变冲屏速度；单独降低一层不透明度可稀疏光束。单看 Particular 时关闭这三层即可。
+
+### 三个镜头的分工
+
 1. **穿梭冲屏光流线**：单层定向 `Particular` 迎面冲屏 + 刀刃形 `Aux` 拖尾 + 倒放反向穿梭；
 2. **高密度星云粒子球**：单层 `Form` 球壳高密度 `1000×200` + 分形场褶皱 + 反向 `Alpha` 圆遮罩边缘光环；
 3. **多层方形数字光柱**：3 层 `Particular` 拆分粗方柱 / 小碎点 / 中心细线 + 全局 `Glow` 统一染琥珀金红。
@@ -25,12 +41,12 @@ tags: ["after-effects", "ae-vfx", "动漫 OP 光线三镜头", "trapcode-particu
 | 项目 | 实测信息 |
 | --- | --- |
 | 教程作者 | B 站 UP 主 **AE胡老师**（`https://space.bilibili.com/360442264`） |
-| 教程标题 | `【ae教程】动漫op光线`（BV 号待补录） |
+| 教程标题 | `【ae教程】动漫op光线`（来源以标题识别） |
 | 源视频规格 | `1920 × 1080`，时长 `1160.7s`（`19:21`），源编码 `30 fps` |
 | AE 合成实测 | `合成 1` / `合成 2` / `合成 3` 均为 `1920 × 1080`、**`25.00 fps`**（总时长未露出） |
 | 必备插件 | **`[需插件: Trapcode Particular]`**、**`[需插件: Trapcode Form]`** |
 | 原生效果 | **`[AE原生]`** `双节点摄像机 (24mm)`、`发光 (Glow · A/B 双色)`、`椭圆蒙版 (Mask)`、`轨道遮罩 (Alpha 反转)`、`时间反向层` |
-| 可选插件 | **`[需插件: Trapcode Starglow (可选)]`**（原片未加载，按需增强星芒感） |
+| 调色依据 | 图 07、09 用原生 Glow；Starglow 只适合额外做星芒。 |
 
 ---
 
@@ -121,13 +137,13 @@ tags: ["after-effects", "ae-vfx", "动漫 OP 光线三镜头", "trapcode-particu
    - `Opacity`：`100`；**`Opacity Random`**：**`100%`**。
    - `Color`：`Solid Color` → **`#77DDFF`**（`RGB 119, 221, 255` / `HSB 195°, 53%, 100%`）。
    - **`Blend Mode`**：改为 **`Add`**（相加）。
-5. **`[AE原生]` `[必做]` A/B 双色发光（Glow）**（或按需加 **`[需插件: Trapcode Starglow (可选)]`**）
+5. **`[AE原生]` `[必做]` A/B 双色发光（Glow）**
    - 为 `白色 纯色 3` 添加 `效果 → 风格化 → 发光 (Glow)`：
      - `发光基于`：`颜色通道`；`发光阈值`：**`18.8%`**；`发光半径`：**`10.0`**；`发光强度`：**`1.0`**；
      - `合成原始项目`：`后面`；`发光操作`：`相加`；
      - `发光颜色`：**`A 和 B 颜色`**（`锯齿 A>B`，中点 `50%`，循环 `1.0`）；
      - `颜色 A`：**`#7AEDFB`**（亮冰青）；`颜色 B`：**`#063894`**（深海蓝）；`发光维度`：`水平和垂直`。
-   - *可选星芒增强*：若想要更尖锐的十字放射星芒，再叠加 **`[需插件: Trapcode Starglow (可选)]`**（低强度、青蓝 A/B 色预设）。
+   - *可选星芒增强*：若想要更尖锐的十字放射星芒，再叠加 `Trapcode Starglow`（低强度、青蓝 A/B 色预设）。
 6. **`[AE原生]` `[必做]` 中心镂空，仅留发光边缘轮廓**
    - 在 `白色 纯色 3` **上方**新建纯色层 `白色 纯色 4`。
    - 用椭圆工具在球体中心画**圆形蒙版 (`Mask`)**，适当拉高 `Mask 羽化`（具体像素直径与羽化值原片未露出，以刚好遮住内芯、柔和过渡到外圈光环为准）。
@@ -144,7 +160,7 @@ tags: ["after-effects", "ae-vfx", "动漫 OP 光线三镜头", "trapcode-particu
 2. **`[需插件: Trapcode Particular]` `[必做]` 层 4：主光柱层（粗方柱）**
    - `Emitter`：`Point`、`Directional`、`X Rotation = 0x+180.0°`、`Spread = 20.0%`、`Particles/sec =` **`100`**、`Velocity =` **`400.0`**、`Random Seed =` **`100000`**。
    - `Particle`：`Life = 10.0s`、**`Particle Type = Square`**（正方形）、**`Size = 3.0`**、`Color = #FFFFFF`、`Blend Mode = Normal`。
-   - `Aux System`：`Emit = Continuously`、**`Particles/sec = 6`**（起初 `5`，**刻意压低**以免粘成实线！）、**`Inherit Main Velocity = 67`**（`0 → 59 → 67`，拉宽方块透视间距！）、`Life = 0.5s`、**`Feather = 0`**、**`Size = 3.0`**（与主粒子等宽）。
+   - `Aux System`：`Emit = Continuously`、**`Particles/sec = 6`**（起初 `5`，**刻意压低**以免粘成实线！）、**`Inherit Main Velocity = 67`**（原片从 `0 → 59 → 67` 调整跟随程度；此值越高，子粒子越贴近主粒子，间距还受透视与发射率影响）、`Life = 0.5s`、**`Feather = 0`**、**`Size = 3.0`**（与主粒子等宽）。
 3. **`[AE原生]` `[必做]` 层 1：顶层调整图层统一发光染金红**
    - 在粒子层上方新建**调整图层 `调整图层 1`**，添加 **`[AE原生]` `发光 (Glow)`**：
      - `发光基于`：`颜色通道`；**`发光阈值`**：**`54.1%`**；**`发光半径`**：**`20.0`**；**`发光强度`**：**`3.3`**；
@@ -187,7 +203,7 @@ tags: ["after-effects", "ae-vfx", "动漫 OP 光线三镜头", "trapcode-particu
 | 镜头一光流线前端有生硬白点球 | 主粒子 `Size 2.0 / Opacity 100` 仍可见 | 将主 **`Particle → Opacity`** 改为 **`0`**（先预览确认 Aux 仍正常发射） |
 | 镜头二球体太密成实心白疙瘩 | 保留了 `Sphere Layers = 3`，或 `Y=500` 未降，或 `Opacity Random=0` | `Sphere Layers` 改 **`1`**，`Particles in Y` 降至 **`200`**，`Opacity Random` 拉满 **`100%`** |
 | 镜头二中心没镂空，反而只剩中心圆 | 轨道遮罩误选 `Alpha 遮罩` | 切换为 **`Alpha 反转`**（Inverted Alpha Matte） |
-| 镜头三变成实心细线，没有方形数字块感 | 主层 `Aux Particles/sec` 套用了镜头一的 `200+` | 主层 `Aux Particles/sec` 压低到 **`5~6`**，改调 **`Inherit Main Velocity = 59~67`** 拉开间距 |
+| 镜头三变成实心细线，没有方形数字块感 | 主层 `Aux Particles/sec` 套用了镜头一的 `200+` | 主层 `Aux Particles/sec` 压低到 **`5~6`**，改调 **`Inherit Main Velocity`** 控制跟随量，仍粘连时降低继承值 |
 | 镜头三三层叠加后粒子几乎全重叠 | 复制层未修改 `Random Seed` | 依次错开为 **`100000` / `100830` / `101740`**（任意不同整数即可） |
 | 镜头三颜色发死、发灰或缺少琥珀金层次 | 把 `Glow` 分别加在单层且强度偏低，或未改 `A 和 B 颜色` | 在 3 层上方建**统一调整图层**，设 `发光阈值 54.1%`、`强度 3.3`、`A #C58427 / B #9B1A17` |
 
@@ -202,12 +218,8 @@ tags: ["after-effects", "ae-vfx", "动漫 OP 光线三镜头", "trapcode-particu
 
 ---
 
-## 八、自动化执行边界（三级链，供应商中立）
+## 八、脚本参数与版本检查
 
-1. **第一级 · 界面与脚本自动化接口（如 `ok-use`）**：
-   - 自动新建 `1920×1080 / 25fps` 合成、`24mm` 双节点摄像机、纯色层、调整图层、添加 `[AE原生] 发光 (Glow)` 与基础 `Mask`、`Track Matte`（Alpha 反转），并批量写入常规图层变换与关键帧。
-   - 对 `Trapcode Particular` / `Trapcode Form` 的部分扁平数值（如 `Particles/sec`、`Velocity`、`X Rotation`、`Size`、`Random Seed`）可在已安装插件的前提下按属性 matchName/界面名称尝试读写。
-2. **第二级 · 桌面视觉操控（`computer use`）**：
-   - 当插件面板存在折叠组、自定义绘图控件（如 **镜头一 `Aux → Size over Life` 刀刃曲线**）、拾色器对话框或特定版本私有属性无法通过脚本写入时，切到视觉操控逐项展开面板点选、`拖曲线` 与截图复核。
-3. **第三级 · 模板 / 人工核对清单**：
-   - 将本 Skill 中 `references/parameter-sheet.md` 的终值表交给人工在 AE 面板逐项复核（重点检查：`Size over Life` 曲线弧度、`Mask` 直径与羽化、3 层 `Seed` 与 `Inherit Main Velocity` 手感、以及未露出项的视觉比例微调）。
+- 在撤销组内创建新合成，先查插件和菜单范围。图 03、04 的 Directional、Continuously 分别对应 `tc Particular-0113` 第 2 项、`-0148` 第 3 项。Aux 的贴图和时间采样是 `-0542`、`-0543`，与主粒子分开。0.52 秒贴图在第 4 帧达最大尺寸、第 12 帧收尖，可直接改缩放键调整峰值。
+- Form 的 `-0003` 第 3 项是分层球，`-0009` 控制层数。先指定球再改密度；发光阈值 `ADBE Glo2-0002` 按 255 换算，18.8% 与 54.1% 分别约为 48 和 138。最后按上表三帧检查。
+- 如需精调原版自绘曲线，可选 `ok-use` → `computer use`（按当前截图定位，调整后回读并复核成片）→ 模板或人工按图 04 修正。

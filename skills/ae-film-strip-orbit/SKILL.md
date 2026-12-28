@@ -1,18 +1,23 @@
 ---
 name: ae-film-strip-orbit
-description: "【纯AE原生 · 制作胶卷环绕 / 胶片缠绕 / 照片环绕】 在 Adobe After Effects 中纯原生制作胶卷环绕/照片胶片 3D 圆柱环绕遮挡效果（Film Strip Orbit / CC Cylinder Photo Wrap）。触发词：胶卷环绕、胶片缠绕、照片环绕、圆柱环绕、CC Cylinder、前后交错环绕、Alpha 轨道遮罩填充、Outside Inside 分层、film strip orbit、photo carousel cylinder、film wrap around subject、After Effects orbit animation。"
-tags: ["after-effects", "ae-vfx", "制作胶卷环绕", "ae-native", "film-strip", "胶片", "胶卷", "3d"]
+description: "用 AE 随附的 CC Cylinder 制作胶卷环绕、照片绕物与前后遮挡（Film Strip Orbit）。在透明长条排片，拆成 Outside 和 Inside 夹住主体，同步转角，调亮背光面。"
+tags: ["after-effects", "ae-native", "cc-cylinder", "film-strip", "photo-wrap", "胶卷环绕", "前后遮挡"]
 ---
 
 # AE 制作胶卷环绕（Film Strip Orbit）
 
 
 > 来源教程：B站 **AE胡老师**《【AE教程】AE制作胶卷环绕》（`BV1JeU7z9Efz`）
-`[纯 AE 原生]`
 
-本教程完全基于 After Effects 内置 Cycore Effects 透视效果 **CC Cylinder**（`matchName`: `CC Cylinder`）实现，**不需要任何第三方插件**。
+**[纯 AE 原生]** 使用随附的 CC Cylinder。
 
-> **原生替代方案**：如果目标环境需要更真实的多边折线或带厚度的 3D 胶片，也可在纯原生 AE 中使用多个 3D 图层围绕空对象按等角圆周排布（每张图 `anchorPoint` Z 轴偏移半径后绕 Y 轴均分旋转），或使用表达式将多张照片链接到同一旋转空对象控制器；但对于快速制作连续无缝的胶卷环绕，`CC Cylinder` 仍是效率最高、渲染最轻量的纯原生方案。
+## 快速复现
+![AE 实测：检查前弧遮挡、后弧被挡与循环接缝](images/native-preview.jpg)
+
+1. 准备一条首尾等距的胶卷预合成和一个带透明轮廓的主体。胶片上下、齿孔都要透明。没有素材可在空工程运行[可选 JSX 示例](scripts/build.jsx)：用 12 张原创日落山景代替照片，新增火箭作遮挡参照，返回 `Postcards | 02 - Orbit`。
+2. 主合成 `1920×1080 / 25 fps`。把同一胶卷放两次，自上而下为 **CC Cylinder · Outside → 主体 → CC Cylinder · Inside → 底色**。先以 Full 看整圈，调半径让两端入画，转 X 让两条弧分开，转 Z 定倾斜方向，再拆面。只给前层 Rotation Y 打键，后层跟随。
+3. 脚本用 `3840×1440` 透明片基，片带高 248 px，`radius=104`、`tilt=15°`、`roll=-17°`，Ambient 84。`start=-15°`，`travel=360°`，5 秒匀速一圈；反转用负行程。原片 20 秒，截图的 314% 与角度对应另一套片基和构图，不能直接套到这个长条上。
+4. **0.00 s** 看胶片穿过箭身、另一弧被箭身截断；**2.40 s**（60f，Y=157.8°）看不同画格转到近侧，齿孔仍透底；**4.96 s**（124f，Y=342.12°）与首帧只差一步。若两弧都盖住火箭，先查前层是否仍为 Full，再查层序；若两弧重合，先增大 X 倾角。单关前层应只剩被火箭遮住的后弧。
 
 ![胶卷环绕教程总览与纯原生路线](images/01_overview.jpg)
 
@@ -34,8 +39,8 @@ tags: ["after-effects", "ae-vfx", "制作胶卷环绕", "ae-native", "film-strip
 ### 1. 构建胶卷预合成（`合成 1`）并填充图片
 
 1. 准备长条形胶卷边框素材（或用形状图层/纯色层制作带齿孔与窗口的胶片框），并建立预合成 `合成 1`。
-2. 将待展示的照片素材（教程示例为多张 `.jpeg` / `.jpg`）按顺序置于各自胶片孔位遮罩层的上方，成对排列。
-3. 为每张照片层开启 **Alpha 遮罩（Track Matte: Alpha）**，使其精确裁切填满对应的胶片孔位。
+2. 每格用实心矩形定义**照片窗口**，不要拿上下两排运输齿孔当照片遮罩。待展示的 `.jpeg` / `.jpg` 按比例放大到覆盖窗口，片框置顶。
+3. 在照片层将轨道遮罩来源指向对应的矩形，选 **Alpha（不反转）**，让矩形只供遮罩使用。可指定来源的版本无需依赖上下顺序；旧版须把遮罩紧贴在照片**上方**。图 03 的上下摆法不适用于旧版。
 4. 胶卷左右两端保持视觉衔接，回到主合成后可根据圆柱卷曲效果微调 `合成 1` 的宽高比以匹配环绕尺寸。
 
 > **原帧色彩采样参考（9×9 中位色）**：胶卷预合成画布亮区 `#F4D8CD`、胶片主色 `#E9A892`、胶片边缘 `#D19587`、辅助底色 `#D6B8AC`。
@@ -46,7 +51,7 @@ tags: ["after-effects", "ae-vfx", "制作胶卷环绕", "ae-native", "film-strip
 
 1. 新建主合成 `合成 2`：预设选择 `HDTV 1080 25`（`1920 × 1080`、方形像素、**`25.00 fps`**、持续时间 `0:00:20:00`、背景黑色 `#000000`）。
 2. 将 `合成 1` 拖入主合成。
-3. 新建 **摄像机 1** 与 **3D 空对象 `[空 1]`**，便于整体观察环绕透视与统一控制视角。
+3. 录屏里另有 **摄像机 1** 与 **3D 空对象 `[空 1]`**。本例保持胶片为两张 2D 效果层，直接调效果内的 Position 和 Rotation，无需额外相机或父级。要做有棱角的独立相片阵列，可改用原生 3D 图层按等角分布、偏移 Z 锚点，围绕同一空对象旋转。
 
 ### 3. 添加 `CC Cylinder` 并匹配尺寸与角度
 
@@ -65,7 +70,7 @@ tags: ["after-effects", "ae-vfx", "制作胶卷环绕", "ae-native", "film-strip
 
 ### 4. 双层拆分 `Outside` / `Inside` 制作前后交错环绕
 
-无需手动绘制蒙版或逐帧擦除，通过复制一层并用 `Render` 下拉选项即可一键劈开前后半圈：
+两份胶卷共用一条片基，用 `Render` 分开可见外面和内面，不用逐帧画遮挡蒙版：
 
 1. 将已调整好角度的 `合成 1` 图层复制为两层（教程中重命名为上层 `a` 与下层 `b`）。
 2. 将中心主体素材（人物抠像、标题文字、Logo 或产品图）夹在 `a` 与 `b` 之间。
@@ -75,12 +80,12 @@ tags: ["after-effects", "ae-vfx", "制作胶卷环绕", "ae-native", "film-strip
 
 ![双层 Render 拆分原理 Outside 与 Inside](images/05_outside_inside_split.jpg)
 
-最终主合成 5 层时间轴堆叠顺序如下（自上而下）：
+按用途解读图 06 的五层（自上而下）：
 
 1. `摄像机 1`（观察 3D 环绕视角）
 2. `[空 1]`（3D 视角与空间控制）
 3. `a`（`合成 1` 副本 · `CC Cylinder` · `Render = Outside`）
-4. 中心主体素材层（夹在前后半圈之间）
+4. 图中显示为 `[合成 1]`；实作时在这里放**独立主体**，不要再叠一张不带效果的平胶片。图 07 的棋盘格只展示胶卷本身，判断遮挡须放入主体。
 5. `b`（`合成 1` 底层 · `CC Cylinder` · `Render = Inside`）
 
 > **工程同步建议**：制作旋转动画时，推荐用表达式将底层 `b` 的 `CC Cylinder` 旋转与半径属性链接到上层 `a`，防止两半圈错位裂开。
@@ -103,20 +108,16 @@ tags: ["after-effects", "ae-vfx", "制作胶卷环绕", "ae-native", "film-strip
 
 ![Shading 环境光提亮前后对比](images/07_shading_ambient.jpg)
 
-## 供应商中立 AE MCP 执行规范
+## 脚本如何分辨两面
 
-使用任何兼容 ExtendScript / JSON 的 AE MCP 后端自动化构建本工程时，遵循以下准则：
-
-1. **优先使用 `matchName`**：添加与访问效果统一使用 `CC Cylinder`（及其内部属性 `matchName` 或索引），避免因中英文界面语言差异导致脚本失败。
-2. **显式设定工程帧率**：调用 `app.project.items.addComp("合成 2", 1920, 1080, 1, 20, 25)` 创建主合成，确保帧率为 **`25`** 而非录屏流帧率 `30`。
-3. **表达式保持双层严格同步**：为下层 `b` 的 `Radius`、`Rotation X/Y/Z`、`Position` 写入引用上层 `a` 的表达式（如 `thisComp.layer("a").effect("CC Cylinder")("Rotation Y")`），保证单点修改与打关键帧时前后半圈严丝合缝。
-4. **私有 UI 兼容与三级退化链**：若当前 AE MCP 后端不支持直接控制某个下拉菜单或面板状态（如特定版本的 `Render` 枚举或轨道遮罩交互），严格按以下顺序退化：
-   1. **`ok-use`**：优先调用本地 UI 自动化能力完成下拉选择或面板点击。
-   2. **`computer use`**：若 `ok-use` 不可用，退化为视觉驱动的 GUI 鼠标/键盘操作。
-   3. **`模板/人工清单`**：若无 GUI 执行权限，生成带完整 `.aep` 结构说明与清晰勾选清单，交由用户在 AE 中手动切换 `Render`（`Outside` / `Inside`）与 `Track Matte`（`Alpha`）。
+- 在 `CC Cylinder` 中，属性序号和 matchName 尾号不总相同：Radius 是第 1 项（`CC Cylinder-0002`），位置 XYZ 为 3–5，旋转 XYZ 为 8–10，Render 为 13（`CC Cylinder-0013`），Ambient 为 21（`CC Cylinder-0021`）。保持两层 Rotation Order 一致。
+- 图 04 和默认值可确认 `Full=1`。脚本先在**新片基**临时铺两种色块，正视圆柱，让两面在中心重叠，用 `sampleImage` 比较模式 2、3 与 Full 的中心像素。与 Full 相同者就是可见外面，另一面放到主体下方。读数无法区分时显式报错，先检查测试色块是否覆盖中心、表达式能否返回效果后的颜色。判定后移除临时色块和参照层。
+- `Postcards | 01 - Film` 用分开的形状拼出齿孔，各画格直接在窗口内绘制，不另挂照片遮罩。换图时保留每格 320 px 的节距，取 `306×170` 的窗口，在该画格中心做 Alpha 裁切。主合成里的星点与底色在后圈下面。
+- 前层的第一个效果是圆柱，后层 Rotation Y 表达式为 `thisComp.layer("A - Outside").effect(1)(9)`；半径、位置、另两轴和环境光也单向跟随。**Render 独立**。改变效果顺序时要同步改引用。
+- 仅在宿主无法写入所需控件时，可选 `ok-use` → `computer use`（按当前控件重新截图核对）→ 模板或人工指定 Render 与 Alpha 来源。
 
 ## 常见问题排查
 
 - **前后半圈转起来出现断层或错位**：检查上层 `a` 与下层 `b` 的图层尺寸、缩放比例、`Position`、`Radius` 和 `Rotation X/Y/Z` 是否完全一致，建议使用表达式单向联动。
-- **胶卷圆柱侧面发黑、照片辨识度低**：展开 `CC Cylinder → Shading`，将 `Ambient` 提高至 `80–90`（教程终值 `84.0`），或配合主合成添加环境光进一步提亮。
+- **胶卷圆柱侧面发黑、照片辨识度低**：展开 `CC Cylinder → Shading`，将 `Ambient` 提高至 `80–90`（教程终值 `84.0`），再核对效果自身的 Light 强度和方向。
 - **胶片接缝处有明显空白**：回到 `合成 1` 检查胶片左右边缘留白，适当收紧宽度或增加首尾重复图片单元后再回到主合成查看闭合度。
